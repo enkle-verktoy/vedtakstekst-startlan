@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vedtakstekst startlån</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1F4E79">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="ikon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+  :root { --bla:#1F4E79; --lysbla:#EEF3F8; --gra:#595959; --linje:#D0D7DE; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: Calibri, "Segoe UI", Arial, sans-serif; color:#222; background:#F6F8FA; font-size:15px; }
+  header { background:var(--bla); color:#fff; padding:14px 24px; }
+  header h1 { margin:0; font-size:20px; font-weight:600; }
+  header p { margin:4px 0 0; font-size:13px; opacity:.85; }
+  main { display:grid; grid-template-columns: 360px 1fr; gap:20px; padding:20px 24px; align-items:start; }
+  .panel { background:#fff; border:1px solid var(--linje); border-radius:8px; padding:16px 18px; }
+  .skjema { position:sticky; top:12px; max-height:calc(100vh - 24px); overflow:auto; }
+  h2 { font-size:15px; color:var(--bla); margin:16px 0 6px; }
+  h2:first-child { margin-top:0; }
+  h3 { font-size:12px; text-transform:uppercase; letter-spacing:.04em; color:var(--gra); margin:12px 0 4px; }
+  label { display:flex; gap:8px; align-items:flex-start; padding:3px 0; cursor:pointer; line-height:1.3; }
+  label input { margin-top:3px; }
+  .under { margin-left:24px; border-left:2px solid var(--lysbla); padding-left:10px; }
+  .skjult { display:none; }
+  .typevalg { display:flex; gap:8px; margin-bottom:8px; }
+  .typevalg label { flex:1; justify-content:center; border:1px solid var(--linje); border-radius:6px; padding:8px; font-weight:600; }
+  .typevalg label:has(input:checked) { background:var(--bla); color:#fff; border-color:var(--bla); }
+  .typevalg input { display:none; }
+  .felt { margin-bottom:16px; }
+  .felthode { display:flex; justify-content:space-between; align-items:center; margin-bottom:8px; }
+  .felthode h2 { margin:0; }
+  .moduler { font-size:12px; color:var(--gra); }
+  button { background:var(--bla); color:#fff; border:0; border-radius:6px; padding:6px 14px; font-size:13px; cursor:pointer; font-family:inherit; }
+  button.kopiert { background:#2E7D32; }
+  .tekst p { margin:0 0 10px; line-height:1.45; }
+  .tekst mark { background:#FFF176; padding:0 1px; }
+  .tom { color:var(--gra); font-style:italic; }
+  .fordi li { margin:3px 0; }
+  .passpaa { font-size:13px; color:#333; }
+  .passpaa div { padding:6px 0; border-top:1px solid #eee; }
+  .passpaa b { color:var(--bla); }
+  .advarsel { background:#FFF4E5; border:1px solid #F0C58A; border-radius:6px; padding:8px 10px; font-size:13px; margin-top:10px; }
+  footer { font-size:12px; color:var(--gra); padding:0 24px 20px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Vedtakstekst startlån</h1>
+  <p>Kryss av det som gjelder saken. Teksten settes sammen per felt i Startskudd. [Gule felt] fylles ut før vedtaket sendes.</p>
+</header>
+<main>
+<section class="panel skjema" id="skjema">
+  <div class="typevalg">
+    <label><input type="radio" name="type" value="avslag" checked> Avslag</label>
+    <label><input type="radio" name="type" value="tilsagn"> Tilsagn</label>
+  </div>
+
+  <div id="avslagvalg">
+    <h2>Avslagsgrunner (som i Startskudd)</h2>
+    <h3>Anses ikke som varig vanskeligstilt</h3>
+    <label><input type="checkbox" id="bank"> Kan få lån i vanlig bank</label>
+    <label><input type="checkbox" id="spare"> Ikke utnyttet sitt sparepotensial</label>
+    <label><input type="checkbox" id="okeinntekt"> Ikke langvarige problemer: kan øke inntekten</label>
+    <label><input type="checkbox" id="faaar"> Ikke langvarige problemer: klarer seg selv innen få år</label>
+
+    <h3>Manglende og usikker betjeningsevne</h3>
+    <label><input type="checkbox" id="lavinntekt"> For lav inntekt / budsjettet går ikke opp</label>
+    <label><input type="checkbox" id="gjeld"> Usikret gjeld / betalingsanmerkninger</label>
+    <label><input type="checkbox" id="midl"> Midlertidig eller usikker inntekt</label>
+    <div class="under skjult" id="midlvalg">
+      <label><input type="checkbox" id="i_aap"> AAP</label>
+      <label><input type="checkbox" id="i_midl"> Midlertidig stilling / tilkallingsvakter</label>
+      <label><input type="checkbox" id="i_overtid"> Overtid og ekstravakter</label>
+      <label><input type="checkbox" id="i_foreldre"> Foreldrepenger</label>
+    </div>
+
+    <h3>Bolig og tiltak ikke innenfor formålet</h3>
+    <label><input type="checkbox" id="noktern"> Boligen anses ikke som nøktern og rimelig</label>
+    <label><input type="checkbox" id="egnet"> Boligen anses ikke egnet til husstanden</label>
+    <div class="under skjult" id="egnetvalg">
+      <label><input type="radio" name="egnetvar" value="A" checked> Gjelder en konkret bolig</label>
+      <label><input type="radio" name="egnetvar" value="B"> Husstanden kan bare betjene en bolig som er for liten</label>
+    </div>
+
+    <h3>Kommunale retningslinjer</h3>
+    <label><input type="checkbox" id="bosted"> Bor ikke i kommunen</label>
+    <label><input type="checkbox" id="botid"> Har ikke bodd lenge nok i kommunen</label>
+
+    <h2>Tillegg</h2>
+    <label><input type="checkbox" id="sim"> Simulering legges ved vedtaket</label>
+    <label><input type="checkbox" id="sifo"> Søker har satt ned SIFO-postene</label>
+    <label><input type="checkbox" id="hoyere"> Bokostnadene blir mye høyere enn husleien i dag</label>
+    <label><input type="checkbox" id="kausjon"> Søker har tilbudt kausjonist</label>
+  </div>
+
+  <div id="tilsagnvalg" class="skjult">
+    <h2>Tilsagn</h2>
+    <label><input type="radio" name="tilsagntype" value="bevis" checked> Finansieringsbevis</label>
+    <label><input type="radio" name="tilsagntype" value="endelig"> Endelig tilsagn, boligen er kjøpt</label>
+    <h3>Tillegg</h3>
+    <label><input type="checkbox" id="lang"> Nedbetalingstid over 30 år</label>
+    <label><input type="checkbox" id="tilskudd"> Tilskudd til etablering</label>
+  </div>
+
+  <h2>Husstanden</h2>
+  <label><input type="checkbox" id="barn"> Det bor barn i husstanden</label>
+  <label><input type="checkbox" id="samvaer"> Søker har samværsbarn</label>
+</section>
+
+<section id="resultat">
+  <div class="panel felt">
+    <div class="felthode"><h2 id="fordititel">Kryss av i Startskudd</h2></div>
+    <div class="tekst" id="fordi"></div>
+  </div>
+  <div id="felter"></div>
+  <div class="panel felt">
+    <div class="felthode"><h2>Pass på (intern veiledning, skal ikke inn i vedtaket)</h2></div>
+    <div class="passpaa" id="passpaa"></div>
+  </div>
+</section>
+</main>
+<footer>Bygget fra Tekstbank startlån, versjon 3, 26.11.2026. Tekst endres i tekstbanken, ikke her.</footer>
+
+<script>
+const M = {"1.2": {"nr": "1.2", "tittel": "Betjeningsevne", "pass": "Betjeningsevne er et absolutt vilkår, så ikke skriv «som hovedregel». Sitér bare første setning i retningslinjene pkt. 2.5. Konklusjonen om målgruppe skal alltid med. Er målgruppe også en avslagsgrunn, bruk 1.3 i stedet for siste avsnitt.", "tekst": ["Kommunen skal vurdere om søker er i målgruppen for startlån, om søker har brukt sitt inntekts- og sparepotensial, og om søker kan betjene et startlån over tid. Kommunen vurderer at [du/dere] er i målgruppen, fordi [du/dere] ikke får lån eller tilstrekkelig lån i ordinær bank og har langvarige problemer med å finansiere egen bolig. Vilkåret om betjeningsevne er derimot ikke oppfylt.", "Søker må kunne betjene lånet over tid og fortsatt ha nødvendige midler igjen til livsopphold. Kommunen skal gjøre en grundig kredittvurdering før lån gis, og kan ikke gi startlån når vurderingen viser at lånet ikke kan betjenes.", "*Uten simulering:* En nøktern og egnet bolig for en husstand på [X] personer koster ca. kr [X]. Med en netto månedsinntekt på ca. kr [X], bokostnader på ca. kr [X] per måned og utgifter til livsopphold etter SIFOs referansebudsjett på ca. kr [X], vil husstanden ha et underskudd på ca. kr [X] per måned. Kommunen vurderer derfor at [du/dere] ikke kan betjene et startlån over tid."]}, "1.3": {"nr": "1.3", "tittel": "Målgruppe", "pass": "Retningslinjene definerer ikke målgruppen. Vilkårene følger av forskriften og veilederen. Med barn i husstanden skal unntaket i § 5-4 annet ledd bokstav a vurderes (5.2). Bor søker i kommunal utleiebolig, må bokstav d vurderes.", "tekst": ["[Du/Dere] fyller ikke vilkårene for å være i målgruppen for startlån. Etter forskrift om lån fra Husbanken § 5-2 annet ledd kan startlån gis til personer som ikke får lån eller tilstrekkelig lån i ordinær bank. Etter § 5-4 første ledd skal kommunen legge vekt på om søker forventes å ha langvarige problemer med å finansiere eid bolig, og om søker har benyttet muligheten til å spare innenfor det inntekten og nødvendige utgifter til livsopphold gir rom for. Kommunens retningslinjer punkt 2.1 og 2.4 bygger på det samme: startlån er for personer som er varig vanskeligstilt på boligmarkedet, og søker må ha langvarige problemer med å finansiere egen bolig og ha utnyttet sitt sparepotensial."]}, "1.4": {"nr": "1.4", "tittel": "Botid under ett år", "pass": "Startskudd skriver at søker «anses ikke å være i en akutt bosituasjon». Vurderingen må derfor ta stilling både til tilknytning og til om det haster. Søker bor i Lørenskog, så henvis ikke til en annen kommune. I veien videre kan det vises til bostøtte eller annen veiledning. Kontroller innflyttingsdato i folkeregisteret.", "tekst": ["Lørenskog kommune har krav om ett års botid ved søknad om startlån. Etter kommunens retningslinjer punkt 2.3 må søker være bosatt i Lørenskog kommune og ha bodd minst ett år i kommunen. [Du/Dere] ble registrert bosatt i Lørenskog [dato].", "Det kan gjøres unntak når søker har sterk tilknytning til kommunen, for eksempel fordi [du/dere] har bodd her tidligere, har nettverk [du/dere] er avhengig av her, eller har fast arbeid i kommunen. Det kan også gjøres unntak når det haster å få en trygg og stabil bosituasjon, for eksempel ved fare for å miste boligen eller når barn trenger en stabil bosituasjon raskt. Kommunen har vurdert dette, men søknaden viser ikke slike forhold. [Konkret om dagens bosituasjon.] Ønske om å bo i Lørenskog av økonomiske grunner er ikke i seg selv grunnlag for unntak."]}, "1.5": {"nr": "1.5", "tittel": "Bor ikke i Lørenskog", "pass": "At det haster, gir ikke grunnlag for unntak her, fordi kommunen søker bor i, kan behandle søknaden. Det som kan gi unntak, er særlig tilknytning til Lørenskog, for eksempel fast arbeid her. Avslutt alltid med 6.5.", "tekst": ["[Du/Dere] er ikke bosatt i Lørenskog kommune. Etter kommunens retningslinjer punkt 2.3 må søker være bosatt i Lørenskog og ha bodd her i minst ett år. Kommunen har vurdert om [du/dere] har en særlig tilknytning til Lørenskog, for eksempel fast arbeid her, som gir grunnlag for unntak, men søknaden viser ikke slike forhold."]}, "1.6": {"nr": "1.6", "tittel": "Kjernesetningen: målgruppe og betjeningsevne", "pass": "Inntektspotensial vurderes under langvarighet: Kan søker realistisk øke inntekten slik at hun får lån i ordinær bank innen ca. fem år? Bruk bankenes regler som målestokk, men konklusjonen er at problemene ikke er langvarige. Kryss av for «Ikke langvarige problemer», ikke «Kan få lån i vanlig bank». Inntekt søker kunne hatt, teller aldri med i betjeningsevnen.", "tekst": ["Kommunen skal vurdere om søker er i målgruppen for startlån, om søker har brukt sitt inntekts- og sparepotensial, og om søker kan betjene et startlån over tid. Alle vilkårene må være oppfylt."]}, "1.7": {"nr": "1.7", "tittel": "Boligen er ikke nøktern og rimelig", "pass": "Vurder finansieringsbevis for en nøktern bolig (7.1 og 7.2) før du avslår. Bruk tallene i bilag B. Ved refinansiering er kravet mindre strengt, og da skal 10.4 brukes.", "tekst": ["Boligen startlånet skal finansiere, skal være nøktern og rimelig sammenlignet med prisnivået i Lørenskog. Det betyr at boutgiftene skal stå i rimelig forhold til hva tilsvarende eierboliger og leieboliger i området koster. [Du/Dere] har søkt startlån til [boligtype] i [område] med kjøpesum på kr [X][ og felleskostnader på kr X per måned]. For en husstand på [X] personer legger kommunen til grunn en kjøpesum på ca. kr [X]. Boligen ligger kr [X] over dette, og kommunen vurderer derfor at den ikke er nøktern og rimelig for husstanden."]}, "1.8": {"nr": "1.8", "tittel": "Boligen er ikke egnet", "pass": "Variant A gjelder en konkret bolig (se også 8.1). Variant B brukes sammen med 1.2 når husstanden bare kan betjene lån til en bolig som ikke er egnet. Variant B venter på avklaring av romantall (bilag B).", "tekst": ["Boligen skal også være egnet for husstanden. Det betyr at den skal passe for antallet som skal bo der og for husstandens behov. En bolig husstanden ikke har økonomi til å vedlikeholde eller utbedre, er heller ikke egnet.", "*Variant A:* Boligen [du/dere] har søkt om, [er en X-roms på X kvm, som er for liten for en husstand på X personer] [har ifølge tilstandsrapporten behov for utbedring av …, som husstanden ikke har økonomi til å dekke].", "*Variant B:* For en husstand på [X] personer[, med barn i alderen X år,] legger kommunen til grunn minst en [X]-roms bolig. En mindre og rimeligere bolig, som [du/dere] kunne ha betjent, ville ikke dekke husstandens boligbehov."]}, "2.1": {"nr": "2.1", "tittel": "Mal for faktiske forhold", "pass": "Første avsnitt skal alltid med, med arbeid og inntekt for hver søker. Søkers egen begrunnelse gjengis kort og generelt. Ikke nevn at søker ikke har oppgitt ønsket lånebeløp. Bruk siste skattemelding, og skriv bare det som har betydning for vurderingen.", "tekst": ["[Dere er et ektepar/samboerpar på X og X år] [Du er en enslig kvinne/mann på X år] [som har X hjemmeboende barn på X og X år] [uten barn]. [Navn] har [fast/midlertidig] stilling på [X] prosent hos [arbeidsgiver], og [navn] [har ...] [mottar ... til dato] [er ikke i arbeid].", "[Dere/Du] søker startlån fordi [dere bor trangt] [dere har mottatt oppsigelse av leieforholdet] [...]. [Dere/Du] bor i dag [i leid bolig med husleie på kr X per måned] [i kommunal utleiebolig] [hos familie].", "Ifølge skattemeldingen for [år] hadde [dere/du] en samlet brutto årsinntekt på kr [X]. Søknaden viser [oppspart egenkapital på kr X] [sparing på kr X per måned] [usikret gjeld på kr X]."]}, "2.2": {"nr": "2.2", "tittel": "Eksempler fra tidligere vedtak", "pass": "", "tekst": ["Dere er et par på [X] og [X] år, uten barn. En av dere er i jobb og hadde ifølge skattemeldingen for [år] en brutto årsinntekt på kr [X]. Dere har mulighet til å øke inntekten ved at begge er i arbeid.", "Du er en enslig [mann/kvinne] på [X] år. Du skriver at du har én fast stilling på 100 prosent og én midlertidig stilling. Budsjettet ditt viser et overskudd på kr [X], og du oppgir at du sparer kr [X] per måned. Du har hittil spart kr [X] i egenkapital."]}, "3.1": {"nr": "3.1", "tittel": "Beregnet lån, rente og løpetid", "pass": "Simuleringsrenten er 6,25 prosent fra 06.10.2026. Saker som var påbegynt før, beholder satsen de ble startet med. Simuleringen bruker 30 års løpetid for å illustrere.", "tekst": ["Kommunen har beregnet et lånebehov på kr [X], ut fra hva en nøktern og egnet bolig for en husstand på [X] personer koster, inkludert omkostninger[, fratrukket egenkapital på kr X]. Betjeningsevnen er beregnet med en rente på [6,25] prosent og [30] års nedbetalingstid. Renten er satt høyere enn dagens utlånsrente fordi husstanden må tåle en renteøkning uten å miste boligen."]}, "3.2": {"nr": "3.2", "tittel": "Hva er nøktern og egnet bolig for husstanden", "pass": "Bruk tallene i bilag B.", "tekst": ["En nøktern og egnet bolig for husstanden er, avhengig av alder og vedlikeholdsbehov, en [to/tre/fire]-roms bolig med kjøpesum på ca. kr [X] og felleskostnader på ca. kr [X]–[X] per måned."]}, "4.1": {"nr": "4.1", "tittel": "Bokostnad", "pass": "Eiendomsskatten øker til 1,9 promille fra 01.01.2027. Oppgi den som estimat, med satsen per romantall i bilag B2 (1-roms 500, 2-roms 600, 3-roms 700, 4-roms 800 kr per måned).", "tekst": ["Kommunens beregnede bokostnad for en husstand på [X] personer er lagt inn i budsjettet. Bokostnaden tar høyde for felleskostnader eller kommunale avgifter, strøm, forsikring og fremtidig vedlikehold. [Eiendomsskatt er estimert til kr X per måned.]"]}, "4.2": {"nr": "4.2", "tittel": "SIFO-budsjettet", "pass": "", "tekst": ["Kommunen tar utgangspunkt i SIFOs referansebudsjett når vi vurderer hva husstanden trenger til livsopphold. SIFO viser hva det koster å ha et nøkternt, men akseptabelt forbruksnivå for husstander av ulik størrelse og sammensetning. Det er et langtidsbudsjett. Det skal også dekke utgifter som kommer sjelden, som klær, møbler, hvitevarer og utstyr, og forutsetter at det settes av penger de månedene disse utgiftene ikke kommer. Budsjettet tilpasses den enkelte husstand, men postene kan ikke settes lavere enn det som er realistisk over tid."]}, "4.3": {"nr": "4.3", "tittel": "Redusert SIFO i søknaden", "pass": "Godtas en reduksjon, må den begrunnes post for post. Forbruksgjeld sammen med lavt SIFO-budsjett tyder på at forbruket har vært høyere enn inntekten.", "tekst": ["I søknaden var SIFO-budsjettet redusert fra kr [X] til kr [Y] per måned. Kommunen har [ikke funnet grunnlag for en slik reduksjon] [godtatt reduksjonen i posten(e) … fordi …]."]}, "4.4": {"nr": "4.4", "tittel": "Budsjettet viser underskudd", "pass": "Oppgi beløpene. Legg ved simuleringen når den forklarer avslaget bedre enn teksten. Er det tett mellom underskudd og overskudd, sjekk 40 års nedbetalingstid før du avslår.", "tekst": ["Budsjettet er satt opp med opplysningene i søknaden og SIFOs referansebudsjett, og viser et månedlig underskudd på kr [X]. Kommunen vurderer derfor at husstanden ikke har økonomi til å betjene et startlån i tillegg til nødvendige utgifter til livsopphold."]}, "4.5": {"nr": "4.5", "tittel": "Bokostnadene blir for høye sammenlignet med i dag", "pass": "Er dagens husleie høyere enn bokostnadene med startlån, taler det for lån. Bruk ikke modulen da.", "tekst": ["Månedlige renter og avdrag vil være ca. kr [X], og samlede bokostnader ca. kr [X]. Det er [vesentlig høyere enn] dagens husleie på kr [X], og mer enn husstanden har vist at den kan betale over tid[ uten å ta opp forbruksgjeld]."]}, "4.6": {"nr": "4.6", "tittel": "Midlertidig inntekt", "pass": "Dette er en hovedregel, ikke et absolutt vilkår. Vedtaket må vise at kommunen har vurdert om lån likevel er forsvarlig.", "tekst": ["Inntekten [din/deres] består i dag av [arbeidsavklaringspenger] [en midlertidig stilling] [ekstravakter]. Startlån er et langsiktig lån, og betjeningsevnen må vurderes ut fra inntekt som er varig og forutsigbar. Det er usikkert hvilken inntekt [du/dere] vil ha når [ytelsen/kontrakten] opphører, og kommunen kan derfor ikke uten videre legge den til grunn for et lån over [30] år. Kommunen har også vurdert om [dagens boutgifter og betalingshistorikk] gjør det forsvarlig å gi lån likevel, men [begrunnelse]."]}, "4.7": {"nr": "4.7", "tittel": "Gjeld og betalingsanmerkninger", "pass": "Betalingsanmerkninger er ikke et absolutt hinder. Se dem i sammenheng med årsak og nedbetalingsplan. Avslutt med 6.3.", "tekst": ["Opplysninger fra gjeldsregisteret viser at [du/dere] har usikret gjeld på til sammen ca. kr [X]. [Det er også registrert betalingsanmerkninger.] Med betjening av denne gjelden i tillegg til bokostnadene for en nøktern og egnet bolig viser budsjettet et underskudd på kr [X]. Ubetalte krav kan føre til utleggspant i boligen og i verste fall tvangssalg. Kommunen vurderer derfor at [du/dere] ikke kan betjene et startlån over tid. [Ved refinansiering:] Samlet gjeld er i tillegg trolig for høy til at et refinansieringslån kan sikres med pant innenfor boligens verdi."]}, "4.8": {"nr": "4.8", "tittel": "Kausjon kan ikke erstatte betjeningsevne", "pass": "", "tekst": ["Startlån forutsetter at kommunen har pant i boligen og at låntaker selv kan betjene lånet. Kausjon kan derfor ikke erstatte manglende betjeningsevne."]}, "4.9": {"nr": "4.9", "tittel": "Kan få lån i ordinær bank", "pass": "Begrunn med tall. Har søker lagt ved bankavslag eller finansieringsbevis, skal det vurderes konkret. Bankene kan som hovedregel låne ut inntil fem ganger brutto årsinntekt og krever 10 prosent egenkapital.", "tekst": ["Husstanden har en samlet brutto årsinntekt på ca. kr [X] [og egenkapital på kr X]. En nøktern og egnet bolig for husstanden koster ca. kr [X]. Ut fra bankenes regler om lån på inntil fem ganger brutto inntekt, krav til betjeningsevne og krav til egenkapital vurderer kommunen at [du/dere] har mulighet til å få boliglån i ordinær bank [eventuelt etter noe mer egen sparing]. [Søknaden inneholder ikke avslag eller finansieringsbevis fra bank som viser noe annet.]"]}, "4.10": {"nr": "4.10", "tittel": "Ubenyttet sparepotensial", "pass": "Overskudd uten sparing må avklares før vedtak (9.2). Vedtaket må si om kommunen bygger på betjeningsevne eller målgruppe.", "tekst": ["Budsjettet [ditt/deres] viser et månedlig overskudd på ca. kr [X] etter dagens bokostnader og SIFOs referansebudsjett. Over [periode] tilsvarer det et sparepotensial på ca. kr [X]. Søknaden viser oppspart egenkapital på kr [X]. Kommunen vurderer at [du/dere] ikke har utnyttet sparepotensialet, og at [du/dere] ved å spare videre vil kunne oppfylle bankenes krav til egenkapital innen rimelig tid."]}, "4.11": {"nr": "4.11", "tittel": "Ubenyttet inntektspotensial", "pass": "Inntektsøkningen må være realistisk. Helse, omsorgsansvar og introduksjonsprogram skal vurderes, men omtales generelt. Inntektspotensial vurderes under langvarighet, ikke under bankvilkåret: søker får som regel ikke lån i banken i dag. Kryss av for «Ikke langvarige problemer». Inntekt søker kunne hatt, teller aldri med i betjeningsevnen.", "tekst": ["[Du er / Én av dere er] i dag [i en stilling på X prosent] [ikke i arbeid]. Kommunen vurderer at det er realistisk å øke inntekten gjennom [økt stillingsandel] [at begge er i arbeid]. Med [full stilling] vil husstanden ha en brutto årsinntekt på ca. kr [X]. Bankene kan som hovedregel gi lån på inntil fem ganger brutto inntekt, det vil si ca. kr [X]. Det er nok til en nøktern og egnet bolig for husstanden[, når dere har spart opp kr X i egenkapital]. Boligfinansieringsproblemene er derfor ikke langvarige, og husstanden er ikke i målgruppen for startlån nå.", "[Når to søker sammen:] Som [ektefeller/samboere] er dere gjensidig forpliktet ved en låneavtale, og alle som søker sammen må fylle vilkårene for startlån. Det forutsettes derfor at begge har utnyttet sitt inntektspotensial."]}, "4.12": {"nr": "4.12", "tittel": "Vil kunne skaffe bolig selv innen få år", "pass": "", "tekst": ["Med inntekten og sparingen [du/dere] har i dag, vurderer kommunen at [du/dere] vil kunne skaffe egen bolig med vanlig banklån i løpet av få år. Boligfinansieringsproblemene anses derfor ikke som langvarige."]}, "4.13": {"nr": "4.13", "tittel": "Forklaringer om inntekt", "pass": "Velg det som passer saken. Lang ansettelse i samme virksomhet kan gjøre en midlertidig stilling nesten like sikker som en fast.", "tekst": ["[AAP:] Arbeidsavklaringspenger er en tidsbegrenset ytelse og regnes ikke som fast og varig inntekt. Det er usikkert hvilken inntekt [navn] vil ha når ytelsen opphører.", "[Midlertidig stilling og tilkallingsvakter:] En midlertidig stilling eller tilkallingsvakter gir ikke rett til videre arbeid eller til et bestemt antall vakter. Inntekten kan derfor falle bort eller bli lavere, og kan ikke uten videre legges til grunn for et lån som skal betjenes over 30 år.", "[Overtid og ekstravakter:] Overtid og ekstravakter er ikke avtalt fast inntekt og kan falle bort. Kommunen har derfor lagt til grunn inntekten fra [den faste stillingen].", "[Foreldrepenger:] Foreldrepenger erstatter inntekt i en avgrenset periode. Kommunen har lagt til grunn den inntekten [navn] vil ha etter permisjonen."]}, "5.1": {"nr": "5.1", "tittel": "Avslag betjeningsevne, barn", "pass": "Barnets beste kan ikke overstyre kravet til betjeningsevne. Teksten skal vise at hensynet er veid, og hvorfor utfallet likevel er avslag.", "tekst": ["Det bor [antall] barn i husstanden, i alderen [X–X] år. Kommunen har vurdert hva som er best for barna. Barn har behov for en trygg og stabil bosituasjon, og kommunen har lagt vekt på at [dere i dag bor i leid bolig] [dere har flyttet flere ganger] [boligen er for liten for husstanden]. Samtidig vil et lån husstanden ikke klarer å betjene over tid, gi risiko for betalingsproblemer og i verste fall tvangssalg. Det vil gi barna en mer usikker bosituasjon enn i dag. Et budsjett med underskudd vil også gi mindre penger til barnas hverdag, som fritidsaktiviteter og deltakelse med jevnaldrende. Kommunen har også vurdert [lengre nedbetalingstid] [tilskudd], men [begrunnelse]. Etter en samlet vurdering er kommunen kommet til at det ikke er til barnas beste å innvilge et lån husstanden ikke kan betjene."]}, "5.2": {"nr": "5.2", "tittel": "Avslag målgruppe, barn (unntaksvurdering)", "pass": "Unntaket skal vurderes uttrykkelig. Oppsigelse, gjentatte flyttinger, uegnet bolig eller behov for stabilitet kan tale for startlån selv om sparepotensialet ikke er utnyttet.", "tekst": ["Det bor [antall] barn i husstanden, i alderen [X–X] år. Kommunen kan gi startlån til barnefamilier selv om kravet til sparing eller langvarige finansieringsproblemer ikke er oppfylt, når hensynet til å sikre barna en trygg, god og stabil bosituasjon innen kort tid taler for det. Kommunen har vurdert om dette gjelder for dere. Dere bor i dag [i en leid bolig med langsiktig kontrakt] [i en bolig som er egnet for husstanden], og kommunen har ikke opplysninger om [oppsigelse, gjentatte flyttinger eller andre forhold] som gjør at bosituasjonen må stabiliseres innen kort tid. Kommunen vurderer derfor at barnas behov for stabilitet er ivaretatt i dagens bosituasjon, og at det er til barnas beste at husstanden [sparer opp egenkapital] [øker inntekten] og etablerer seg med vanlig banklån når økonomien tillater det.", "[Ved avslag etter 4.9:] Unntaket gjelder bare når husstanden ikke får lån i vanlig bank. Kommunen vurderer at dere kan få boliglån i ordinær bank, og unntaket er derfor ikke aktuelt."]}, "5.3": {"nr": "5.3", "tittel": "Samværsbarn", "pass": "Samværet skal med både i vurderingen av egnet bolig og i SIFO-budsjettet.", "tekst": ["[Antall] barn har samvær med deg [annenhver uke] [i helger og ferier]. Kommunen har tatt hensyn til samværet i vurderingen av hva som er en egnet bolig, og har lagt til grunn en [X]-roms bolig."]}, "5.4": {"nr": "5.4", "tittel": "Innvilgelse, barn", "pass": "Er lengre nedbetalingstid gitt av hensyn til barna, skal det komme fram her.", "tekst": ["Det bor [antall] barn i husstanden. Kommunen har lagt vekt på barnas behov for en trygg og stabil bosituasjon [og nærhet til skole og nærmiljø], og har beregnet startlånet ut fra en bolig med [X] rom, slik at barna får tilstrekkelig plass. [Nedbetalingstiden er satt til X år fordi …]"]}, "5.5": {"nr": "5.5", "tittel": "Avslag på bosted, botid eller bolig, barn", "pass": "Velg avsnittet som passer avslagsgrunnen. Ved botid: oppgi datoen kravet er oppfylt, så familien vet når de kan søke på nytt.", "tekst": ["*Bor ikke i kommunen:* Det bor [antall] barn i husstanden, i alderen [X–X] år. Kommunen har vurdert hva som er best for barna. Barna bor i dag i [kommune][ og går på skole der]. Avslaget i Lørenskog betyr ikke at familien er uten muligheter, fordi kommunen dere bor i, kan vurdere en søknad om startlån. Kommunen har ikke opplysninger om at barnas bosituasjon er så utrygg at det haster å få bolig i Lørenskog. Etter en samlet vurdering gir hensynet til barna ikke grunnlag for unntak fra kravet om bosted.", "*Har ikke bodd lenge nok:* Det bor [antall] barn i husstanden, i alderen [X–X] år. Kommunen har vurdert om hensynet til barna gjør at det haster å sikre en stabil bosituasjon, slik at det bør gjøres unntak fra kravet om botid. Dere bor i dag [i …], og søknaden viser ikke [oppsigelse, gjentatte flyttinger eller andre forhold] som gjør at bosituasjonen må endres raskt. [Du/Dere] kan søke på nytt når kravet om botid er oppfylt [dato].", "*Boligen er ikke nøktern eller egnet:* Det bor [antall] barn i husstanden, i alderen [X–X] år. Avslaget gjelder denne boligen, ikke muligheten for startlån. For barna er det best at familien kjøper en bolig husstanden kan betjene og holde ved like over tid, framfor en bolig som kan gi store, uforutsette utgifter."]}, "6.1": {"nr": "6.1", "tittel": "Etter avslag på betjeningsevne", "pass": "Søkere som selv kan leie privat, er ikke i målgruppen for kommunens bistand til å skaffe bolig. Slik bistand tilbys ikke aktivt.", "tekst": ["Dersom inntekten [din/deres] øker varig, eller gjelden blir vesentlig redusert, kan [du/dere] søke på nytt. En ny søknad må vise et realistisk budsjett over tid."]}, "6.2": {"nr": "6.2", "tittel": "Etter avslag på målgruppe", "pass": "", "tekst": ["Kommunen anbefaler at [du/dere] fortsetter å spare og tar kontakt med bank for å få vurdert boliglån. Gir banken avslag eller et lån som ikke er stort nok til en nøktern og egnet bolig, kan [du/dere] søke startlån på nytt og legge ved bankens svar."]}, "6.3": {"nr": "6.3", "tittel": "Gjeldsrådgivning", "pass": "Brukes sammen med 4.7. Kontroller telefonnummeret før bruk.", "tekst": ["Vi anbefaler at [du/dere] nedbetaler gjelden før [du/dere] eventuelt søker startlån igjen. [Du/Dere] kan få gratis råd hos NAVs økonomi- og gjeldsrådgivning på telefon [55 55 33 39] eller hos [ditt/deres] lokale NAV-kontor."]}, "6.4": {"nr": "6.4", "tittel": "Klage er til behandling", "pass": "Ikke oppgi behandlingstid. Når klagen er oversendt, får søker informasjon fra klagenemnda når saken har fått dato.", "tekst": ["[Du/Dere] kan ikke sende ny søknad om startlån mens klagen er til behandling."]}, "6.5": {"nr": "6.5", "tittel": "Søk i egen kommune", "pass": "Brukes alltid sammen med 1.5.", "tekst": ["Vi anbefaler at [du/dere] søker startlån i kommunen der [du/dere] bor."]}, "7.1": {"nr": "7.1", "tittel": "Vilkårene er oppfylt", "pass": "Felt: «Tilleggsbegrunnelse for tilsagn». Skal alltid med. Det viser at målgruppe, betjeningsevne, botid og forklaringsplikt er vurdert. Gyldighet, pant og forsikring skriver Startskudd selv.", "tekst": ["Kommunen vurderer at [du/dere] er i målgruppen for startlån. [Du/Dere] [har ikke egenkapital og] får ikke lån eller tilstrekkelig lån til en nøktern og egnet bolig i ordinær bank, og finansieringsproblemene ventes å være langvarige. Budsjettet viser at [du/dere] kan betjene lånet over tid og fortsatt ha nødvendige midler til livsopphold. [Du/Dere] oppfyller kravet om botid i kommunens retningslinjer. Kommunen har gått gjennom lånets betydning og mulige konsekvenser med [deg/dere], i tråd med forklaringsplikten i finansavtaleloven. Kommunen har innhentet opplysninger fra Gjeldsregisteret og kredittopplysninger [dato], og disse ligger ved saken."]}, "7.2": {"nr": "7.2", "tittel": "Nøktern og egnet bolig, innvilgelse", "pass": "Felt: «Vurdering». Ved borettslag inngår andel fellesgjeld i kjøpesummen.", "tekst": ["Startlånet er beregnet ut fra hva kommunen vurderer som en nøktern og egnet bolig for husstanden [din/deres]. For en husstand på [X] personer legger kommunen til grunn en [to/tre/fire]-roms bolig med kjøpesum inntil ca. kr [X], inkludert eventuell andel fellesgjeld, og felleskostnader på ca. kr [X] per måned."]}, "7.3": {"nr": "7.3", "tittel": "Rentevalg, overkurs og underkurs", "pass": "Ikke i bruk før kommuneadvokaten har avklart praksis (fagmøte 06.10.2026, sak 4). Alternativ B er Husbankens eksempelklausul, gjengitt ordrett.", "tekst": ["*Alternativ A:* Lånet kan ha flytende eller fast rente. Med flytende rente følger renten Husbankens rente og kan endre seg. Med fast rente er renten lik i hele bindingsperioden. Dersom lånet med fast rente innfris før bindingstiden er ute, for eksempel ved salg av boligen, beregnes [overkurs, som du/dere må betale, eller underkurs, som trekkes fra lånet] [beskrivelse etter avklart praksis].", "*Alternativ B:* Kommunen krever ikke overkurs (erstatning for långivers rentetap) og det vil heller ikke godskrives underkurs (rentegevinst for kunden) ved brudd på fastrenteavtalen, jf. finansavtaleloven § 2-10 annet ledd annet punktum."]}, "7.4": {"nr": "7.4", "tittel": "Tilskudd til etablering", "pass": "Startskudd fyller inn vilkårene for tilskudd under «Låne/tilskuddsbetingelser». Tilskuddet tilbakebetales i sin helhet ved salg eller overdragelse. Lengre nedbetalingstid (7.5) skal brukes før tilskudd. Rammene for tilskudd omtales ikke i vedtaket.", "tekst": []}, "7.5": {"nr": "7.5", "tittel": "Nedbetalingstid over 30 år", "pass": "Felt: «Finansiering», fritt felt. Ordinære saker kan få 30–40 år (± 2 år). Ekstraordinære saker kan få inntil 50 år, og enslige forsørgere med 100 prosent samvær, barnefamilier med særlige behov og uføre prioriteres. Lengre nedbetalingstid skal brukes før tilskudd: 40 år med mindre tilskudd er bedre enn 30 år med høyt tilskudd, fordi tilskuddsrammen er den samme selv om lånerammen er økt. Avveiningen skrives ikke i vedtaket. Gi ikke full nedbetalingstid fra start hvis det kan unngås. Ved lang nedbetalingstid må boligen passe for husstanden i mange år, over ca. 10 år.", "tekst": ["Startlånet er gitt med [X] års nedbetalingstid. Lengre nedbetalingstid gir lavere månedlige utgifter, men høyere samlede rentekostnader over tid. [Begrunnelse.] Vi anbefaler at [du/dere] oppretter en bufferkonto. Det er en egen sparekonto som bare brukes til uforutsette utgifter, for eksempel reparasjoner i boligen, økte felleskostnader eller en periode med lavere inntekt. Sett av et fast beløp hver måned inntil bufferen tilsvarer [minst én måneds boutgifter] [kr X]. Da kan [du/dere] betale renter og avdrag selv om noe uventet skjer."]}, "7.6": {"nr": "7.6", "tittel": "Før budrunden, finansieringsbevis", "pass": "Felt: «Finansiering», fritt felt. «Hva gjør du nå?» sier allerede at boligen må godkjennes før bud, at tilstandsrapporten må leses og at kjøpekontrakten skal sendes. Ikke gjenta det. Kontroller gebyret til Intrum før bruk.", "tekst": ["Send lenke til boligen [du/dere] ønsker å by på, i meldingsfeltet i søknaden i god tid før visning. [Du/Dere] får da beskjed om hvor høyt [du/dere] kan by. [Du/Dere] skal ikke gi bud over finansieringsbeviset, og bud som ikke er godkjent av kommunen, kan føre til at [du/dere] mister finansieringen. Oppgi kommunen som bank i budrunden[, med saksbehandlers navn og telefonnummer].", "Når lånet etableres, kommer et gebyr fra Intrum, som er kommunens låneforvalter, på ca. kr [5 000]. Gebyret kommer i tillegg til kjøpesummen."]}, "7.7": {"nr": "7.7", "tittel": "Endelig tilsagn, boligen er kjøpt", "pass": "Felt: «Vilkår for utbetaling», fritt felt. Brukes når søker har kjøpt bolig og skal godta vedtaket. Vurderingen av boligen står i «Vurdering» (7.2).", "tekst": ["Les gjennom vedtaket nøye, særlig vilkårene for utbetaling, sikkerhet og nedbetalingsplanen, og godta vedtaket i søknaden. Deretter får [du/dere] en sms fra Intrum, som er kommunens låneforvalter, med lenke til å signere lånedokumentene. På minesider.intrum.no kan [du/dere] se oversikt over lånet og kontakte Intrum."]}, "8.1": {"nr": "8.1", "tittel": "Boligen er ikke nøktern eller egnet", "pass": "Relevante momenter er tilstandsgrad (TG2/TG3), vedlikeholdsansvar i selveierseksjon, om sameiet eller borettslaget er selvforvaltet, felleskostnader og fellesgjeld.", "tekst": ["Boligen [du/dere] ønsker å kjøpe, er ikke vurdert som nøktern og egnet for husstanden. Tilstandsrapporten viser [TG3 på …] [vesentlige avvik ved …], og [som seksjonseier har dere selv ansvar for vedlikehold av …] [borettslaget har fellesgjeld på kr X og felleskostnader på kr X per måned]. Kommunen vurderer at dette gir risiko for store, uforutsette utgifter kort tid etter kjøpet, som husstanden ikke har økonomi til å dekke."]}, "8.2": {"nr": "8.2", "tittel": "Ønske om større bolig eller bestemt område", "pass": "Særlige behov, som funksjonsnedsettelse eller samvær, skal vurderes konkret.", "tekst": ["Kommunen beregner startlån ut fra hva som er en nøktern og egnet bolig for husstanden, ikke ut fra ønsket størrelse eller beliggenhet. Ønsket om [et ekstra soverom] [et bestemt område] er forståelig, men ligger utenfor det startlånsordningen kan finansiere."]}, "9.1": {"nr": "9.1", "tittel": "Foreløpig svar", "pass": "", "tekst": ["Vi har mottatt søknaden [din/deres] om startlån. På grunn av [mange søknader/stor pågang/saksbehandlingsmengde] [behov for flere opplysninger] kan vi ikke behandle den før [tidspunkt]. Vi tar kontakt dersom vi trenger flere opplysninger."]}, "9.2": {"nr": "9.2", "tittel": "Budsjettet må avklares (SIFO-vedlegg)", "pass": "Vis til oversikten «Dagens månedsbudsjett», som søker ser i sin egen søknad. Det utdypende informasjonsskrivet om SIFO ligger i samme mappe («Mal\\_Informasjonsskriv\\_SIFO»). Kontoutskrifter kan etterspørres når det trengs, avgrenset til en periode.", "tekst": ["Vi har gått gjennom søknaden [din/deres] og lastet opp et vedlegg med informasjon om budsjettet. Vi ber om at [du/dere] leser vedlegget nøye. Det forklarer hvordan kommunen vurderer budsjettet, hva SIFO-postene skal dekke, og hvilke poster vi ber [deg/dere] se nærmere på. Vi ber om svar her i dialogfeltet innen frist, eller at [du/dere] laster opp et oppdatert vedlegg i søknaden."]}, "9.3": {"nr": "9.3", "tittel": "Forklaringsplikt, intern vurdering i Startskudd", "pass": "Gjennomføres og dokumenteres før vedtaket opprettes. Vedtaket sier bare at den er gjennomført (7.1).", "tekst": ["**Om lånet:** Gjennomgått valg av fast eller flytende rente og overkurs/underkurs, nedbetalingstid og fordeling av renter og avdrag (betalingsplan), månedlige utgifter i ny bolig sammenlignet med dagens husleie, ansvar for eventuell restgjeld ved salg, og at manglende betaling kan føre til tvangssalg.", "**Om boligkjøpet:** Gjennomgått hvilke boliger som kan være aktuelle innenfor finansieringsbeviset, med eksempler fra Finn. Gjennomgått hva søker bør se etter i tilstandsrapporten og salgsoppgaven, blant annet tilstandsgrader, våtrom, tak og drenering, felleskostnader, fellesgjeld og vedlikeholdsansvar. Gjennomgått videre prosess: boligen må godkjennes før bud, salgsoppgave og tilstandsrapport sendes i god tid, og søker skal ikke gi bud over finansieringsbeviset. [Avtale om kontakt før visning eller budrunde.] Søker fikk anledning til å stille spørsmål og bekreftet å ha forstått informasjonen. (Merknader.)"]}, "9.4": {"nr": "9.4", "tittel": "Brev til klager, vedtaket opprettholdes", "pass": "", "tekst": ["Vi viser til klagen [din/deres] av [dato] på vedtak av [dato] om avslag på startlån. Kommunen har vurdert saken på nytt, også opplysningene [du/dere] har sendt inn med klagen. [Kort om det nye i klagen.] Opplysningene endrer ikke kommunens vurdering av [betjeningsevnen] [om husstanden er i målgruppen], fordi [begrunnelse]. [En beregning laget under klagebehandlingen er lagt ved. Den er utarbeidet etter vedtaket og var ikke en del av vedtaksgrunnlaget.] Vedtaket blir derfor opprettholdt, og saken sendes til kommunens klagenemnd for endelig avgjørelse. [Du/Dere] får svar direkte fra klagenemnda. [Du/Dere] kan ikke sende ny søknad om startlån mens klagen er til behandling."]}, "10.1": {"nr": "10.1", "tittel": "Selvstendig næringsdrivende", "pass": "", "tekst": ["*Dialogfelt:* Inntekten fra næringsvirksomhet varierer, og kommunen må vurdere hvilken inntekt det er forsvarlig å legge til grunn for et langsiktig lån. Vi ber derfor om en skriftlig vurdering fra regnskapsfører av hva du forsvarlig kan ta ut av virksomheten per måned fremover, basert på regnskapet for [de to siste årene] og forventet drift.", "*Vedtak:* Kommunen har lagt til grunn et månedlig uttak på kr [X], i tråd med regnskapsførers vurdering av [dato]."]}, "10.2": {"nr": "10.2", "tittel": "Alle voksne i husstanden må være med", "pass": "At søkerne ønsker å bo sammen, er ikke nok. Alle søkere må hver for seg oppfylle vilkårene.", "tekst": ["Alle voksne som skal bo i boligen, må være med i søknaden og få sin økonomi vurdert. Søknaden viser at [relasjon] skal bo i boligen, men er ikke med som søker. Kommunen kan derfor ikke gjøre en fullstendig vurdering av husstandens økonomi."]}, "10.3": {"nr": "10.3", "tittel": "Foreldre og voksne barn", "pass": "Relasjonen alene er ikke en avslagsgrunn. Avslaget må bygge på at vilkårene ikke er oppfylt for hver søker. Generasjonsbolig kan vurderes.", "tekst": ["Dere har søkt startlån sammen som [forelder og voksent barn]. Flere kan søke startlån sammen, men alle søkerne må fylle vilkårene, og lånet må kunne betjenes gjennom hele låneperioden. Foreldre og voksne barn er ofte i ulike livsfaser, og kommunen har derfor vurdert om dere realistisk kan bo sammen og betjene lånet sammen over tid. [Begrunnelse knyttet til vilkårene.]"]}, "10.4": {"nr": "10.4", "tittel": "Refinansiering", "pass": "Refinansiering forutsetter at søker eier boligen, at det er fare for å miste den, og at samlet lån holder seg innenfor boligens verdi. Kravet til nøktern bolig er mindre strengt enn ved kjøp.", "tekst": ["[Du/Dere] har søkt startlån for å refinansiere [boliglån og annen gjeld]. Startlån kan gis til refinansiering når det bidrar til at husstanden kan bli boende i boligen, lånet kan sikres med pant innenfor boligens verdi, og de samlede bokostnadene etter refinansieringen er på et nivå husstanden klarer å betjene over tid. Boligen er verdsatt til kr [X], og samlet gjeld som ønskes refinansiert er kr [X]. [Vurdering.]"]}};
+const $ = id => document.getElementById(id);
+const på = id => $(id) && $(id).checked;
+const rens = t => t.replace(/^\*[^*]+:\*\s*/, '').replace(/^\[[^\]]+:\]\s*/, '');
+const p = (nr, i) => rens(M[nr].tekst[i]);
+const alle = nr => M[nr].tekst.map(rens);
+const sorter = (a, b) => { const [a1, a2] = a.split('.').map(Number), [b1, b2] = b.split('.').map(Number); return a1 - b1 || a2 - b2; };
+let FELT = [];
+
+function bygg() {
+  const tilsagn = document.querySelector('input[name=type]:checked').value === 'tilsagn';
+  $('avslagvalg').classList.toggle('skjult', tilsagn);
+  $('tilsagnvalg').classList.toggle('skjult', !tilsagn);
+  $('midlvalg').classList.toggle('skjult', !på('midl'));
+  $('egnetvalg').classList.toggle('skjult', !på('egnet'));
+
+  // Feltene i Startskudd, i rekkefølgen de står i brevet
+  FELT = tilsagn
+    ? [['tillegg', 'Tilleggsbegrunnelse for tilsagn'], ['finansiering', 'Finansiering: her kan du skrive fritt'],
+       ['fakta', 'Faktiske forhold'], ['vurdering', 'Vurdering'], ['utbetaling', 'Vilkår for utbetaling: her kan du skrive fritt']]
+    : [['fakta', 'Faktiske forhold'], ['vurdering', 'Vurdering'], ['fritt', 'Her kan du skrive fritt']];
+  const ut = {}, brukt = {};
+  FELT.forEach(([k]) => { ut[k] = []; brukt[k] = []; });
+  const legg = (felt, nr, avsnitt) => {
+    if (!brukt[felt].includes(nr)) brukt[felt].push(nr);
+    ut[felt].push(...(Array.isArray(avsnitt) ? avsnitt : [avsnitt]));
+  };
+  const fordi = [], advarsler = [], ekstraPass = [];
+
+  if (tilsagn) {
+    const endelig = document.querySelector('input[name=tilsagntype]:checked').value === 'endelig';
+    $('fordititel').textContent = 'Velg i Startskudd';
+    fordi.push('Innstilling: Tilsagn');
+    if (!endelig) {
+      legg('tillegg', '7.1', alle('7.1'));
+      legg('finansiering', '7.6', alle('7.6'));
+    } else {
+      legg('utbetaling', '7.7', alle('7.7'));
+    }
+    if (på('lang')) legg('finansiering', '7.5', alle('7.5'));
+    legg('fakta', '2.1', alle('2.1'));
+    legg('vurdering', '7.2', alle('7.2'));
+    if (på('barn')) legg('vurdering', '5.4', alle('5.4'));
+    if (på('samvaer')) legg('vurdering', '5.3', alle('5.3'));
+    if (på('tilskudd')) ekstraPass.push('7.4');
+  } else {
+    $('fordititel').textContent = 'Kryss av i Startskudd';
+    const mg = på('bank') || på('spare') || på('okeinntekt') || på('faaar');
+    const betj = på('lavinntekt') || på('gjeld') || på('midl');
+    const andre = på('noktern') || på('egnet') || på('bosted') || på('botid');
+
+    if (på('bank')) fordi.push('Kan få lån i vanlig bank (rett hjemmelen i «Fordi»-setningen til § 5-2 annet ledd)');
+    if (på('spare')) fordi.push('Ikke utnyttet sitt sparepotensial');
+    if (på('okeinntekt') || på('faaar')) fordi.push('Ikke langvarige problemer med å skaffe seg bolig');
+    if (på('lavinntekt')) fordi.push('For lav inntekt');
+    if (på('gjeld')) fordi.push('Usikret gjeld og/eller Betalingsanmerkninger');
+    if (på('midl')) fordi.push('Midlertidig inntekt eller Usikker inntekt');
+    if (på('noktern')) fordi.push('Boligen anses ikke som nøktern og rimelig for husstanden');
+    if (på('egnet')) fordi.push('Boligen anses ikke egnet til husstanden');
+    if (på('bosted')) fordi.push('Bor ikke i kommunen');
+    if (på('botid')) fordi.push('Har ikke bodd lenge nok i kommunen');
+
+    legg('fakta', '2.1', alle('2.1'));
+
+    // Del 1
+    if (mg) legg('vurdering', '1.3', alle('1.3'));
+    if (mg && betj) legg('vurdering', '1.6', alle('1.6'));
+    if (betj) { if (!mg) legg('vurdering', '1.2', p('1.2', 0)); legg('vurdering', '1.2', p('1.2', 1)); }
+    if (på('bosted')) legg('vurdering', '1.5', alle('1.5'));
+    if (på('botid')) legg('vurdering', '1.4', alle('1.4'));
+    if (på('noktern')) legg('vurdering', '1.7', alle('1.7'));
+    if (på('egnet')) {
+      const v = document.querySelector('input[name=egnetvar]:checked').value;
+      legg('vurdering', '1.8', [p('1.8', 0), p('1.8', v === 'A' ? 1 : 2)]);
+      if (v === 'B' && !betj) advarsler.push('Variant B skal brukes sammen med avslag på betjeningsevne. Kryss også av for en grunn under betjeningsevne.');
+    }
+
+    // Del 3 og 4
+    if (betj && på('sim')) ['3.1', '3.2', '4.1', '4.2'].forEach(n => legg('vurdering', n, alle(n)));
+    if (på('sifo')) legg('vurdering', '4.3', alle('4.3'));
+    if (på('lavinntekt')) {
+      if (på('sim')) legg('vurdering', '4.4', alle('4.4'));
+      else if (!på('gjeld')) legg('vurdering', '1.2', p('1.2', 2)); // 4.7 har regnestykket når gjeld også er krysset av
+    }
+    if (på('hoyere')) legg('vurdering', '4.5', alle('4.5'));
+    if (på('gjeld')) legg('vurdering', '4.7', alle('4.7'));
+    if (på('midl')) {
+      legg('vurdering', '4.6', alle('4.6'));
+      const valg = [['i_aap', 0], ['i_midl', 1], ['i_overtid', 2], ['i_foreldre', 3]].filter(([id]) => på(id));
+      if (valg.length) legg('vurdering', '4.13', valg.map(([, i]) => p('4.13', i)));
+    }
+    if (på('kausjon')) legg('vurdering', '4.8', alle('4.8'));
+    if (på('bank')) legg('vurdering', '4.9', alle('4.9'));
+    if (på('spare')) legg('vurdering', '4.10', alle('4.10'));
+    if (på('okeinntekt')) legg('vurdering', '4.11', alle('4.11'));
+    if (på('faaar')) legg('vurdering', '4.12', alle('4.12'));
+
+    // Del 5
+    if (på('barn')) {
+      if (betj) legg('vurdering', '5.1', alle('5.1'));
+      else if (mg) legg('vurdering', '5.2', på('bank') ? alle('5.2') : [p('5.2', 0)]);
+      else if (andre) {
+        const a = [];
+        if (på('bosted')) a.push(p('5.5', 0));
+        else if (på('botid')) a.push(p('5.5', 1));
+        else a.push(p('5.5', 2));
+        legg('vurdering', '5.5', a);
+      }
+    }
+    if (på('samvaer')) legg('vurdering', '5.3', alle('5.3'));
+
+    // Del 6
+    if (betj) legg('fritt', '6.1', alle('6.1'));
+    if (på('gjeld')) legg('fritt', '6.3', alle('6.3'));
+    if (mg) legg('fritt', '6.2', alle('6.2'));
+    if (på('bosted')) legg('fritt', '6.5', alle('6.5'));
+    if (mg && betj) advarsler.push('Både målgruppe og betjeningsevne er krysset av. Sjekk at begge grunnene faktisk bærer avslaget.');
+    if (!fordi.length) advarsler.push('Kryss av for minst én avslagsgrunn.');
+  }
+
+  // Skriv ut feltene
+  const esc = t => t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/\[([^\]]*)\]/g, '<mark>[$1]</mark>');
+  $('felter').innerHTML = FELT.map(([k, tittel]) => `
+    <div class="panel felt">
+      <div class="felthode"><h2>${tittel}</h2><span class="moduler">${ut[k].length ? 'Moduler: ' + brukt[k].join(', ') : ''}</span>${ut[k].length ? `<button data-mal="${k}">Kopier</button>` : ''}</div>
+      <div class="tekst">${ut[k].length ? ut[k].map(t => '<p>' + esc(t) + '</p>').join('') : '<p class="tom">Ingen tekst fra tekstbanken her. La feltet stå tomt eller skriv selv.</p>'}</div>
+    </div>`).join('');
+  document.querySelectorAll('#felter button[data-mal]').forEach(b => b.addEventListener('click', () => kopier(b, ut[b.dataset.mal])));
+
+  $('fordi').innerHTML = '<ul class="fordi">' + fordi.map(f => '<li>' + f + '</li>').join('') + '</ul>'
+    + advarsler.map(a => '<div class="advarsel">' + a + '</div>').join('');
+
+  const nr = [...new Set(FELT.flatMap(([k]) => brukt[k]).concat(ekstraPass))].sort(sorter);
+  $('passpaa').innerHTML = nr.filter(n => M[n] && M[n].pass)
+    .map(n => '<div><b>' + n + ' ' + M[n].tittel + ':</b> ' + M[n].pass.replace(/\*\*/g, '') + '</div>').join('')
+    || '<p class="tom">Ingen merknader.</p>';
+}
+
+async function kopier(b, avsnitt) {
+  const tekst = avsnitt.join('\n\n');
+  try { await navigator.clipboard.writeText(tekst); }
+  catch (e) { const t = document.createElement('textarea'); t.value = tekst; document.body.appendChild(t); t.select(); document.execCommand('copy'); t.remove(); }
+  b.textContent = 'Kopiert'; b.classList.add('kopiert');
+  setTimeout(() => { b.textContent = 'Kopier'; b.classList.remove('kopiert'); }, 1500);
+}
+$('skjema').addEventListener('change', bygg);
+bygg();
+</script>
+</body>
+</html>
