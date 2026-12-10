@@ -54,7 +54,7 @@
 > - savings to pay down the loan faster, for example in a high-interest account while you have a fixed rate
 
 ## 8.13
-> It can pay to turn the calculation around. If you find a functional home at about NOK [X] because [the bathroom] is old, the rest of your limit can go towards repairing it. Then the loan and the monthly payment are lower, and your surplus is real. The start-up loan can cover necessary repairs, but not ordinary renovation, so we need to assess this together before you bid. If you instead buy a home at your full limit that needs work you cannot afford, the repairs must come out of a budget that is already full.
+> It can pay to turn the calculation around. If you find a functional home at about NOK [X] because [the bathroom] is old, the rest of your limit[ and the grant] can go towards repairing it. Then the loan and the monthly payment are lower, and your surplus is real. The grant can be used for repairs. The start-up loan can cover necessary repairs, but not ordinary renovation, so we need to assess this together before you bid. If you instead buy a home at your full limit that needs work you cannot afford, the repairs must come out of a budget that is already full.
 
 ## 8.1
 > The home you want to buy has not been assessed as modest and suitable for your household. The condition report shows [TG3 on …] [significant deviations in …][, and the surveyor estimates the cost at NOK X], and [as owners you are responsible for maintaining …] [the co-operative has joint debt of NOK X and shared costs of NOK X per month]. I consider that this gives a risk of large, unexpected costs shortly after the purchase, which the household cannot afford.

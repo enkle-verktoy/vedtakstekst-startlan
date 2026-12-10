@@ -342,8 +342,8 @@ Svar i dialogfeltet, på sms eller e-post når søker med finansieringsbevis ber
 > - sparing for å betale ned lånet raskere, for eksempel på en høyrentekonto mens [du/dere] har fastrente
 
 ## 8.13 En rimeligere bolig med oppgraderingsbehov
-! Skjønnsmessig vurdering i den enkelte saken. Startlån dekker nødvendig utbedring, men ikke generell oppussing (veilederen kap. 3.2), og lånet må kunne sikres innenfor boligens verdi etter utbedringen. Sjekk kommunens retningslinjer før du sier at tilskudd kan brukes til utbedring.
-> Det kan lønne seg å snu regnestykket. Finner [du/dere] en funksjonell bolig til ca. kr [X] fordi [badet] er gammelt, kan resten av rammen gå til å utbedre det. Da blir lånet og terminbeløpet lavere, og overskuddet [ditt/deres] er reelt. Startlånet kan dekke nødvendig utbedring, men ikke vanlig oppussing, så dette må vi vurdere sammen før [du/dere] gir bud. Kjøper [du/dere] derimot en bolig til full ramme som trenger arbeid [du/dere] ikke har råd til, må utbedringen dekkes av et budsjett som allerede er fullt.
+! Skjønnsmessig vurdering i den enkelte saken. Startlån dekker nødvendig utbedring, men ikke generell oppussing (veilederen kap. 3.2), og lånet må kunne sikres innenfor boligens verdi etter utbedringen. Kommunens tilskudd kan brukes til utbedringer.
+> Det kan lønne seg å snu regnestykket. Finner [du/dere] en funksjonell bolig til ca. kr [X] fordi [badet] er gammelt, kan resten av rammen[ og tilskuddet] gå til å utbedre det. Da blir lånet og terminbeløpet lavere, og overskuddet [ditt/deres] er reelt. Tilskuddet kan brukes til utbedringer. Startlånet kan dekke nødvendig utbedring, men ikke vanlig oppussing, så dette må vi vurdere sammen før [du/dere] gir bud. Kjøper [du/dere] derimot en bolig til full ramme som trenger arbeid [du/dere] ikke har råd til, må utbedringen dekkes av et budsjett som allerede er fullt.
 
 # Del 9 Dialog, forklaringsplikt og klage
 

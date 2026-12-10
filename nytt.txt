@@ -1,4 +1,5 @@
 # Én endring per linje, nyeste øverst: dato og kort beskrivelse. Øverste linje vises i den gule stripen.
+10.12.2026 8.13: tilskuddet kan brukes til utbedringer
 10.12.2026 8.5 forenklet: rør, elektrisk og ventilasjon samlet, dusjkabinett rettet. 8.6 gjelder også sameie, med tre valg om vedlikeholdsplan
 10.12.2026 Sms og boligkjøp skrives med «jeg». Meldinger under saksbehandling skrives med «vi» i stedet for «kommunen»
 10.12.2026 Funn i tilstandsrapporten: fire nye valg for bad. Vurdering av en konkret bolig skrives med «jeg», ikke «kommunen»
