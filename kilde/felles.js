@@ -45,9 +45,9 @@ function avsnittHtml(a) {
   if (l.every(x => x.startsWith('- '))) return '<ul>' + l.map(x => '<li>' + inline(x.slice(2)) + '</li>').join('') + '</ul>';
   return '<p>' + inline(a) + '</p>';
 }
-// Ett avsnitt til ren tekst for kopiering
+// Ett avsnitt til ren tekst for kopiering. Lenker med tekst blir bare teksten; adresser som står skrevet ut, følger med.
 function avsnittTekst(a) {
-  return a.replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, '$1 ($2)').replace(/\*\*([^*]+)\*\*/g, '$1').replace(/(^|\s)\*([^*\s][^*]*)\*/g, '$1$2');
+  return a.replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, '$1').replace(/\*\*([^*]+)\*\*/g, '$1').replace(/(^|\s)\*([^*\s][^*]*)\*/g, '$1$2');
 }
 async function kopierTekst(knapp, tekst, html) {
   const navn = knapp.textContent;
@@ -87,16 +87,30 @@ function visAlle() {
 }
 
 // Modulnumre i Pass på får tittel bak seg, så man ser hva de viser til uten å åpne hele tekstbanken.
-// Står modulen i lista på siden, kan man klikke for å krysse den av.
+// Står modulen i lista på siden, krysser et klikk den av. Ellers viser klikket teksten i modulen.
 const TITLER = __TITLER__;
 const MODREF = /(?<![\w.§\/-]|kap\. |pkt\. |punkt |kr |fvl\. )(\d{1,2}\.\d{1,2}b?)(?![\d%]|\.\d)/g;
 function modRef(html, egen, klikkbar = () => false) {
   const sett = new Set([egen]);
   return html.split(/(<a\b[\s\S]*?<\/a>|<[^>]+>)/).map((del, i) => i % 2 ? del : del.replace(MODREF, (hel, nr) => {
     if (!TITLER[nr]) return hel;
-    const k = klikkbar(nr);
-    const vis = sett.has(nr) ? '' : ' <span class="modnavn">(' + escH(TITLER[nr]) + ')</span>';
+    const vis = sett.has(nr) ? '' : ' <span class="modnavn">(' + escH(TITLER[nr].t) + ')</span>';
     sett.add(nr);
-    return k ? `<button type="button" class="modref" data-velg="${nr}" title="Kryss av for ${nr}">${nr}${vis}</button>` : `<span class="modref">${nr}${vis}</span>`;
+    return klikkbar(nr) ? `<button type="button" class="modref" data-velg="${nr}" title="Kryss av for ${nr}">${nr}${vis}</button>`
+      : `<button type="button" class="modref" data-vis="${nr}" title="Vis teksten i ${nr}">${nr}${vis}</button>`;
   })).join('');
 }
+// Vis eller skjul teksten i en modul det vises til
+document.addEventListener('click', e => {
+  const b = e.target.closest('button[data-vis]'); if (!b) return;
+  const nr = b.dataset.vis, rad = b.closest('div'), finnes = rad.querySelector(`.modvis[data-nr="${nr}"]`);
+  if (finnes) { finnes.remove(); return; }
+  const tekst = TITLER[nr].x.map(x => tiltale(x));
+  const boks = document.createElement('div');
+  boks.className = 'modvis'; boks.dataset.nr = nr;
+  boks.innerHTML = '<b>' + escH(nr + ' ' + TITLER[nr].t) + '</b> <button type="button" class="lys">Kopier</button> <button type="button" class="lys lukk">Lukk</button>'
+    + tekst.map(avsnittHtml).join('');
+  boks.querySelector('.lukk').addEventListener('click', () => boks.remove());
+  boks.querySelector('button:not(.lukk)').addEventListener('click', ev => kopierTekst(ev.target, tekst.map(avsnittTekst).join('\n\n')));
+  rad.appendChild(boks);
+});

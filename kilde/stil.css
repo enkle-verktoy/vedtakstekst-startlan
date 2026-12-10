@@ -44,6 +44,9 @@
   .modref { font:inherit; color:inherit; background:none; border:0; padding:0; white-space:normal; text-align:left; }
   .modnavn { color:#666; font-style:italic; }
   button.modref { color:#0563C1; cursor:pointer; text-decoration:underline dotted; }
+  .passpaa .modvis { margin:6px 0 2px; padding:8px 10px; border:1px solid #d6e0ea; border-left:3px solid var(--bla); background:#f7fafc; border-radius:4px; }
+  .passpaa .modvis b { color:var(--bla); }
+  .passpaa .modvis p { margin:6px 0 0; }
   .advarsel { background:#FFF4E5; border:1px solid #F0C58A; border-radius:6px; padding:8px 10px; font-size:13px; margin-top:10px; }
   .huske { font-size:13px; margin:0; padding-left:18px; line-height:1.45; }
   footer { font-size:12px; color:var(--gra); padding:0 24px 20px; display:flex; gap:10px; align-items:center; flex-wrap:wrap; }

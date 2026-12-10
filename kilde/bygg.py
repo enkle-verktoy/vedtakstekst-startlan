@@ -58,7 +58,7 @@ def engelsk(nr, tekst):
 def dtekst(n): return [t for t in nr2m[n]['tekst'] if not t.startswith('*Vedtak:*')]
 grupper = [{'navn': navn, 'moduler': [{'nr': n, 'tittel': re.sub(r' \((sms|dialogfelt)[^)]*\)$', '', nr2m[n]['tittel']), 'pass': nr2m[n]['pass'],
             'tekst': dtekst(n), 'fler': n in FLERVALG, 'en': None if n == '9.3' else engelsk(n, dtekst(n))} for n in liste]} for navn, liste in DIALOG]
-TITLER = {m['nr']: re.sub(r' \((sms|dialogfelt)[^)]*\)$', '', m['tittel']) for m in mod}
+TITLER = {m['nr']: {'t': re.sub(r' \((sms|dialogfelt)[^)]*\)$', '', m['tittel']), 'x': m['tekst']} for m in mod}
 stempel = naa.strftime('%Y%m%d%H%M%S')
 oppdater = les('oppdater.html').replace('__STEMPEL__', stempel)
 felles = les('felles.js')
