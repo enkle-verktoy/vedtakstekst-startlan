@@ -86,10 +86,9 @@ Tekstene limes inn i feltet «Vurdering». Startskudd lister regelverket selv un
 
 ## 1.8 Boligen er ikke egnet
 @ **Startskudd:** «Boligen anses ikke egnet til husstanden» · **Hjemmel:** forskriften § 5-3 annet ledd og første ledd bokstav b, retningslinjene pkt. 2.2, veilederen kap. 3.1, 3.2, 3.6 og 6.6.8
-! Variant A gjelder en konkret bolig (se også 8.1). Variant B brukes sammen med 1.2 når husstanden bare kan betjene lån til en bolig som ikke er egnet. Variant B venter på avklaring av romantall (bilag B). Ved utbedringsbehov må vedtaket vise at kommunen har vurdert om kjøp og utbedring kan finansieres sammen (veilederen kap. 3.1 og 6.6.8). Avslaget bygges da på betjeningsevne eller pant, ikke på skjønn om boligen. Bruk kostnadsestimatet i tilstandsrapporten, ikke egne anslag.
-> Boligen skal også være egnet for husstanden. Det betyr at den skal passe for antallet som skal bo der og for husstandens behov over tid. Kommunen skal i kredittvurderingen ta hensyn til utbedringer boligen trenger, og til vanlig vedlikehold i hele lånets løpetid. En bolig husstanden ikke har økonomi til å vedlikeholde, eller som må utbedres kort tid etter kjøpet uten at husstanden kan dekke det, anses ikke som egnet.
-> *Variant A, størrelse:* Boligen [du/dere] har søkt om, er en [X]-roms på [X] kvm, som er for liten for en husstand på [X] personer.
-> *Variant A, tilstand:* Tilstandsrapporten for boligen viser [TG3 på …] [TG2 på …, der det står at utskifting må påregnes]. Takstmannen anslår kostnaden til kr [intervall]. Kommunen har vurdert om utbedringen kan finansieres med startlånet sammen med kjøpet. Startlån kan bare dekke nødvendig utbedring som øker boligens verdi tilsvarende. Med kjøpesum og utbedring blir lånebehovet kr [X]. [Budsjettet viser da et underskudd på kr X per måned.] [Utbedringen vil ikke øke verdien tilsvarende, og lånet kan ikke sikres innenfor boligens verdi.]
+! Variant A gjelder en konkret bolig (se også 8.1). Variant B brukes sammen med 1.2 når husstanden bare kan betjene lån til en bolig som ikke er egnet. Variant B venter på avklaring av romantall (bilag B).
+> Boligen skal også være egnet for husstanden. Det betyr at den skal passe for antallet som skal bo der og for husstandens behov. En bolig husstanden ikke har økonomi til å vedlikeholde eller utbedre, er heller ikke egnet.
+> *Variant A:* Boligen [du/dere] har søkt om, [er en X-roms på X kvm, som er for liten for en husstand på X personer] [har ifølge tilstandsrapporten behov for utbedring av …, som husstanden ikke har økonomi til å dekke].
 > *Variant B:* For en husstand på [X] personer[, med barn i alderen X år,] legger kommunen til grunn minst en [X]-roms bolig. En mindre og rimeligere bolig, som [du/dere] kunne ha betjent, ville ikke dekke husstandens boligbehov.
 
 # Del 2 Faktiske forhold
@@ -122,9 +121,7 @@ Del 3 står rett over budsjettet og forklarer hva kommunen har regnet på. Del 4
 > En nøktern og egnet bolig for husstanden er, avhengig av boligens alder og standard, en [to/tre/fire]-roms bolig med kjøpesum på ca. kr [X] og felleskostnader på ca. kr [X]–[X] per måned.
 
 ## 4.1 Bokostnad
-@ **Hjemmel:** veilederen kap. 6 og 6.6.2
-! Eiendomsskatten øker til 1,9 promille fra 01.01.2027. Oppgi den som estimat, med satsen per romantall i bilag B2 (1-roms 500, 2-roms 600, 3-roms 700, 4-roms 800 kr per måned).
-! Bokostnaden i bilag B1 har ingen post for vedlikehold, og SIFO dekker ikke bolig. Veilederen kap. 6 krever at antatte utgifter til nødvendig vedlikehold på kort og lang sikt tas med i betjeningsevnen. Fagmøtet må avklare en sats, særlig for selveier. Til det er avklart, skal vedtaket ikke si at bokostnaden dekker vedlikehold.
+! Eiendomsskatten øker til 1,9 promille fra 01.01.2027. Oppgi den som estimat, med satsen per romantall i bilag B2 (1-roms 500, 2-roms 600, 3-roms 700, 4-roms 800 kr per måned). Bokostnaden i bilag B1 har ingen post for vedlikehold, og SIFO dekker ikke bolig. Veilederen kap. 6 krever at antatte utgifter til nødvendig vedlikehold på kort og lang sikt tas med i betjeningsevnen. Fagmøtet må avklare en sats, særlig for selveier. Til det er avklart, skal vedtaket ikke si at bokostnaden dekker vedlikehold.
 > Kommunens beregnede bokostnad for en husstand på [X] personer er lagt inn i budsjettet. Bokostnaden tar høyde for felleskostnader eller kommunale avgifter, strøm og forsikring. [Eiendomsskatt er estimert til kr X per måned.]
 
 ## 4.2 SIFO-budsjettet
@@ -236,9 +233,8 @@ Det finnes to tilsagn: finansieringsbevis (7.1, 7.2, 5.4, 7.6, ev. 7.5) og endel
 > Kommunen vurderer at [du/dere] er i målgruppen for startlån. [Du/Dere] [har ikke egenkapital og] får ikke lån eller tilstrekkelig lån til en nøktern og egnet bolig i ordinær bank, og finansieringsproblemene ventes å være langvarige. Budsjettet viser at [du/dere] kan betjene lånet over tid og fortsatt ha nødvendige midler til livsopphold. [Du/Dere] oppfyller kravet om botid i kommunens retningslinjer. Kommunen har gått gjennom lånets betydning og mulige konsekvenser med [deg/dere], i tråd med forklaringsplikten i finansavtaleloven. Kommunen har innhentet opplysninger fra Gjeldsregisteret og kredittopplysninger [dato], og disse ligger ved saken.
 
 ## 7.2 Nøktern og egnet bolig, innvilgelse
-! Felt: «Vurdering». Ved borettslag inngår andel fellesgjeld i kjøpesummen. Siste avsnitt om vedlikehold bygger på veilederen kap. 11.2.
+! Felt: «Vurdering». Ved borettslag inngår andel fellesgjeld i kjøpesummen.
 > Startlånet er beregnet ut fra hva kommunen vurderer som en nøktern og egnet bolig for husstanden [din/deres]. For en husstand på [X] personer legger kommunen til grunn en [to/tre/fire]-roms bolig med kjøpesum inntil ca. kr [X], inkludert eventuell andel fellesgjeld, og felleskostnader på ca. kr [X] per måned.
-> [Som eier har [du/dere] ansvar for å holde boligen ved like. Kommunen har pant i boligen og kan kreve at den holdes ved like og er fullverdiforsikret.]
 
 ## 7.3 Rentevalg, overkurs og underkurs
 ! Ikke i bruk før kommuneadvokaten har avklart praksis (fagmøte 06.10.2026, sak 4). Alternativ B er Husbankens eksempelklausul, gjengitt ordrett.
@@ -518,7 +514,7 @@ B3 angir et minimum, ikke det ideelle. En mindre bolig kan likevel være bedre f
 
 | Versjon | Dato | Endring | Ansvarlig |
 |---|---|---|---|
-| 6 | 10.12.2026 | Vedlikehold: 4.1 sier ikke lenger at bokostnaden dekker vedlikehold, fordi bilag B ikke har en slik post. Sats må avklares i fagmøtet. 1.8 rettet til veilederen kap. 6.6.8 og vurderer kjøp og utbedring samlet. 3.2, 7.2, 8.1, 8.4, 8.5, 8.7, 8.9, 8.12 og 8.13 justert: kostnadsestimat fra tilstandsrapporten, hvitevarer i SIFO, du/dere rettet. | BH |
+| 6 | 10.12.2026 | Vedlikehold: 4.1 sier ikke lenger at bokostnaden dekker vedlikehold, fordi bilag B ikke har en slik post. Sats må avklares i fagmøtet. Hjemmel i 1.8 rettet til veilederen kap. 6.6.8. 3.2, 8.1, 8.4, 8.5, 8.7, 8.9, 8.12 og 8.13 justert: kostnadsestimat fra tilstandsrapporten, hvitevarer i SIFO, du/dere rettet. | BH |
 | 5 | 10.12.2026 | Del 8 utvidet med vurdering av en konkret bolig (8.3 til 8.13). Nye moduler om boligkjøp, visning, budrunde, tilslag og Intrum (11.6 til 11.12). 9.8 fjernet, Startskudd sender selv påminnelser. 9.2 og 9.2a slått sammen, med lenke til budsjettverktøyet i stedet for informasjonsskrivet om SIFO. Ny 7.8, 11.13 og 11.14 om IN-ordning, utbetaling og trekkdato. Ny 7.9 om forbruk justert etter forklaringssamtalen. Lenken til Intrum rettet til https://minelaan.intrum.no (minesider.intrum.no er Intrums sider for saker, ikke for lån). | BH |
 | 4 | 10.12.2026 | Nye meldinger i dialogfeltet: 9.2a, 9.2b, 9.5, 9.6 og 9.7. Ny del 11 om boligkjøp og korte meldinger (11.1 til 11.5). Tekstbanken ligger nå som kilde på GitHub, og appen og Word-fila lages fra den. Appen har fått egen fane for dialog og sms, og knapp for du eller dere. 4.10 og 10.2 oppdatert. | BH |
 | 3 | 26.11.2026 | Ny tekstbank med hurtigoversikt, felt i Startskudd og eget avkrysningsverktøy (HTML). Tidligere versjon er arkivert. To typer tilsagn (7.6, 7.7), 7.4 rettet: tilskudd tilbakebetales i sin helhet. Ny 5.5. 1.1 fjernet. Ny formulering om målgruppe i 1.2 og 1.6. Bilag A, C og E flyttet ut. Målgruppe og forklaringsplikt lagt inn i 1.2 og 7.1. Ny 7.5 etter kommunestyresak 031/25. 7.4 og 4.4 oppdatert. | BH |

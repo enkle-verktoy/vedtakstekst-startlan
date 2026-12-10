@@ -1,5 +1,5 @@
 # Én endring per linje, nyeste øverst: dato og kort beskrivelse. Øverste linje vises i den gule stripen.
-10.12.2026 Vedlikehold: 4.1 sier ikke lenger at bokostnaden dekker vedlikehold. 1.8 vurderer kjøp og utbedring samlet. Del 8 bruker kostnadsestimatet i tilstandsrapporten
+10.12.2026 Vedlikehold: 4.1 sier ikke lenger at bokostnaden dekker vedlikehold. Rettet feil i 1.8 Variant B og Pass på i 4.1. Del 8 bruker kostnadsestimatet i tilstandsrapporten
 10.12.2026 Ny 7.9 om forbruk justert etter forklaringssamtalen (kryss av under Tilsagn). 7.8 og 11.13 viser til forretningsføreren, BORI eller OBOS
 10.12.2026 IN-ordning: ny 7.8 i vedtaket (kryss av under Tilsagn) og 11.13 i dialog. Ny 11.14 om utbetaling og trekkdato. Lenken til Intrum rettet til minelaan.intrum.no
 10.12.2026 Søkefelt i Dialog og sms. IN-ordning forklart i 8.6, og påminnelse om IN-innbetaling i 11.11
