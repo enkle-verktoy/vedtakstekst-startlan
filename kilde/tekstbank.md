@@ -20,7 +20,7 @@ Finn raden som passer saken, og bruk modulene i rekkefølgen de står. Tall i pa
 | Tilsagn: finansieringsbevis eller endelig tilsagn | Tilsagn | Finansieringsbevis: 2.1 · 7.1 · 7.2 · 5.4 · 7.6 · (7.5). Endelig tilsagn: 7.2 · 7.7 |
 | Vurdering av en konkret bolig | – | Godkjent: 8.3. Ikke godkjent: 8.1 eller 8.2. Etter behov: 8.4 til 8.13 |
 | Dialog: foreløpig svar | – | 9.1 |
-| Dialog: budsjettet må avklares | – | 9.2 (SIFO-vedlegg) · 9.2a · 9.2b |
+| Dialog: budsjettet må avklares | – | 9.2 · 9.2b |
 | Dialog: søknaden mangler noe | – | 9.5 · 9.6 |
 | Dialog: mangler noe, men vilkårene ser ikke ut til å være oppfylt | – | 9.7 |
 | Klage, vedtaket opprettholdes | – | 9.4 |
@@ -155,7 +155,7 @@ Del 3 står rett over budsjettet og forklarer hva kommunen har regnet på. Del 4
 > Husstanden har en samlet brutto årsinntekt på ca. kr [X] [og egenkapital på kr X]. En nøktern og egnet bolig for husstanden koster ca. kr [X]. Ut fra bankenes regler om lån på inntil fem ganger brutto inntekt, krav til betjeningsevne og krav til egenkapital vurderer kommunen at [du/dere] har mulighet til å få boliglån i ordinær bank [eventuelt etter noe mer egen sparing]. [Søknaden inneholder ikke avslag eller finansieringsbevis fra bank som viser noe annet.]
 
 ## 4.10 Ubenyttet sparepotensial
-! Overskudd uten sparing må avklares før vedtak (9.2a). Vedtaket må si om kommunen bygger på betjeningsevne eller målgruppe.
+! Overskudd uten sparing må avklares før vedtak (9.2). Vedtaket må si om kommunen bygger på betjeningsevne eller målgruppe.
 > Budsjettet [ditt/deres] viser et månedlig overskudd på ca. kr [X] etter dagens bokostnader og SIFOs referansebudsjett. Over [periode] tilsvarer det et sparepotensial på ca. kr [X]. Søknaden viser oppspart egenkapital på kr [X]. Kommunen vurderer at [du/dere] ikke har utnyttet sparepotensialet, og at [du/dere] ved å spare videre vil kunne oppfylle bankenes krav til egenkapital innen rimelig tid.
 
 ## 4.11 Ubenyttet inntektspotensial
@@ -336,13 +336,13 @@ Vi innhenter opplysninger skriftlig. Telefon tilbys bare som et lavterskel alter
 ## 9.1 Foreløpig svar
 > Vi har mottatt søknaden [din/deres] om startlån. På grunn av [mange søknader/stor pågang/saksbehandlingsmengde] [behov for flere opplysninger] kan vi ikke behandle den før [tidspunkt]. Vi tar kontakt dersom vi trenger flere opplysninger.
 
-## 9.2 Budsjettet må avklares (SIFO-vedlegg)
-! Vis til oversikten «Dagens månedsbudsjett», som søker ser i sin egen søknad. Det utdypende informasjonsskrivet om SIFO ligger i samme mappe («Mal_Informasjonsskriv_SIFO»). Kontoutskrifter kan etterspørres når det trengs, avgrenset til en periode.
-> Vi har gått gjennom søknaden [din/deres] og lastet opp et vedlegg med informasjon om budsjettet. Vi ber om at [du/dere] leser vedlegget nøye. Det forklarer hvordan kommunen vurderer budsjettet, hva SIFO-postene skal dekke, og hvilke poster vi ber [deg/dere] se nærmere på. Vi ber om svar her i dialogfeltet innen frist, eller at [du/dere] laster opp et oppdatert vedlegg i søknaden.
-
-## 9.2a Overskudd uten tilsvarende sparing
-! Brukes når «Dagens månedsbudsjett» viser et overskudd som er klart høyere enn oppgitt sparing. Er SIFO-postene også satt ned, bruk 9.2 og legg ved informasjonsskrivet. Svaret avgjør om saken gjelder betjeningsevne (forbruket er høyere enn oppgitt) eller sparepotensial (4.10). Kontoutskrifter er ikke fast praksis. Be bare om dem når forklaringen ikke er nok, og avgrens perioden.
-> Vi har gått gjennom budsjettet i søknaden [din/deres]. Oversikten «Dagens månedsbudsjett» viser et overskudd på ca. kr [X] per måned etter dagens boutgifter og forbruk. Søknaden viser at [du/dere] sparer kr [X] per måned og har kr [X] i oppspart egenkapital. Vi ber om en forklaring på hva resten av overskuddet går til. [Vi har lastet opp et vedlegg som forklarer hvordan kommunen vurderer budsjettet. Les det gjerne før [du/dere] svarer.] [Kontoutskrifter for [periode] som viser forbruk og sparing, kan også lastes opp.] Svar her i dialogfeltet, eller last opp et vedlegg i søknaden, innen [frist].
+## 9.2 Budsjettet må avklares
+! Velg det som gjelder, og hent tallene fra «Dagens månedsbudsjett» i søknaden. Lenken går til budsjettverktøyet, der søker ser hva hver SIFO-post skal dekke, fyller inn eget budsjett og lagrer det som PDF. Verktøyet erstatter informasjonsskrivet om SIFO. Svaret avgjør om saken gjelder betjeningsevne (forbruket er høyere enn oppgitt) eller sparepotensial (4.10). Kontoutskrifter bare når forklaringen ikke er nok, og avgrens perioden. Gjeld som ikke er oppgitt i søknaden: 9.2b.
+> Vi har gått gjennom budsjettet i søknaden [din/deres], og vi trenger at [du/dere] ser på det på nytt.
+> *Reduserte poster:* I søknaden er [flere av postene] [postene for …] i forbruksbudsjettet satt ned med til sammen ca. kr [X] i måneden sammenlignet med SIFOs referansebudsjett. SIFO er et budsjett for hele året og skal også dekke utgifter som kommer sjelden. Er forbruket [ditt/deres] faktisk lavere, bør det vises som sparing.
+> *Overskudd uten sparing:* Budsjettet i søknaden viser et overskudd på ca. kr [X] i måneden. Søknaden viser at [du/dere] sparer kr [X] i måneden og har kr [X] i oppspart egenkapital[, men vi ser ikke tilsvarende sparing på konto]. Vi trenger å vite hva resten av overskuddet går til.
+> *Gjeld:* Søknaden viser [forbruksgjeld] [kredittkortgjeld] på ca. kr [X], med nedbetaling på kr [X] i måneden. Kommunen legger vekt på hva gjelden er brukt til, fordi den kan si noe om hvordan forbruket faktisk har vært sammenlignet med budsjettet.
+> Vi ber [deg/dere] sette opp budsjettet på nytt i budsjettverktøyet vårt: https://enkle-verktoy.github.io/boligskolen/budsjett/ Der står det hva hver post skal dekke. Fyll inn det [du/dere] faktisk bruker, skriv gjerne en kommentar der en post er lavere enn SIFO, og lagre budsjettet som PDF. Last opp PDF-en i søknaden innen [frist]. [Kontoutskrifter for [periode] som viser forbruk og sparing, kan også lastes opp.]
 
 ## 9.2b Gjeld som ikke er oppgitt, eller som må forklares
 ! Brukes når Gjeldsregisteret viser forbrukslån, kredittkort eller annen usikret gjeld som ikke står i søknaden, eller når gjelden må forklares. Spør bare om hva gjelden er brukt til når det har betydning for vurderingen. Høy forbruksgjeld sammen med lavt SIFO-budsjett kan tyde på at forbruket er høyere enn budsjettet viser (4.3). Ved betalingsanmerkninger: be om nedbetalingsplan eller dokumentasjon på at kravet er betalt.
@@ -493,7 +493,7 @@ B3 angir et minimum, ikke det ideelle. En mindre bolig kan likevel være bedre f
 
 | Versjon | Dato | Endring | Ansvarlig |
 |---|---|---|---|
-| 5 | 10.12.2026 | Del 8 utvidet med vurdering av en konkret bolig (8.3 til 8.13). Nye moduler om boligkjøp, visning, budrunde, tilslag og Intrum (11.6 til 11.12). 9.8 fjernet, Startskudd sender selv påminnelser. Lenke til Intrum i 7.7. | BH |
+| 5 | 10.12.2026 | Del 8 utvidet med vurdering av en konkret bolig (8.3 til 8.13). Nye moduler om boligkjøp, visning, budrunde, tilslag og Intrum (11.6 til 11.12). 9.8 fjernet, Startskudd sender selv påminnelser. 9.2 og 9.2a slått sammen, med lenke til budsjettverktøyet i stedet for informasjonsskrivet om SIFO. Lenke til Intrum i 7.7. | BH |
 | 4 | 10.12.2026 | Nye meldinger i dialogfeltet: 9.2a, 9.2b, 9.5, 9.6 og 9.7. Ny del 11 om boligkjøp og korte meldinger (11.1 til 11.5). Tekstbanken ligger nå som kilde på GitHub, og appen og Word-fila lages fra den. Appen har fått egen fane for dialog og sms, og knapp for du eller dere. 4.10 og 10.2 oppdatert. | BH |
 | 3 | 26.11.2026 | Ny tekstbank med hurtigoversikt, felt i Startskudd og eget avkrysningsverktøy (HTML). Tidligere versjon er arkivert. To typer tilsagn (7.6, 7.7), 7.4 rettet: tilskudd tilbakebetales i sin helhet. Ny 5.5. 1.1 fjernet. Ny formulering om målgruppe i 1.2 og 1.6. Bilag A, C og E flyttet ut. Målgruppe og forklaringsplikt lagt inn i 1.2 og 7.1. Ny 7.5 etter kommunestyresak 031/25. 7.4 og 4.4 oppdatert. | BH |
 | 2 | 23.11.2026 | Ny 1.4 og 1.5. Nye 1.7 og 1.8. Avkrysning i Startskudd lagt inn i del 1. | BH |

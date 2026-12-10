@@ -13,11 +13,11 @@ APP = 'https://enkle-verktoy.github.io/vedtakstekst-startlan/'
 DIALOG = [
     ('Vurdering av en konkret bolig', ['8.3', '8.4', '8.5', '8.6', '8.7', '8.8', '8.9', '8.10', '8.11', '8.12', '8.13', '8.1', '8.2']),
     ('Boligkjøp og sms', ['11.6', '11.7', '11.8', '11.9', '11.10', '11.11', '11.12', '11.1', '11.2', '11.3', '11.4', '11.5']),
-    ('Under saksbehandling', ['9.1', '9.2', '9.2a', '9.2b', '9.5', '9.6', '9.7']),
+    ('Under saksbehandling', ['9.1', '9.2', '9.2b', '9.5', '9.6', '9.7']),
     ('Næringsdrivende', ['10.1']),
     ('Notat og klage', ['9.3', '9.4']),
 ]
-FLERVALG = {'8.5', '8.6'}  # her kan flere varianter krysses av
+FLERVALG = {'8.5', '8.6', '9.2'}  # her kan flere varianter krysses av
 VEDTAK_IKKE = {'7.4'}  # moduler uten tekst brukes bare i Pass på
 
 naa = datetime.now(ZoneInfo('Europe/Oslo'))
