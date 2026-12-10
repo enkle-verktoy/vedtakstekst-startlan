@@ -74,10 +74,21 @@
 > As a rough guide, about NOK 100,000 below the asking price is often realistic, but rarely much more. It depends mostly on how many people are interested, and whether you are the only bidder. We are happy to follow you through the bidding. Let us know before you place a bid, send us screenshots of the bids as they come in, and tell us if other bids come in. You must not bid more than we have approved. [If you have registered a pre-emption claim (forkjøpsrett), you cannot bid on other homes until the pre-emption has been settled on [date].]
 
 ## 11.11
-> Congratulations! When you sign the purchase contract, tick the box for home buyer's insurance (boligkjøperforsikring). The settlement form from the estate agent only needs approximate amounts. It is used to check that the money comes from a legal source. You must transfer all of your own capital. [The home has an IN scheme. Before [date] you must email the managing agent and ask to pay off your whole share of the joint debt.] Upload the purchase contract in your application, and we will prepare the final approval. Read it carefully and accept it, and we will send the loan documents. Afterwards you will get a text message from Intrum, the municipality's loan administrator, with a link to sign. You can see an overview of your loan at https://minesider.intrum.no.
+> Congratulations! When you sign the purchase contract, tick the box for home buyer's insurance (boligkjøperforsikring). The settlement form from the estate agent only needs approximate amounts. It is used to check that the money comes from a legal source. You must transfer all of your own capital. [The home has an IN scheme. We will tell you how the joint debt is to be paid off.] Upload the purchase contract in your application, and we will prepare the final approval. Read it carefully and accept it, and we will send the loan documents. Afterwards you will get a text message from Intrum, the municipality's loan administrator, with a link to sign. You can see an overview of your loan at https://minelaan.intrum.no.
+
+## 11.13
+> Your decision requires your whole share of the joint debt to be paid off on [date]. This is how you do it:
+> - Email the managing agent ([email address]) in [month]. Write that you want to pay off the joint debt in full, and ask for an agreement on individual repayment (IN).
+> - Sign the agreement electronically when it arrives, and send it to us.
+> - Pay the invoice for the set-up fee by the deadline. You may be entitled to a deduction for it in your tax return.
+> - When the managing agent sends payment information[ in January], send it to us. We forward it to Intrum, who pays the amount. The money is set aside in your loan and has not been paid out yet.
+> [The shared costs are reduced from the month after the payment. If you have already received a bill for shared costs for that month, you can disregard it.]
+
+## 11.14
+> Intrum, the municipality's loan administrator, pays out the loan a few days before you take over the home, and sends the documents to the estate agent. You chose the payment date when you signed the loan documents. You can change it in your online account with Intrum, https://minelaan.intrum.no, or send them a message there. Until the loan has been paid out, the online account does not show the correct interest rate and monthly amount. Remember to change your tax card when you have taken over the home.
 
 ## 11.12
-> Questions about invoices and repayment of the start-up loan go to Intrum, the municipality's loan administrator. Log in at https://minesider.intrum.no to see your loan and contact them. If you have problems paying, or need a period without instalments, please contact us.
+> Questions about invoices and repayment of the start-up loan go to Intrum, the municipality's loan administrator. Log in at https://minelaan.intrum.no to see your loan and contact them. If you have problems paying, or need a period without instalments, please contact us.
 
 ## 11.1
 > Many co-operative homes are sold with pre-emption rights (forkjøpsrett) for members of a housing co-operative, such as BORI and OBOS. Anyone can become a member, and the earlier you join, the better your place in the queue. Read more at https://www.bori.no and https://www.obos.no. Regards, Boligkontoret, Lørenskog kommune

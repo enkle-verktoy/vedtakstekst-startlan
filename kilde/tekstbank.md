@@ -17,7 +17,7 @@ Finn raden som passer saken, og bruk modulene i rekkefølgen de står. Tall i pa
 | Avslag: bor ikke i Lørenskog | Bor ikke i kommunen | 1.5 · 2.1 · 6.5 |
 | Avslag: boligen er for dyr | Boligen anses ikke som nøktern og rimelig for husstanden | 1.7 · 2.1 |
 | Avslag: boligen passer ikke for husstanden | Boligen anses ikke egnet til husstanden | 1.8 · 2.1 |
-| Tilsagn: finansieringsbevis eller endelig tilsagn | Tilsagn | Finansieringsbevis: 2.1 · 7.1 · 7.2 · 5.4 · 7.6 · (7.5). Endelig tilsagn: 7.2 · 7.7 |
+| Tilsagn: finansieringsbevis eller endelig tilsagn | Tilsagn | Finansieringsbevis: 2.1 · 7.1 · 7.2 · 5.4 · 7.6 · (7.5). Endelig tilsagn: 7.2 · 7.7 (+ 7.8 ved IN-ordning) |
 | Vurdering av en konkret bolig | – | Godkjent: 8.3. Ikke godkjent: 8.1 eller 8.2. Etter behov: 8.4 til 8.13 |
 | Dialog: foreløpig svar | – | 9.1 |
 | Dialog: budsjettet må avklares | – | 9.2 · 9.2b |
@@ -25,7 +25,7 @@ Finn raden som passer saken, og bruk modulene i rekkefølgen de står. Tall i pa
 | Dialog: mangler noe, men vilkårene ser ikke ut til å være oppfylt | – | 9.7 |
 | Klage, vedtaket opprettholdes | – | 9.4 |
 | Næringsdrivende, voksne i husstanden, forelder og barn, refinansiering | – | 10.1–10.4 |
-| Boligkjøp: boligbyggelag, forkjøp, visning, budrunde, tilslag, Intrum | – | 11.1 til 11.4 og 11.6 til 11.12 |
+| Boligkjøp: boligbyggelag, forkjøp, visning, budrunde, tilslag, IN-ordning, Intrum | – | 11.1 til 11.4 og 11.6 til 11.14 |
 | Sms: varsel om ny melding | – | 11.5 |
 
 # Slik bruker du tekstbanken
@@ -257,7 +257,13 @@ Ingen egen tekst. Bruk teksten Startskudd fyller inn.
 
 ## 7.7 Endelig tilsagn, boligen er kjøpt
 ! Felt: «Vilkår for utbetaling», fritt felt. Brukes når søker har kjøpt bolig og skal godta vedtaket. Vurderingen av boligen står i «Vurdering» (7.2).
-> Les gjennom vedtaket nøye, særlig vilkårene for utbetaling, sikkerhet og nedbetalingsplanen, og godta vedtaket i søknaden. Deretter får [du/dere] en sms fra Intrum, som er kommunens låneforvalter, med lenke til å signere lånedokumentene. På https://minesider.intrum.no kan [du/dere] se oversikt over lånet og kontakte Intrum.
+> Les gjennom vedtaket nøye, særlig vilkårene for utbetaling, sikkerhet og nedbetalingsplanen, og godta vedtaket i søknaden. Deretter får [du/dere] en sms fra Intrum, som er kommunens låneforvalter, med lenke til å signere lånedokumentene. På https://minelaan.intrum.no kan [du/dere] se oversikt over lånet og kontakte Intrum.
+
+## 7.8 IN-ordning, endelig tilsagn
+! Felt: «Vurdering». Brukes ved endelig tilsagn når boligen har IN-ordning og vedtaket forutsetter at fellesgjelden innbetales. Hent dato, beløp og e-postadresse fra forretningsføreren. Beløpet til innbetalingen holdes igjen i lånet hos Intrum til innbetalingen skjer, med litt ekstra i tilfelle gebyrene endres. Gi søker framgangsmåten i dialogfeltet (11.13).
+> Budsjettet viser boutgifter på kr [X] i måneden. Dette er boutgiftene [du/dere] får når fellesgjelden er innbetalt gjennom IN-ordningen: felleskostnader på kr [X] og eiendomsskatt på kr [X], i tillegg til en liten buffer for økninger. [Eiendomsskatten betales fire ganger i året, så det er lurt å sette av penger til den hver måned, slik som de andre postene i forbruksbudsjettet.]
+> Fellesgjelden kan innbetales [dato]. Det er et vilkår i dette vedtaket at [du/dere] innbetaler hele [din/deres] del av fellesgjelden. [Du/Dere] må sende e-post til forretningsføreren ([e-postadresse]) i [måned] og be om å innfri fellesgjelden i sin helhet og få tilsendt avtale om individuell nedbetaling. Avtalen signeres elektronisk og sendes til saksbehandler. Når forretningsføreren sender betalingsinformasjon, sender [du/dere] den til saksbehandler, som sender den videre til Intrum. Resten av den innvilgede finansieringen blir da betalt til forretningsføreren, og felleskostnadene blir redusert til beløpet over.
+> Frem til innbetalingen har [du/dere] felleskostnader på omtrent kr [X] i måneden og et tilsvarende lavere lån. Til sammen blir boutgiftene omtrent de samme.
 
 # Del 8 Vurdering av en konkret bolig (dialogfelt)
 
@@ -442,12 +448,25 @@ Sms sendes fra jobbtelefonen og kan registreres i Startskudd ved behov.
 > Som en pekepinn er ca. kr 100 000 under prisantydning ofte realistisk, men sjelden særlig mer. Det avhenger mest av hvor mange som er interessert, og om [du/dere] er alene i budrunden. Vi følger [deg/dere] gjerne i budrunden. Gi beskjed før [du/dere] legger inn bud, send skjermbilde av budene underveis, og si fra hvis det kommer andre bud. [Du/Dere] skal ikke by over det vi har godkjent. [Har [du/dere] meldt forkjøp, kan [du/dere] ikke by på andre boliger før forkjøpsretten er avklart [dato].]
 
 ## 11.11 Tilslag
-! Oppgjørsskjemaet er hvitvaskingskontroll, beløpene trenger ikke være nøyaktige. Søker skal overføre hele egenkapitalen. Kommunen kan ikke kompensere på annen måte.
-> Gratulerer! Når [du/dere] signerer kjøpekontrakten, kryss av for at [du/dere] ønsker boligkjøperforsikring. Oppgjørsskjemaet fra megler trenger bare omtrentlige beløp. Det er for å sjekke at pengene har en lovlig opprinnelse. [Du/Dere] må overføre hele egenkapitalen. [Boligen har IN-ordning. Før [dato] må [du/dere] sende e-post til forretningsføreren og be om å betale inn hele [din/deres] del av fellesgjelden.] Last opp kjøpekontrakten i søknaden, så lager vi endelig tilsagn. Les det nøye og godta det, så sender vi lånepapirene. Etterpå får [du/dere] en sms fra Intrum, som er kommunens låneforvalter, med lenke for å signere. Oversikt over lånet finner [du/dere] på https://minesider.intrum.no.
+! Oppgjørsskjemaet er hvitvaskingskontroll, beløpene trenger ikke være nøyaktige. Søker skal overføre hele egenkapitalen. Kommunen kan ikke kompensere på annen måte, men overskuddet frem til overtakelse kan brukes til flytting. IN-ordning: 7.8 i vedtaket og 11.13 i dialogfeltet.
+> Gratulerer! Når [du/dere] signerer kjøpekontrakten, kryss av for at [du/dere] ønsker boligkjøperforsikring. Oppgjørsskjemaet fra megler trenger bare omtrentlige beløp. Det er for å sjekke at pengene har en lovlig opprinnelse. [Du/Dere] må overføre hele egenkapitalen. [Boligen har IN-ordning. Vi gir [deg/dere] beskjed om hvordan fellesgjelden skal betales inn.] Last opp kjøpekontrakten i søknaden, så lager vi endelig tilsagn. Les det nøye og godta det, så sender vi lånepapirene. Etterpå får [du/dere] en sms fra Intrum, som er kommunens låneforvalter, med lenke for å signere. Oversikt over lånet finner [du/dere] på https://minelaan.intrum.no.
+
+## 11.13 IN-ordning: slik betaler du inn fellesgjelden
+! Sendes når endelig tilsagn har vilkår om innbetaling av fellesgjeld (7.8). Siste avsnitt bygger på OBOS sin framgangsmåte. Sjekk den hos andre forretningsførere.
+> Vedtaket [ditt/deres] forutsetter at hele [din/deres] del av fellesgjelden betales inn [dato]. Slik gjør [du/dere] det:
+> - Send e-post til forretningsføreren ([e-postadresse]) i [måned]. Skriv at [du/dere] ønsker å innfri fellesgjelden i sin helhet, og be om avtale om individuell nedbetaling.
+> - Signer avtalen elektronisk når den kommer, og send den til oss.
+> - Betal fakturaen for etableringskostnaden innen fristen. [Du/Dere] kan ha krav på fradrag for den på skattemeldingen.
+> - Når forretningsføreren sender betalingsinformasjon[ i januar], sender [du/dere] den til oss. Vi sender den videre til Intrum, som betaler inn beløpet. Pengene er satt av i lånet [ditt/deres] og er ikke utbetalt ennå.
+> [Felleskostnadene blir redusert fra måneden etter innbetalingen. Har [du/dere] allerede fått krav på felleskostnader for den måneden, skal det sees bort fra.]
+
+## 11.14 Utbetaling av lånet og trekkdato
+! Brukes når søker spør når lånet utbetales, eller vil endre trekkdato.
+> Intrum, som er kommunens låneforvalter, utbetaler lånet noen dager før overtakelse og sender dokumentasjonen til megler. Trekkdatoen valgte [du/dere] da [du/dere] signerte lånedokumentene. [Du/Dere] kan endre den i nettbanken hos Intrum, https://minelaan.intrum.no, eller sende dem en melding der. Før lånet er utbetalt, viser nettbanken ikke riktig rente og månedsbeløp. Husk å endre skattekortet når [du/dere] har overtatt boligen.
 
 ## 11.12 Spørsmål om faktura og betaling av lånet
 ! Betalingsproblemer og avdragsfrihet behandles av kommunen.
-> Spørsmål om faktura og nedbetaling av startlånet går til Intrum, som er kommunens låneforvalter. Logg inn på https://minesider.intrum.no for å se lånet og kontakte dem. Får [du/dere] problemer med å betale, eller trenger [du/dere] avdragsfrihet, ta kontakt med oss.
+> Spørsmål om faktura og nedbetaling av startlånet går til Intrum, som er kommunens låneforvalter. Logg inn på https://minelaan.intrum.no for å se lånet og kontakte dem. Får [du/dere] problemer med å betale, eller trenger [du/dere] avdragsfrihet, ta kontakt med oss.
 
 # Bilag B Nøktern og egnet bolig
 
@@ -493,7 +512,7 @@ B3 angir et minimum, ikke det ideelle. En mindre bolig kan likevel være bedre f
 
 | Versjon | Dato | Endring | Ansvarlig |
 |---|---|---|---|
-| 5 | 10.12.2026 | Del 8 utvidet med vurdering av en konkret bolig (8.3 til 8.13). Nye moduler om boligkjøp, visning, budrunde, tilslag og Intrum (11.6 til 11.12). 9.8 fjernet, Startskudd sender selv påminnelser. 9.2 og 9.2a slått sammen, med lenke til budsjettverktøyet i stedet for informasjonsskrivet om SIFO. Lenke til Intrum i 7.7. | BH |
+| 5 | 10.12.2026 | Del 8 utvidet med vurdering av en konkret bolig (8.3 til 8.13). Nye moduler om boligkjøp, visning, budrunde, tilslag og Intrum (11.6 til 11.12). 9.8 fjernet, Startskudd sender selv påminnelser. 9.2 og 9.2a slått sammen, med lenke til budsjettverktøyet i stedet for informasjonsskrivet om SIFO. Ny 7.8, 11.13 og 11.14 om IN-ordning, utbetaling og trekkdato. Lenken til Intrum rettet til https://minelaan.intrum.no (minesider.intrum.no er Intrums sider for saker, ikke for lån). | BH |
 | 4 | 10.12.2026 | Nye meldinger i dialogfeltet: 9.2a, 9.2b, 9.5, 9.6 og 9.7. Ny del 11 om boligkjøp og korte meldinger (11.1 til 11.5). Tekstbanken ligger nå som kilde på GitHub, og appen og Word-fila lages fra den. Appen har fått egen fane for dialog og sms, og knapp for du eller dere. 4.10 og 10.2 oppdatert. | BH |
 | 3 | 26.11.2026 | Ny tekstbank med hurtigoversikt, felt i Startskudd og eget avkrysningsverktøy (HTML). Tidligere versjon er arkivert. To typer tilsagn (7.6, 7.7), 7.4 rettet: tilskudd tilbakebetales i sin helhet. Ny 5.5. 1.1 fjernet. Ny formulering om målgruppe i 1.2 og 1.6. Bilag A, C og E flyttet ut. Målgruppe og forklaringsplikt lagt inn i 1.2 og 7.1. Ny 7.5 etter kommunestyresak 031/25. 7.4 og 4.4 oppdatert. | BH |
 | 2 | 23.11.2026 | Ny 1.4 og 1.5. Nye 1.7 og 1.8. Avkrysning i Startskudd lagt inn i del 1. | BH |
