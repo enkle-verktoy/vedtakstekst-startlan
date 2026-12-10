@@ -77,12 +77,8 @@
 > Congratulations! When you sign the purchase contract, tick the box for home buyer's insurance (boligkjøperforsikring). The settlement form from the estate agent only needs approximate amounts. It is used to check that the money comes from a legal source. You must transfer all of your own capital. [The home has an IN scheme. We will tell you how the joint debt is to be paid off.] Upload the purchase contract in your application, and we will prepare the final approval. Read it carefully and accept it, and we will send the loan documents. Afterwards you will get a text message from Intrum, the municipality's loan administrator, with a link to sign. You can see an overview of your loan at https://minelaan.intrum.no.
 
 ## 11.13
-> Your decision requires your whole share of the joint debt to be paid off on [date]. This is how you do it:
-> - Email the managing agent ([email address]) in [month]. Write that you want to pay off the joint debt in full, and ask for an agreement on individual repayment (IN).
-> - Sign the agreement electronically when it arrives, and send it to us.
-> - Pay the invoice for the set-up fee by the deadline. You may be entitled to a deduction for it in your tax return.
-> - When the managing agent sends payment information[ in January], send it to us. We forward it to Intrum, who pays the amount. The money is set aside in your loan and has not been paid out yet.
-> [The shared costs are reduced from the month after the payment. If you have already received a bill for shared costs for that month, you can disregard it.]
+> Your decision requires your whole share of the joint debt to be paid off on [date]. Contact the managing agent of the co-operative ([BORI] [OBOS]) in [month]. Say that you want to pay off the joint debt in full, and ask for an agreement on individual repayment (IN). The managing agent will explain the procedure, the deadlines and any fees.
+> Send us the agreement when it has been signed. When the managing agent sends payment information, send it to us. We forward it to Intrum, who pays the amount. The money is set aside in your loan and has not been paid out yet.
 
 ## 11.14
 > Intrum, the municipality's loan administrator, pays out the loan a few days before you take over the home, and sends the documents to the estate agent. You chose the payment date when you signed the loan documents. You can change it in your online account with Intrum, https://minelaan.intrum.no, or send them a message there. Until the loan has been paid out, the online account does not show the correct interest rate and monthly amount. Remember to change your tax card when you have taken over the home.

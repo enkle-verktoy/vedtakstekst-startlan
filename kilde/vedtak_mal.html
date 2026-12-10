@@ -78,6 +78,7 @@ __STIL__
     <label><input type="checkbox" id="lang"> Nedbetalingstid over 30 år</label>
     <label><input type="checkbox" id="tilskudd"> Tilskudd til etablering</label>
     <label><input type="checkbox" id="inord"> Boligen har IN-ordning</label>
+    <label><input type="checkbox" id="forbruk"> Forbruket er justert etter forklaringssamtalen</label>
   </div>
 
   <h2>Husstanden</h2>
@@ -159,6 +160,7 @@ function bygg() {
     if (på('barn')) legg('vurdering', '5.4', alle('5.4'));
     if (på('samvaer')) legg('vurdering', '5.3', alle('5.3'));
     if (på('tilskudd')) ekstraPass.push('7.4');
+    if (på('forbruk')) legg('vurdering', '7.9', alle('7.9'));
     if (på('inord')) legg('vurdering', '7.8', alle('7.8'));
   } else {
     $('fordititel').textContent = 'Kryss av i Startskudd';
