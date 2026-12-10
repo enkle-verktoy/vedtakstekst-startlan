@@ -50,10 +50,9 @@ __STIL__
   <div class="panel felt">
     <h2>Før du sender</h2>
     <ul class="huske">
-      <li>Ber du om opplysninger, bruk «Be om svar på meldingen». Startskudd fatter vedtak automatisk når fristen går ut.</li>
-      <li>Ikke lov utfall eller behandlingstid.</li>
+      <li class="saksbeh skjult">Ber du om opplysninger, bruk «Be om svar på meldingen». Startskudd fatter vedtak automatisk når fristen går ut.</li>
+      <li class="saksbeh skjult">Ikke lov utfall eller behandlingstid.</li>
       <li>Fyll ut alle [gule felt], og slett alternativene som ikke passer.</li>
-      <li>Sms sendes fra jobbtelefonen og kan registreres i Startskudd ved behov.</li>
     </ul>
   </div>
 </section>
@@ -120,6 +119,8 @@ function bygg() {
     });
     if (m.pass) pass.push('<div><b>' + escH(nr + ' ' + m.tittel) + ':</b> ' + inline(m.pass, false) + '</div>');
   });
+  const saksbeh = GRUPPER.find(g => g.navn === 'Under saksbehandling').moduler.some(m => valgte.includes(m.nr));
+  document.querySelectorAll('.saksbeh').forEach(li => li.classList.toggle('skjult', !saksbeh));
   gjeldende = avsnitt;
   $('melding').innerHTML = avsnitt.length ? avsnitt.map(avsnittHtml).join('') : '<p class="tom">Kryss av for meldingen du skal sende.</p>';
   const tekst = avsnitt.map(avsnittTekst).join('\n\n');

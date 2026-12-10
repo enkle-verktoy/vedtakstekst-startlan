@@ -411,8 +411,6 @@ Vi innhenter opplysninger skriftlig. Telefon tilbys bare som et lavterskel alter
 
 # Del 11 Boligkjøp og korte meldinger
 
-Sms sendes fra jobbtelefonen og kan registreres i Startskudd ved behov.
-
 ## 11.1 Medlemskap i boligbyggelag (sms eller dialogfelt)
 ! BORI og OBOS nevnes alltid sammen og på samme måte, slik at kommunen ikke anbefaler det ene. Oppgi ikke pris, kontingent eller ansiennitetsregler, de endres. Ansiennitet i BORI kan ikke brukes i OBOS, og omvendt. Kan sendes tidlig i saken, også før finansieringsbevis.
 > Mange borettslagsboliger selges med forkjøpsrett for medlemmer i boligbyggelag, for eksempel BORI og OBOS. Medlemskap er åpent for alle, og jo tidligere du melder deg inn, jo bedre plass får du i køen. Les mer på https://www.bori.no og https://www.obos.no. Hilsen Boligkontoret, Lørenskog kommune
