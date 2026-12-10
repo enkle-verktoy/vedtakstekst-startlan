@@ -36,7 +36,7 @@ Finn raden som passer saken, og bruk modulene i rekkefølgen de står. Tall i pa
 - Konklusjonen om målgruppe skal stå i alle vedtak, også i avslag på betjeningsevne og i tilsagn.
 - I appen velger du «Du» eller «Dere» øverst. Da byttes [du/dere], [deg/dere] og [din/deres] ut i hele teksten.
 - Faktiske forhold skrives i du/dere-form. Avslagsgrunner bygger på vilkår i regelverket, og nye grunner kan ikke innføres i klagebehandlingen.
-- Regelverk og rutine: [kommunens retningslinjer for startlån og tilskudd](https://www.lorenskog.kommune.no/_f/p71/ief5489e7-ecc9-4019-91ef-370eb1ed8cd3/retningslinjer-for-behandling-av-startlan-og-tilskudd-i-lorenskog-kommune.pdf) (vedtatt av kommunestyret 14.11.2018, sak KS-123/18), [forskrift om lån fra Husbanken](https://lovdata.no/forskrift/2019-11-18-1546), [Husbankens veileder for startlån](https://husbanken.no/kommune/startlaan/veileder/) og rutinen [BOL 2.5.1 Startlån og tilskudd, saksbehandling og føringer](https://x09.ksx.no/system.php?item=34345&ok=pjzhfvtb2rn0d8w) i Compilo. Compilo krever innlogging. Hjemmelslinjene under hver modul lenker til punktet det vises til.
+- Regelverk og rutine: [kommunens retningslinjer for startlån og tilskudd](https://www.lorenskog.kommune.no/_f/p71/ief5489e7-ecc9-4019-91ef-370eb1ed8cd3/retningslinjer-for-behandling-av-startlan-og-tilskudd-i-lorenskog-kommune.pdf) (vedtatt av kommunestyret 14.11.2018, sak KS-123/18), [forskrift om lån fra Husbanken](https://lovdata.no/forskrift/2019-11-18-1546), [Husbankens veileder for startlån](https://husbanken.no/kommune/startlaan/veileder/) og rutinene [BOL 2.5.1 Startlån og tilskudd: saksbehandling og føringer](https://x09.ksx.no/system.php?item=34345&ok=pjzhfvtb2rn0d8w), [BOL 2.5.2 Pant og prioritet for startlån](https://x09.ksx.no/system.php?item=34368&ok=pjzhfvtb2rn0d8w), [BOL 2.5.3 Avdragsfrihet på startlån](https://x09.ksx.no/system.php?item=34369&ok=pjzhfvtb2rn0d8w) og [BOL 2.5.4 Klage på vedtak om startlån](https://x09.ksx.no/system.php?item=34346&ok=pjzhfvtb2rn0d8w) i Compilo. Compilo krever innlogging. Hjemmelslinjene under hver modul lenker til punktet det vises til.
 
 **Hvor teksten skal stå i Startskudd (avslag)**
 
@@ -217,7 +217,7 @@ Står sist i vedtaket, før klageadgangen. Skal være ærlig og konkret, uten å
 > Vi anbefaler at [du/dere] nedbetaler gjelden før [du/dere] eventuelt søker startlån igjen. [Du/Dere] kan få gratis råd hos NAVs økonomi- og gjeldsrådgivning på telefon [55 55 33 39] eller hos [ditt/deres] lokale NAV-kontor.
 
 ## 6.4 Klage er til behandling
-! Ikke oppgi behandlingstid. Når klagen er oversendt, får søker informasjon fra klagenemnda når saken har fått dato.
+! Ikke oppgi behandlingstid. Når klagen er oversendt, får søker informasjon fra klagenemnda når saken har fått dato. Se [BOL 2.5.4 Klage på vedtak om startlån](https://x09.ksx.no/system.php?item=34346&ok=pjzhfvtb2rn0d8w).
 > [Du/Dere] kan ikke sende ny søknad om startlån mens klagen er til behandling.
 
 ## 6.5 Søk i egen kommune
@@ -230,7 +230,7 @@ Det finnes to tilsagn: finansieringsbevis (7.1, 7.2, 5.4, 7.6, ev. 7.5) og endel
 
 ## 7.1 Vilkårene er oppfylt
 @ **Hjemmel:** forskriften [§ 5-2](https://lovdata.no/forskrift/2019-11-18-1546/%C2%A75-2), [§ 5-4](https://lovdata.no/forskrift/2019-11-18-1546/%C2%A75-4) og [§ 7-5](https://lovdata.no/forskrift/2019-11-18-1546/%C2%A77-5), finansavtaleloven § 5-1, veilederen kap. [3.1](https://husbanken.no/kommune/startlaan/veileder/hva-kan-det-gis-startlan-til/kjope-bolig/), [9](https://husbanken.no/kommune/startlaan/veileder/sikkerhet/) og [10](https://husbanken.no/kommune/startlaan/veileder/forklaringsplikt/)
-! Felt: «Tilleggsbegrunnelse for tilsagn». Skal alltid med. Det viser at målgruppe, betjeningsevne, botid og forklaringsplikt er vurdert. Gyldighet, pant og forsikring skriver Startskudd selv.
+! Felt: «Tilleggsbegrunnelse for tilsagn». Skal alltid med. Det viser at målgruppe, betjeningsevne, botid og forklaringsplikt er vurdert. Gyldighet, pant og forsikring skriver Startskudd selv. Pant og prioritet: se [BOL 2.5.2 Pant og prioritet for startlån](https://x09.ksx.no/system.php?item=34368&ok=pjzhfvtb2rn0d8w).
 > Kommunen vurderer at [du/dere] er i målgruppen for startlån. [Du/Dere] [har ikke egenkapital og] får ikke lån eller tilstrekkelig lån til en nøktern og egnet bolig i ordinær bank, og finansieringsproblemene ventes å være langvarige. Budsjettet viser at [du/dere] kan betjene lånet over tid og fortsatt ha nødvendige midler til livsopphold. [Du/Dere] oppfyller kravet om botid i kommunens retningslinjer. Kommunen har gått gjennom lånets betydning og mulige konsekvenser med [deg/dere], i tråd med forklaringsplikten i finansavtaleloven. Kommunen har innhentet opplysninger fra Gjeldsregisteret og kredittopplysninger [dato], og disse ligger ved saken.
 
 ## 7.2 Nøktern og egnet bolig, innvilgelse
@@ -371,6 +371,7 @@ Vi innhenter opplysninger skriftlig. Telefon tilbys bare som et lavterskel alter
 > **Om boligkjøpet:** Gjennomgått hvilke boliger som kan være aktuelle innenfor finansieringsbeviset, med eksempler fra Finn. Gjennomgått hva søker bør se etter i tilstandsrapporten og salgsoppgaven, blant annet tilstandsgrader, våtrom, tak og drenering, felleskostnader, fellesgjeld og vedlikeholdsansvar. Gjennomgått videre prosess: boligen må godkjennes før bud, salgsoppgave og tilstandsrapport sendes i god tid, og søker skal ikke gi bud over finansieringsbeviset. [Avtale om kontakt før visning eller budrunde.] Søker fikk anledning til å stille spørsmål og bekreftet å ha forstått informasjonen. (Merknader.)
 
 ## 9.4 Brev til klager, vedtaket opprettholdes
+! Klagebehandlingen følger [BOL 2.5.4 Klage på vedtak om startlån](https://x09.ksx.no/system.php?item=34346&ok=pjzhfvtb2rn0d8w).
 > Vi viser til klagen [din/deres] av [dato] på vedtak av [dato] om avslag på startlån. Kommunen har vurdert saken på nytt, også opplysningene [du/dere] har sendt inn med klagen. [Kort om det nye i klagen.] Opplysningene endrer ikke kommunens vurdering av [betjeningsevnen] [om husstanden er i målgruppen], fordi [begrunnelse]. [En beregning laget under klagebehandlingen er lagt ved. Den er utarbeidet etter vedtaket og var ikke en del av vedtaksgrunnlaget.] Vedtaket blir derfor opprettholdt, og saken sendes til kommunens klagenemnd for endelig avgjørelse. [Du/Dere] får svar direkte fra klagenemnda. [Du/Dere] kan ikke sende ny søknad om startlån mens klagen er til behandling.
 
 ## 9.5 Søknaden mangler opplysninger eller vedlegg
@@ -470,7 +471,7 @@ Vi innhenter opplysninger skriftlig. Telefon tilbys bare som et lavterskel alter
 > Intrum, som er kommunens låneforvalter, utbetaler lånet noen dager før overtakelse og sender dokumentasjonen til megler. Trekkdatoen valgte [du/dere] da [du/dere] signerte lånedokumentene. [Du/Dere] kan endre den i nettbanken hos Intrum, https://minelaan.intrum.no, eller sende dem en melding der. Før lånet er utbetalt, viser nettbanken ikke riktig rente og månedsbeløp. Husk å endre skattekortet når [du/dere] har overtatt boligen.
 
 ## 11.12 Spørsmål om faktura og betaling av lånet
-! Betalingsproblemer og avdragsfrihet behandles av kommunen.
+! Betalingsproblemer og avdragsfrihet behandles av kommunen. Se [BOL 2.5.3 Avdragsfrihet på startlån](https://x09.ksx.no/system.php?item=34369&ok=pjzhfvtb2rn0d8w).
 > Spørsmål om faktura og nedbetaling av startlånet går til Intrum, som er kommunens låneforvalter. Logg inn på https://minelaan.intrum.no for å se lånet og kontakte dem. Får [du/dere] problemer med å betale, eller trenger [du/dere] avdragsfrihet, ta kontakt med meg.
 
 # Bilag B Nøktern og egnet bolig
@@ -519,7 +520,7 @@ B3 angir et minimum, ikke det ideelle. En mindre bolig kan likevel være bedre f
 
 | Versjon | Dato | Endring | Ansvarlig |
 |---|---|---|---|
-| 6 | 10.12.2026 | Vedlikehold: 4.1 sier ikke lenger at bokostnaden dekker vedlikehold, fordi bilag B ikke har en slik post. Sats må avklares i fagmøtet. Hjemmel i 1.8 rettet til veilederen kap. 6.6.8. 3.2, 8.1, 8.4, 8.5, 8.7, 8.9, 8.12 og 8.13 justert: kostnadsestimat fra tilstandsrapporten, hvitevarer i SIFO, du/dere rettet. | BH |
+| 6 | 10.12.2026 | Vedlikehold: 4.1 sier ikke lenger at bokostnaden dekker vedlikehold, fordi bilag B ikke har en slik post. Sats må avklares i fagmøtet. Hjemmel i 1.8 rettet til veilederen kap. 6.6.8. 3.2, 8.1, 8.4, 8.5, 8.7, 8.9, 8.12 og 8.13 justert: kostnadsestimat fra tilstandsrapporten, hvitevarer i SIFO, du/dere rettet. | BH Hjemmelslinjene lenker til retningslinjene, forskriften og veilederen. Lenker til rutinene BOL 2.5.1 til 2.5.4 i Compilo. |
 | 5 | 10.12.2026 | Del 8 utvidet med vurdering av en konkret bolig (8.3 til 8.13). Nye moduler om boligkjøp, visning, budrunde, tilslag og Intrum (11.6 til 11.12). 9.8 fjernet, Startskudd sender selv påminnelser. 9.2 og 9.2a slått sammen, med lenke til budsjettverktøyet i stedet for informasjonsskrivet om SIFO. Ny 7.8, 11.13 og 11.14 om IN-ordning, utbetaling og trekkdato. Ny 7.9 om forbruk justert etter forklaringssamtalen. Lenken til Intrum rettet til https://minelaan.intrum.no (minesider.intrum.no er Intrums sider for saker, ikke for lån). | BH |
 | 4 | 10.12.2026 | Nye meldinger i dialogfeltet: 9.2a, 9.2b, 9.5, 9.6 og 9.7. Ny del 11 om boligkjøp og korte meldinger (11.1 til 11.5). Tekstbanken ligger nå som kilde på GitHub, og appen og Word-fila lages fra den. Appen har fått egen fane for dialog og sms, og knapp for du eller dere. 4.10 og 10.2 oppdatert. | BH |
 | 3 | 26.11.2026 | Ny tekstbank med hurtigoversikt, felt i Startskudd og eget avkrysningsverktøy (HTML). Tidligere versjon er arkivert. To typer tilsagn (7.6, 7.7), 7.4 rettet: tilskudd tilbakebetales i sin helhet. Ny 5.5. 1.1 fjernet. Ny formulering om målgruppe i 1.2 og 1.6. Bilag A, C og E flyttet ut. Målgruppe og forklaringsplikt lagt inn i 1.2 og 7.1. Ny 7.5 etter kommunestyresak 031/25. 7.4 og 4.4 oppdatert. | BH |
