@@ -58,6 +58,7 @@ def engelsk(nr, tekst):
 def dtekst(n): return [t for t in nr2m[n]['tekst'] if not t.startswith('*Vedtak:*')]
 grupper = [{'navn': navn, 'moduler': [{'nr': n, 'tittel': re.sub(r' \((sms|dialogfelt)[^)]*\)$', '', nr2m[n]['tittel']), 'pass': nr2m[n]['pass'],
             'tekst': dtekst(n), 'fler': n in FLERVALG, 'en': None if n == '9.3' else engelsk(n, dtekst(n))} for n in liste]} for navn, liste in DIALOG]
+TITLER = {m['nr']: re.sub(r' \((sms|dialogfelt)[^)]*\)$', '', m['tittel']) for m in mod}
 stempel = naa.strftime('%Y%m%d%H%M%S')
 oppdater = les('oppdater.html').replace('__STEMPEL__', stempel)
 felles = les('felles.js')
@@ -66,7 +67,7 @@ J = lambda x: json.dumps(x, ensure_ascii=False).replace('</', '<\\/')
 
 def side(mal, **ekstra):
     h = les(mal)
-    for k, v in {'__STIL__': stil, '__FELLES__': felles, '__BANK__': J(bank), '__VERSJON__': versjonstekst,
+    for k, v in {'__STIL__': stil, '__FELLES__': felles, '__TITLER__': J(TITLER), '__BANK__': J(bank), '__VERSJON__': versjonstekst,
                  '__STEMPEL_ISO__': naa.isoformat(timespec='seconds'), **ekstra}.items():
         h = h.replace(k, v)
     assert '__' not in re.sub(r'<script>[\s\S]*?</script>', '', h).replace('__proto__', ''), 'Plassholder igjen i ' + mal

@@ -117,7 +117,7 @@ function bygg() {
       const x = kilde[i].replace(VARIANT, '');
       avsnitt.push(en && m.en ? x : tiltale(x));
     });
-    if (m.pass) pass.push('<div><b>' + escH(nr + ' ' + m.tittel) + ':</b> ' + inline(m.pass, false) + '</div>');
+    if (m.pass) pass.push('<div><b>' + escH(nr + ' ' + m.tittel) + ':</b> ' + modRef(inline(m.pass, false), nr, x => !!MOD[x]) + '</div>');
   });
   const saksbeh = GRUPPER.find(g => g.navn === 'Under saksbehandling').moduler.some(m => valgte.includes(m.nr));
   document.querySelectorAll('.saksbeh').forEach(li => li.classList.toggle('skjult', !saksbeh));
@@ -133,6 +133,13 @@ function bygg() {
   $('passpaa').innerHTML = pass.join('') || '<p class="tom">Ingen merknader.</p>';
 }
 $('skjema').addEventListener('change', bygg);
+$('passpaa').addEventListener('click', e => {
+  const b = e.target.closest('button[data-velg]'); if (!b) return;
+  const boks = document.querySelector(`input[data-mod="${b.dataset.velg}"]`); if (!boks) return;
+  if (!boks.checked) { boks.checked = true; bygg(); }
+  const emne = boks.closest('.emne'); emne.classList.remove('skjult'); emne.closest('.gruppe').classList.remove('skjult');
+  emne.scrollIntoView({ block: 'center', behavior: 'smooth' });
+});
 $('kopier').addEventListener('click', () => { if (gjeldende.length) kopierTekst($('kopier'), gjeldende.map(avsnittTekst).join('\n\n')); });
 $('nullstill').addEventListener('click', () => {
   document.querySelectorAll('#skjema input[type=checkbox]').forEach(i => { i.checked = false; });

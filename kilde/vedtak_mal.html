@@ -251,7 +251,7 @@ function bygg() {
 
   const nr = [...new Set(FELT.flatMap(([k]) => brukt[k]).concat(ekstraPass))].sort(sorter);
   $('passpaa').innerHTML = nr.filter(n => M[n] && M[n].pass)
-    .map(n => '<div><b>' + n + ' ' + escH(M[n].tittel) + ':</b> ' + inline(M[n].pass, false) + '</div>').join('')
+    .map(n => '<div><b>' + n + ' ' + escH(M[n].tittel) + ':</b> ' + modRef(inline(M[n].pass, false), n) + '</div>').join('')
     || '<p class="tom">Ingen merknader.</p>';
 }
 

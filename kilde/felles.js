@@ -85,3 +85,18 @@ function visAlle() {
   el.innerHTML = h;
   el.scrollIntoView({ behavior: 'smooth' });
 }
+
+// Modulnumre i Pass på får tittel bak seg, så man ser hva de viser til uten å åpne hele tekstbanken.
+// Står modulen i lista på siden, kan man klikke for å krysse den av.
+const TITLER = __TITLER__;
+const MODREF = /(?<![\w.§\/-]|kap\. |pkt\. |punkt |kr |fvl\. )(\d{1,2}\.\d{1,2}b?)(?![\d%]|\.\d)/g;
+function modRef(html, egen, klikkbar = () => false) {
+  const sett = new Set([egen]);
+  return html.split(/(<a\b[\s\S]*?<\/a>|<[^>]+>)/).map((del, i) => i % 2 ? del : del.replace(MODREF, (hel, nr) => {
+    if (!TITLER[nr]) return hel;
+    const k = klikkbar(nr);
+    const vis = sett.has(nr) ? '' : ' <span class="modnavn">(' + escH(TITLER[nr]) + ')</span>';
+    sett.add(nr);
+    return k ? `<button type="button" class="modref" data-velg="${nr}" title="Kryss av for ${nr}">${nr}${vis}</button>` : `<span class="modref">${nr}${vis}</span>`;
+  })).join('');
+}
