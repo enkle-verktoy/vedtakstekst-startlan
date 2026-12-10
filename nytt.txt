@@ -1,4 +1,5 @@
 # Én endring per linje, nyeste øverst: dato og kort beskrivelse. Øverste linje vises i den gule stripen.
+10.12.2026 6.1: valgfri lenke til budsjettverktøyet når søker kan søke på nytt
 10.12.2026 Pass på viser navnet på modulene det vises til, og i Dialog kan du klikke på nummeret for å velge modulen. Hjemmel lenker til retningslinjer, forskrift, veileder og rutiner
 10.12.2026 8.13: tilskuddet kan brukes til utbedringer
 10.12.2026 8.5 forenklet: rør, elektrisk og ventilasjon samlet, dusjkabinett rettet. 8.6 gjelder også sameie, med tre valg om vedlikeholdsplan
