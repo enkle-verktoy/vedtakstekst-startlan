@@ -10,15 +10,15 @@
 > We are happy to follow you through the bidding. Let us know before you place a bid, and send us screenshots of the bids as they come in. You must not bid more than we have approved.
 
 ## 8.4
-> It is not the number that matters, it is what is written under it. A TG2 (condition grade 2) caused by age, wear or appearance, where the recommended action is "further monitoring", is perfectly normal. You will find it in almost every used home, and you should not let it scare you. A TG2 where the text says that renewal must be expected in the near future, or that further investigation is needed, is different. Then the cost is real and the extent is unknown. So you do not need to look for TG1 or a new bathroom. Read the reasoning and the recommended action.
+> It is not the number that matters, it is what is written under it. A TG2 (condition grade 2) caused by age, wear or appearance, where the recommended action is "further monitoring", need not be a problem. You will find it in almost every used home, and you should not let it scare you. A TG2 where the text says that renewal must be expected in the near future, or that further investigation is needed, is different. Then the cost is real and the extent is unknown. So you do not need to look for TG1 or a new bathroom. Read the reasoning and the recommended action.
 
 ## 8.5
-> *Bathroom:* The bathroom has [cracks in the tile joints] [hollow tiles] [incorrect fall towards the drain], and more than half of the lifetime of the waterproof membrane and drain is used up. [The surveyor recommends renovating the whole bathroom.] A new bathroom easily costs NOK 400,000 to 500,000.
+> *Bathroom:* The bathroom has [cracks in the tile joints] [hollow tiles] [incorrect fall towards the drain], and more than half of the lifetime of the waterproof membrane and drain is used up. [The surveyor recommends renovating the whole bathroom.] The surveyor estimates the cost at NOK [range].
 > *Water pipes:* The water pipes are from [year], and the report says that they will soon need to be replaced.
 > *Electrical:* [The water heater has no documented electrical connection] [The electrical installation is not documented]. This must be fixed and may cost NOK [X].
 > *Ventilation:* The ventilation has TG3. [The kitchen fan blows air into the bathroom.] It is not a large cost, but it must be fixed.
-> *Kitchen and appliances:* The kitchen is from [year], and the appliances are out of warranty. They may need replacing at any time, and your savings must be able to cover that.
-> *Overall:* On its own, only [the bathroom] is serious, but together this is an upgrade you must be able to afford within a few years. Your budget does not have room for that.
+> *Kitchen and appliances:* The kitchen is from [year], and the appliances are out of warranty. Replacing appliances is part of the SIFO budget, so you need to set money aside for that every month. The kitchen fittings, however, are maintenance of the home, and your savings must be able to cover them.
+> *Overall:* On their own, the findings are small, except for [the bathroom]. Together, however, they add up to an upgrade that must be done within a few years, and your budget does not have room for that.
 
 ## 8.6
 > *Weak finances:* The maintenance plan for the housing co-operative (borettslag) is not included[, and only cleaning of the facade is mentioned]. The managing agent states that the co-operative has weak liquidity. When a co-operative has no money in the bank, it takes out loans when work is needed, and the shared costs (felleskostnader) can rise a lot in a short time. You should therefore expect further increases.
@@ -32,7 +32,7 @@
 > The shared costs of NOK [X] in the sales prospectus are an estimate from the owner association. This is a new association with no budget and no operating history, so the figure is not fixed. I have therefore calculated with NOK [X] per month: shared costs, municipal charges, property tax, and TV and internet. Electricity comes in addition. This is also an estimate on my part, and the real cost may be higher.
 
 ## 8.9
-> The price seems reasonable, but the higher the shared costs, the more of your money goes to others rather than to yourself. A home at about NOK [X] with these shared costs costs you about the same each month as a newer home at about NOK [X] with lower shared costs and no need for maintenance.
+> The price seems reasonable, but the higher the shared costs, the more of your money goes to others rather than to yourself. A home at about NOK [X] with these shared costs costs you about the same each month as a newer home at about NOK [X] with lower shared costs and less need for maintenance.
 
 ## 8.10
 > Your limit of NOK [X] is set because that is what a modest and suitable [X]-room home costs in Lørenskog now[, and the grant is given because your household needs that number of rooms]. The limit is a ceiling for a [X]-room home, not a budget for a more spacious home with fewer rooms. A [X]-room home may well be the solution, but then it should be bought at what a modest [X]-room home costs.
@@ -46,14 +46,14 @@
 ## 8.12
 > If you buy this home, you need to save in three ways from the first month:
 > - a small buffer in your everyday budget, for unexpected expenses such as appliances that need replacing
-> - savings for the co-operative or owner association, for higher shared costs and maintenance in the future
+> - savings for higher shared costs and your own maintenance, such as bathroom and kitchen
 > - savings to pay down the loan faster, for example in a high-interest account while you have a fixed rate
 
 ## 8.13
-> Turn the calculation around. If you find a functional home at about NOK [X] because the bathroom is old, [the grant] can be used to upgrade it instead. Then the loan is lower, the monthly payment is lower, the bathroom is done, and your surplus is real. If you instead buy a home at your full limit that needs work you cannot afford, that money is lost at once. The market deducts the need for upgrades the day the home is sold.
+> It can pay to turn the calculation around. If you find a functional home at about NOK [X] because [the bathroom] is old, the rest of your limit can go towards repairing it. Then the loan and the monthly payment are lower, and your surplus is real. The start-up loan can cover necessary repairs, but not ordinary renovation, so we need to assess this together before you bid. If you instead buy a home at your full limit that needs work you cannot afford, the repairs must come out of a budget that is already full.
 
 ## 8.1
-> The home you want to buy has not been assessed as modest and suitable for your household. The condition report shows [TG3 on …] [significant deviations in …], and [as owners you are responsible for maintaining …] [the co-operative has joint debt of NOK X and shared costs of NOK X per month]. The municipality considers that this gives a risk of large, unexpected costs shortly after the purchase, which the household cannot afford.
+> The home you want to buy has not been assessed as modest and suitable for your household. The condition report shows [TG3 on …] [significant deviations in …][, and the surveyor estimates the cost at NOK X], and [as owners you are responsible for maintaining …] [the co-operative has joint debt of NOK X and shared costs of NOK X per month]. The municipality considers that this gives a risk of large, unexpected costs shortly after the purchase, which the household cannot afford.
 
 ## 8.2
 > The municipality calculates the start-up loan based on what is a modest and suitable home for the household, not on the size or location you would like. The wish for [an extra bedroom] [a particular area] is understandable, but it falls outside what the start-up loan scheme can finance.

@@ -85,10 +85,11 @@ Tekstene limes inn i feltet «Vurdering». Startskudd lister regelverket selv un
 > Boligen startlånet skal finansiere, skal være nøktern og rimelig sammenlignet med prisnivået i Lørenskog. Det betyr at boutgiftene skal stå i rimelig forhold til hva tilsvarende eierboliger og leieboliger i området koster. [Du/Dere] har søkt startlån til [boligtype] i [område] med kjøpesum på kr [X][ og felleskostnader på kr X per måned]. For en husstand på [X] personer legger kommunen til grunn en kjøpesum på ca. kr [X]. Boligen ligger kr [X] over dette, og kommunen vurderer derfor at den ikke er nøktern og rimelig for husstanden.
 
 ## 1.8 Boligen er ikke egnet
-@ **Startskudd:** «Boligen anses ikke egnet til husstanden» · **Hjemmel:** forskriften § 5-3 annet ledd, retningslinjene pkt. 2.2, veilederen kap. 3.6
-! Variant A gjelder en konkret bolig (se også 8.1). Variant B brukes sammen med 1.2 når husstanden bare kan betjene lån til en bolig som ikke er egnet. Variant B venter på avklaring av romantall (bilag B).
-> Boligen skal også være egnet for husstanden. Det betyr at den skal passe for antallet som skal bo der og for husstandens behov. En bolig husstanden ikke har økonomi til å vedlikeholde eller utbedre, er heller ikke egnet.
-> *Variant A:* Boligen [du/dere] har søkt om, [er en X-roms på X kvm, som er for liten for en husstand på X personer] [har ifølge tilstandsrapporten behov for utbedring av …, som husstanden ikke har økonomi til å dekke].
+@ **Startskudd:** «Boligen anses ikke egnet til husstanden» · **Hjemmel:** forskriften § 5-3 annet ledd og første ledd bokstav b, retningslinjene pkt. 2.2, veilederen kap. 3.1, 3.2, 3.6 og 6.6.8
+! Variant A gjelder en konkret bolig (se også 8.1). Variant B brukes sammen med 1.2 når husstanden bare kan betjene lån til en bolig som ikke er egnet. Variant B venter på avklaring av romantall (bilag B). Ved utbedringsbehov må vedtaket vise at kommunen har vurdert om kjøp og utbedring kan finansieres sammen (veilederen kap. 3.1 og 6.6.8). Avslaget bygges da på betjeningsevne eller pant, ikke på skjønn om boligen. Bruk kostnadsestimatet i tilstandsrapporten, ikke egne anslag.
+> Boligen skal også være egnet for husstanden. Det betyr at den skal passe for antallet som skal bo der og for husstandens behov over tid. Kommunen skal i kredittvurderingen ta hensyn til utbedringer boligen trenger, og til vanlig vedlikehold i hele lånets løpetid. En bolig husstanden ikke har økonomi til å vedlikeholde, eller som må utbedres kort tid etter kjøpet uten at husstanden kan dekke det, anses ikke som egnet.
+> *Variant A, størrelse:* Boligen [du/dere] har søkt om, er en [X]-roms på [X] kvm, som er for liten for en husstand på [X] personer.
+> *Variant A, tilstand:* Tilstandsrapporten for boligen viser [TG3 på …] [TG2 på …, der det står at utskifting må påregnes]. Takstmannen anslår kostnaden til kr [intervall]. Kommunen har vurdert om utbedringen kan finansieres med startlånet sammen med kjøpet. Startlån kan bare dekke nødvendig utbedring som øker boligens verdi tilsvarende. Med kjøpesum og utbedring blir lånebehovet kr [X]. [Budsjettet viser da et underskudd på kr X per måned.] [Utbedringen vil ikke øke verdien tilsvarende, og lånet kan ikke sikres innenfor boligens verdi.]
 > *Variant B:* For en husstand på [X] personer[, med barn i alderen X år,] legger kommunen til grunn minst en [X]-roms bolig. En mindre og rimeligere bolig, som [du/dere] kunne ha betjent, ville ikke dekke husstandens boligbehov.
 
 # Del 2 Faktiske forhold
@@ -118,11 +119,13 @@ Del 3 står rett over budsjettet og forklarer hva kommunen har regnet på. Del 4
 ## 3.2 Hva er nøktern og egnet bolig for husstanden
 @ **Hjemmel:** forskriften § 5-3 annet ledd, veilederen kap. 3.6
 ! Bruk tallene i bilag B.
-> En nøktern og egnet bolig for husstanden er, avhengig av alder og vedlikeholdsbehov, en [to/tre/fire]-roms bolig med kjøpesum på ca. kr [X] og felleskostnader på ca. kr [X]–[X] per måned.
+> En nøktern og egnet bolig for husstanden er, avhengig av boligens alder og standard, en [to/tre/fire]-roms bolig med kjøpesum på ca. kr [X] og felleskostnader på ca. kr [X]–[X] per måned.
 
 ## 4.1 Bokostnad
+@ **Hjemmel:** veilederen kap. 6 og 6.6.2
 ! Eiendomsskatten øker til 1,9 promille fra 01.01.2027. Oppgi den som estimat, med satsen per romantall i bilag B2 (1-roms 500, 2-roms 600, 3-roms 700, 4-roms 800 kr per måned).
-> Kommunens beregnede bokostnad for en husstand på [X] personer er lagt inn i budsjettet. Bokostnaden tar høyde for felleskostnader eller kommunale avgifter, strøm, forsikring og fremtidig vedlikehold. [Eiendomsskatt er estimert til kr X per måned.]
+! Bokostnaden i bilag B1 har ingen post for vedlikehold, og SIFO dekker ikke bolig. Veilederen kap. 6 krever at antatte utgifter til nødvendig vedlikehold på kort og lang sikt tas med i betjeningsevnen. Fagmøtet må avklare en sats, særlig for selveier. Til det er avklart, skal vedtaket ikke si at bokostnaden dekker vedlikehold.
+> Kommunens beregnede bokostnad for en husstand på [X] personer er lagt inn i budsjettet. Bokostnaden tar høyde for felleskostnader eller kommunale avgifter, strøm og forsikring. [Eiendomsskatt er estimert til kr X per måned.]
 
 ## 4.2 SIFO-budsjettet
 > Kommunen tar utgangspunkt i SIFOs referansebudsjett når vi vurderer hva husstanden trenger til livsopphold. SIFO viser hva det koster å ha et nøkternt, men akseptabelt forbruksnivå for husstander av ulik størrelse og sammensetning. Det er et langtidsbudsjett. Det skal også dekke utgifter som kommer sjelden, som klær, møbler, hvitevarer og utstyr, og forutsetter at det settes av penger de månedene disse utgiftene ikke kommer. Budsjettet tilpasses den enkelte husstand, men postene kan ikke settes lavere enn det som er realistisk over tid.
@@ -233,8 +236,9 @@ Det finnes to tilsagn: finansieringsbevis (7.1, 7.2, 5.4, 7.6, ev. 7.5) og endel
 > Kommunen vurderer at [du/dere] er i målgruppen for startlån. [Du/Dere] [har ikke egenkapital og] får ikke lån eller tilstrekkelig lån til en nøktern og egnet bolig i ordinær bank, og finansieringsproblemene ventes å være langvarige. Budsjettet viser at [du/dere] kan betjene lånet over tid og fortsatt ha nødvendige midler til livsopphold. [Du/Dere] oppfyller kravet om botid i kommunens retningslinjer. Kommunen har gått gjennom lånets betydning og mulige konsekvenser med [deg/dere], i tråd med forklaringsplikten i finansavtaleloven. Kommunen har innhentet opplysninger fra Gjeldsregisteret og kredittopplysninger [dato], og disse ligger ved saken.
 
 ## 7.2 Nøktern og egnet bolig, innvilgelse
-! Felt: «Vurdering». Ved borettslag inngår andel fellesgjeld i kjøpesummen.
+! Felt: «Vurdering». Ved borettslag inngår andel fellesgjeld i kjøpesummen. Siste avsnitt om vedlikehold bygger på veilederen kap. 11.2.
 > Startlånet er beregnet ut fra hva kommunen vurderer som en nøktern og egnet bolig for husstanden [din/deres]. For en husstand på [X] personer legger kommunen til grunn en [to/tre/fire]-roms bolig med kjøpesum inntil ca. kr [X], inkludert eventuell andel fellesgjeld, og felleskostnader på ca. kr [X] per måned.
+> [Som eier har [du/dere] ansvar for å holde boligen ved like. Kommunen har pant i boligen og kan kreve at den holdes ved like og er fullverdiforsikret.]
 
 ## 7.3 Rentevalg, overkurs og underkurs
 ! Ikke i bruk før kommuneadvokaten har avklart praksis (fagmøte 06.10.2026, sak 4). Alternativ B er Husbankens eksempelklausul, gjengitt ordrett.
@@ -277,7 +281,7 @@ Svar i dialogfeltet, på sms eller e-post når søker med finansieringsbevis ber
 
 ## 8.1 Boligen er ikke nøktern eller egnet
 ! Relevante momenter er tilstandsgrad (TG2/TG3), vedlikeholdsansvar i selveierseksjon, om sameiet eller borettslaget er selvforvaltet, felleskostnader og fellesgjeld.
-> Boligen [du/dere] ønsker å kjøpe, er ikke vurdert som nøktern og egnet for husstanden. Tilstandsrapporten viser [TG3 på …] [vesentlige avvik ved …], og [som seksjonseier har dere selv ansvar for vedlikehold av …] [borettslaget har fellesgjeld på kr X og felleskostnader på kr X per måned]. Kommunen vurderer at dette gir risiko for store, uforutsette utgifter kort tid etter kjøpet, som husstanden ikke har økonomi til å dekke.
+> Boligen [du/dere] ønsker å kjøpe, er ikke vurdert som nøktern og egnet for husstanden. Tilstandsrapporten viser [TG3 på …] [vesentlige avvik ved …][, og takstmannen anslår kostnaden til kr X], og [som seksjonseier har [du/dere] selv ansvar for vedlikehold av …] [borettslaget har fellesgjeld på kr X og felleskostnader på kr X per måned]. Kommunen vurderer at dette gir risiko for store, uforutsette utgifter kort tid etter kjøpet, som husstanden ikke har økonomi til å dekke.
 
 ## 8.2 Ønske om større bolig eller bestemt område
 ! Særlige behov, som funksjonsnedsettelse eller samvær, skal vurderes konkret.
@@ -290,16 +294,16 @@ Svar i dialogfeltet, på sms eller e-post når søker med finansieringsbevis ber
 
 ## 8.4 Slik leser du tilstandsrapporten
 ! Brukes når søker er usikker på tilstandsgrader, eller vurderer å droppe gode boliger på grunn av TG2.
-> Det er ikke tallet som avgjør, det er hva som står under det. TG2 som skyldes alder, slitasje eller utseende, der tiltaket er «videre overvåking», er helt kurant. Det finner [du/dere] i nesten alle brukte boliger, og det skal [du/dere] ikke la [deg/dere] skremme av. TG2 der teksten sier at fornyelse må påregnes i nær fremtid, eller at det trengs videre undersøkelser, er noe annet. Da er kostnaden reell og omfanget ukjent. [Du/Dere] trenger altså ikke lete etter TG1 eller nytt bad. Les begrunnelsen og tiltaket.
+> Det er ikke tallet som avgjør, det er hva som står under det. TG2 som skyldes alder, slitasje eller utseende, der tiltaket er «videre overvåking», trenger ikke være et problem. Det finner [du/dere] i nesten alle brukte boliger, og det skal [du/dere] ikke la [deg/dere] skremme av. TG2 der teksten sier at fornyelse må påregnes i nær fremtid, eller at det trengs videre undersøkelser, er noe annet. Da er kostnaden reell og omfanget ukjent. [Du/Dere] trenger altså ikke lete etter TG1 eller nytt bad. Les begrunnelsen og tiltaket.
 
 ## 8.5 Funn i tilstandsrapporten
-! Velg punktene som gjelder. Anslagene er grove og skal bare vise størrelsesorden. Hver for seg kan funnene være små, men samlet kan de bli en oppgradering søker ikke har råd til.
-> *Bad:* Badet har [riss i flisfuger] [bom i fliser] [avvik i fall mot sluk], og mer enn halve levetiden er brukt opp på membran og sluk. [Takstmannen anbefaler å pusse opp hele badet.] Et nytt bad koster fort kr 400 000 til 500 000.
+! Velg punktene som gjelder. Bruk kostnadsestimatet i tilstandsrapporten. For TG3 skal takstmannen alltid anslå kostnaden, for TG2 kan han gjøre det. Ikke oppgi egne anslag uten kilde. Hver for seg kan funnene være små, men samlet kan de bli en oppgradering søker ikke har råd til.
+> *Bad:* Badet har [riss i flisfuger] [bom i fliser] [avvik i fall mot sluk], og mer enn halve levetiden er brukt opp på membran og sluk. [Takstmannen anbefaler å pusse opp hele badet.] Takstmannen anslår kostnaden til kr [intervall].
 > *Vannrør:* Vannrørene er fra [år], og rapporten sier at tidspunktet for utskifting nærmer seg.
 > *Elektrisk:* [Varmtvannstanken mangler dokumentert el-tilkobling] [Det elektriske anlegget er ikke dokumentert]. Det må utbedres, og kan koste kr [X].
 > *Ventilasjon:* Ventilasjonen har TG3. [Kjøkkenventilatoren blåser luft ut i baderommet.] Det er ikke en stor kostnad, men det må utbedres.
-> *Kjøkken og hvitevarer:* Kjøkkenet er fra [år], og hvitevarene er ute av garantien. De kan måtte byttes når som helst, og det må sparingen [din/deres] kunne dekke.
-> *Samlet:* Hver for seg er det bare [badet] som er dramatisk, men samlet er det en oppgradering [du/dere] må ha råd til innen få år. Der har [du/dere] ikke rom i budsjettet.
+> *Kjøkken og hvitevarer:* Kjøkkenet er fra [år], og hvitevarene er ute av garantien. Hvitevarer som må byttes, er en del av SIFO-budsjettet, så til det må [du/dere] sette av penger hver måned. Kjøkkeninnredningen er derimot vedlikehold av boligen, og den må sparingen [din/deres] kunne dekke.
+> *Samlet:* Hver for seg er funnene små, bortsett fra [badet]. Samlet blir det likevel en oppgradering som må tas innen få år, og det er det ikke rom for i budsjettet [ditt/deres].
 
 ## 8.6 Borettslag: fellesgjeld og felleskostnader
 ! Velg det som gjelder. Sjekk vedlikeholdsplan, budsjett og forretningsførers opplysninger om likviditet i salgsoppgaven. IN-ordning: innbetalingen finansieres med startlånet. Sjekk innbetalingsdatoer og meldefrist hos forretningsføreren. Frem til innbetalingen betaler søker høye felleskostnader og har lavere lån, etterpå omvendt.
@@ -309,7 +313,7 @@ Svar i dialogfeltet, på sms eller e-post når søker med finansieringsbevis ber
 
 ## 8.7 Selveier i lite sameie
 ! Les vedtektene. Det avgjørende er ikke hvem som formelt eier taket, men hvor mye søker i praksis må bære.
-> Dette er en selveierbolig i et sameie med [X] seksjoner [og uten forretningsfører]. I små sameier er ansvaret ditt som seksjonseier i praksis større enn i en blokk, uansett hva vedtektene sier om det formelle. [Vedtektene legger vedlikehold av … på seksjonseier.] Skal større arbeider gjøres, må det vedtas på årsmøtet, og uten oppsparte midler kan det ta tid. Risikoen er ikke bare at regningen kommer, men at arbeidet blir utsatt og at følgeskadene havner hos [deg/dere].
+> Dette er en selveierbolig i et sameie med [X] seksjoner [og uten forretningsfører]. I små sameier er ansvaret [ditt/deres] som eier i praksis større enn i en blokk, uansett hva vedtektene sier om det formelle. [Vedtektene legger vedlikehold av … på seksjonseier.] Skal større arbeider gjøres, må det vedtas på årsmøtet, og uten oppsparte midler kan det ta tid. Risikoen er ikke bare at regningen kommer, men at arbeidet blir utsatt og at følgeskadene havner hos [deg/dere].
 
 ## 8.8 Nytt sameie uten budsjett
 ! Regn med et realistisk nivå, ikke anslaget i salgsoppgaven. Si tydelig at også ditt tall er et anslag.
@@ -317,7 +321,7 @@ Svar i dialogfeltet, på sms eller e-post når søker med finansieringsbevis ber
 
 ## 8.9 Høye felleskostnader
 ! Poenget er at felleskostnader binder like mye av økonomien som lånet.
-> Prisen virker rimelig, men jo høyere felleskostnadene er, jo mer av pengene [dine/deres] går til andre enn [deg/dere] selv. En bolig til ca. kr [X] med disse felleskostnadene koster [deg/dere] omtrent det samme hver måned som en nyere bolig til ca. kr [X] med lavere felleskostnader og uten vedlikeholdsbehov.
+> Prisen virker rimelig, men jo høyere felleskostnadene er, jo mer av pengene [dine/deres] går til andre enn [deg/dere] selv. En bolig til ca. kr [X] med disse felleskostnadene koster [deg/dere] omtrent det samme hver måned som en nyere bolig til ca. kr [X] med lavere felleskostnader og mindre vedlikeholdsbehov.
 
 ## 8.10 Rammen er et tak for en bestemt boligstørrelse
 ! Brukes når søker vil bruke rammen på en romsligere bolig med færre rom, eller på en større bolig enn husstanden trenger. Skjønnsmessig vurdering i den enkelte saken.
@@ -334,12 +338,12 @@ Svar i dialogfeltet, på sms eller e-post når søker med finansieringsbevis ber
 ! Brukes ved godkjenning når marginen er tynn, eller boligen er i øvre del av rammen.
 > Kjøper [du/dere] denne boligen, må [du/dere] spare på tre måter fra første måned:
 > - en liten buffer i hverdagsbudsjettet, til uforutsette utgifter som hvitevarer som må byttes
-> - sparing til borettslaget eller sameiet, til høyere felleskostnader og vedlikehold fremover
+> - sparing til økte felleskostnader og eget vedlikehold, som bad og kjøkken
 > - sparing for å betale ned lånet raskere, for eksempel på en høyrentekonto mens [du/dere] har fastrente
 
 ## 8.13 En rimeligere bolig med oppgraderingsbehov
-! Skjønnsmessig vurdering i den enkelte saken.
-> Snu regnestykket. Finner [du/dere] en funksjonell bolig til ca. kr [X] fordi badet er gammelt, kan [tilskuddet] gå til å oppgradere det i stedet. Da er lånet lavere, terminbeløpet lavere, badet er tatt, og overskuddet [ditt/deres] er reelt. Kjøper [du/dere] derimot til full ramme en bolig som trenger arbeid [du/dere] ikke har råd til, er de pengene tapt med en gang. Markedet trekker fra oppgraderingsbehovet den dagen boligen skal selges.
+! Skjønnsmessig vurdering i den enkelte saken. Startlån dekker nødvendig utbedring, men ikke generell oppussing (veilederen kap. 3.2), og lånet må kunne sikres innenfor boligens verdi etter utbedringen. Sjekk kommunens retningslinjer før du sier at tilskudd kan brukes til utbedring.
+> Det kan lønne seg å snu regnestykket. Finner [du/dere] en funksjonell bolig til ca. kr [X] fordi [badet] er gammelt, kan resten av rammen gå til å utbedre det. Da blir lånet og terminbeløpet lavere, og overskuddet [ditt/deres] er reelt. Startlånet kan dekke nødvendig utbedring, men ikke vanlig oppussing, så dette må vi vurdere sammen før [du/dere] gir bud. Kjøper [du/dere] derimot en bolig til full ramme som trenger arbeid [du/dere] ikke har råd til, må utbedringen dekkes av et budsjett som allerede er fullt.
 
 # Del 9 Dialog, forklaringsplikt og klage
 
@@ -506,12 +510,15 @@ Det er få 1-roms til salgs i Lørenskog, og egnede 1-roms ligger nesten i samme
 
 B3 angir et minimum, ikke det ideelle. En mindre bolig kan likevel være bedre for familien enn fortsatt leie eller nye flyttinger.
 
+*Åpent spørsmål:* B1 har ingen post for vedlikehold (se 4.1). Fagmøtet må avklare en sats, særlig for selveier.
+
 *Åpent spørsmål:* B1 og B3 gir ulikt romantall for små barnefamilier. Fagmøtet må avklare hvilken tabell som legges til grunn i vedtak.
 
 # Endringslogg
 
 | Versjon | Dato | Endring | Ansvarlig |
 |---|---|---|---|
+| 6 | 10.12.2026 | Vedlikehold: 4.1 sier ikke lenger at bokostnaden dekker vedlikehold, fordi bilag B ikke har en slik post. Sats må avklares i fagmøtet. 1.8 rettet til veilederen kap. 6.6.8 og vurderer kjøp og utbedring samlet. 3.2, 7.2, 8.1, 8.4, 8.5, 8.7, 8.9, 8.12 og 8.13 justert: kostnadsestimat fra tilstandsrapporten, hvitevarer i SIFO, du/dere rettet. | BH |
 | 5 | 10.12.2026 | Del 8 utvidet med vurdering av en konkret bolig (8.3 til 8.13). Nye moduler om boligkjøp, visning, budrunde, tilslag og Intrum (11.6 til 11.12). 9.8 fjernet, Startskudd sender selv påminnelser. 9.2 og 9.2a slått sammen, med lenke til budsjettverktøyet i stedet for informasjonsskrivet om SIFO. Ny 7.8, 11.13 og 11.14 om IN-ordning, utbetaling og trekkdato. Ny 7.9 om forbruk justert etter forklaringssamtalen. Lenken til Intrum rettet til https://minelaan.intrum.no (minesider.intrum.no er Intrums sider for saker, ikke for lån). | BH |
 | 4 | 10.12.2026 | Nye meldinger i dialogfeltet: 9.2a, 9.2b, 9.5, 9.6 og 9.7. Ny del 11 om boligkjøp og korte meldinger (11.1 til 11.5). Tekstbanken ligger nå som kilde på GitHub, og appen og Word-fila lages fra den. Appen har fått egen fane for dialog og sms, og knapp for du eller dere. 4.10 og 10.2 oppdatert. | BH |
 | 3 | 26.11.2026 | Ny tekstbank med hurtigoversikt, felt i Startskudd og eget avkrysningsverktøy (HTML). Tidligere versjon er arkivert. To typer tilsagn (7.6, 7.7), 7.4 rettet: tilskudd tilbakebetales i sin helhet. Ny 5.5. 1.1 fjernet. Ny formulering om målgruppe i 1.2 og 1.6. Bilag A, C og E flyttet ut. Målgruppe og forklaringsplikt lagt inn i 1.2 og 7.1. Ny 7.5 etter kommunestyresak 031/25. 7.4 og 4.4 oppdatert. | BH |
