@@ -36,6 +36,7 @@ Finn raden som passer saken, og bruk modulene i rekkefølgen de står. Tall i pa
 - Konklusjonen om målgruppe skal stå i alle vedtak, også i avslag på betjeningsevne og i tilsagn.
 - I appen velger du «Du» eller «Dere» øverst. Da byttes [du/dere], [deg/dere] og [din/deres] ut i hele teksten.
 - Faktiske forhold skrives i du/dere-form. Avslagsgrunner bygger på vilkår i regelverket, og nye grunner kan ikke innføres i klagebehandlingen.
+- Regelverk og rutine: [kommunens retningslinjer for startlån og tilskudd](https://www.lorenskog.kommune.no/_f/p71/ief5489e7-ecc9-4019-91ef-370eb1ed8cd3/retningslinjer-for-behandling-av-startlan-og-tilskudd-i-lorenskog-kommune.pdf) (vedtatt av kommunestyret 14.11.2018, sak KS-123/18), [forskrift om lån fra Husbanken](https://lovdata.no/forskrift/2019-11-18-1546), [Husbankens veileder for startlån](https://husbanken.no/kommune/startlaan/veileder/) og rutinen [BOL 2.5.1 Startlån og tilskudd, saksbehandling og føringer](https://x09.ksx.no/system.php?item=34345&ok=pjzhfvtb2rn0d8w) i Compilo. Compilo krever innlogging. Hjemmelslinjene under hver modul lenker til punktet det vises til.
 
 **Hvor teksten skal stå i Startskudd (avslag)**
 
@@ -52,40 +53,40 @@ Finn raden som passer saken, og bruk modulene i rekkefølgen de står. Tall i pa
 Tekstene limes inn i feltet «Vurdering». Startskudd lister regelverket selv under «Aktuelt regelverk». Velg én avslagsgrunn. Bruk to bare når begge faktisk bærer avslaget.
 
 ## 1.2 Betjeningsevne
-@ **Startskudd:** «Manglende og usikker betjeningsevne» eller underpunktet som passer · **Hjemmel:** forskriften § 5-2 tredje ledd, retningslinjene pkt. 2.5, finansavtaleloven kap. 5, veilederen kap. 6
-! Betjeningsevne er et absolutt vilkår, så ikke skriv «som hovedregel». Sitér bare første setning i retningslinjene pkt. 2.5. Konklusjonen om målgruppe skal alltid med. Er målgruppe også en avslagsgrunn, bruk 1.3 i stedet for siste avsnitt.
+@ **Startskudd:** «Manglende og usikker betjeningsevne» eller underpunktet som passer · **Hjemmel:** forskriften [§ 5-2](https://lovdata.no/forskrift/2019-11-18-1546/%C2%A75-2) tredje ledd, [retningslinjene pkt. 2.5](https://www.lorenskog.kommune.no/_f/p71/ief5489e7-ecc9-4019-91ef-370eb1ed8cd3/retningslinjer-for-behandling-av-startlan-og-tilskudd-i-lorenskog-kommune.pdf), finansavtaleloven kap. 5, veilederen kap. [6](https://husbanken.no/kommune/startlaan/veileder/beregne-betjeningsevnen/)
+! Betjeningsevne er et absolutt vilkår, så ikke skriv «som hovedregel». Sitér bare første setning i [retningslinjene pkt. 2.5](https://www.lorenskog.kommune.no/_f/p71/ief5489e7-ecc9-4019-91ef-370eb1ed8cd3/retningslinjer-for-behandling-av-startlan-og-tilskudd-i-lorenskog-kommune.pdf). Konklusjonen om målgruppe skal alltid med. Er målgruppe også en avslagsgrunn, bruk 1.3 i stedet for siste avsnitt.
 > Kommunen skal vurdere om søker er i målgruppen for startlån, om søker har brukt sitt inntekts- og sparepotensial, og om søker kan betjene et startlån over tid. Kommunen vurderer at [du/dere] er i målgruppen, fordi [du/dere] ikke får lån eller tilstrekkelig lån i ordinær bank og har langvarige problemer med å finansiere egen bolig. Vilkåret om betjeningsevne er derimot ikke oppfylt.
 > Søker må kunne betjene lånet over tid og fortsatt ha nødvendige midler igjen til livsopphold. Kommunen skal gjøre en grundig kredittvurdering før lån gis, og kan ikke gi startlån når vurderingen viser at lånet ikke kan betjenes.
 > *Uten simulering:* En nøktern og egnet bolig for en husstand på [X] personer koster ca. kr [X]. Med en netto månedsinntekt på ca. kr [X], bokostnader på ca. kr [X] per måned og utgifter til livsopphold etter SIFOs referansebudsjett på ca. kr [X], vil husstanden ha et underskudd på ca. kr [X] per måned. Kommunen vurderer derfor at [du/dere] ikke kan betjene et startlån over tid.
 
 ## 1.3 Målgruppe
-@ **Startskudd:** «Anses ikke som varig vanskeligstilt» eller underpunktet som passer · **Hjemmel:** forskriften § 5-2 annet ledd og § 5-4, retningslinjene pkt. 2.1 og 2.4, veilederen kap. 2.1–2.2
+@ **Startskudd:** «Anses ikke som varig vanskeligstilt» eller underpunktet som passer · **Hjemmel:** forskriften [§ 5-2](https://lovdata.no/forskrift/2019-11-18-1546/%C2%A75-2) annet ledd og [§ 5-4](https://lovdata.no/forskrift/2019-11-18-1546/%C2%A75-4), [retningslinjene pkt. 2.1 og 2.4](https://www.lorenskog.kommune.no/_f/p71/ief5489e7-ecc9-4019-91ef-370eb1ed8cd3/retningslinjer-for-behandling-av-startlan-og-tilskudd-i-lorenskog-kommune.pdf), veilederen kap. [2.1](https://husbanken.no/kommune/startlaan/veileder/hvem-kan-fa-startlan/behovsproving/)–[2.2](https://husbanken.no/kommune/startlaan/veileder/hvem-kan-fa-startlan/unntak-fra-krav/)
 ! Retningslinjene definerer ikke målgruppen. Vilkårene følger av forskriften og veilederen. Med barn i husstanden skal unntaket i § 5-4 annet ledd bokstav a vurderes (5.2). Bor søker i kommunal utleiebolig, må bokstav d vurderes.
 > [Du/Dere] fyller ikke vilkårene for å være i målgruppen for startlån. Etter forskrift om lån fra Husbanken § 5-2 annet ledd kan startlån gis til personer som ikke får lån eller tilstrekkelig lån i ordinær bank. Etter § 5-4 første ledd skal kommunen legge vekt på om søker forventes å ha langvarige problemer med å finansiere eid bolig, og om søker har benyttet muligheten til å spare innenfor det inntekten og nødvendige utgifter til livsopphold gir rom for. Kommunens retningslinjer punkt 2.1 og 2.4 bygger på det samme: startlån er for personer som er varig vanskeligstilt på boligmarkedet, og søker må ha langvarige problemer med å finansiere egen bolig og ha utnyttet sitt sparepotensial.
 
 ## 1.4 Botid under ett år
-@ **Startskudd:** «Har ikke bodd lenge nok i kommunen» · **Hjemmel:** retningslinjene pkt. 2.3, forskriften § 9-1, veilederen kap. 2.5 og 14.4
+@ **Startskudd:** «Har ikke bodd lenge nok i kommunen» · **Hjemmel:** [retningslinjene pkt. 2.3](https://www.lorenskog.kommune.no/_f/p71/ief5489e7-ecc9-4019-91ef-370eb1ed8cd3/retningslinjer-for-behandling-av-startlan-og-tilskudd-i-lorenskog-kommune.pdf), forskriften [§ 9-1](https://lovdata.no/forskrift/2019-11-18-1546/%C2%A79-1), veilederen kap. [2.5](https://husbanken.no/kommune/startlaan/veileder/hvem-kan-fa-startlan/botid/) og [14.4](https://husbanken.no/kommune/startlaan/veileder/kommunale-retningslinjer/ikke-absolutte/)
 ! Startskudd skriver at søker «anses ikke å være i en akutt bosituasjon». Vurderingen må derfor ta stilling både til tilknytning og til om det haster. Søker bor i Lørenskog, så henvis ikke til en annen kommune. I veien videre kan det vises til bostøtte eller annen veiledning. Kontroller innflyttingsdato i folkeregisteret.
 > Lørenskog kommune har krav om ett års botid ved søknad om startlån. Etter kommunens retningslinjer punkt 2.3 må søker være bosatt i Lørenskog kommune og ha bodd minst ett år i kommunen. [Du/Dere] ble registrert bosatt i Lørenskog [dato].
 > Det kan gjøres unntak når søker har sterk tilknytning til kommunen, for eksempel fordi [du/dere] har bodd her tidligere, har nettverk [du/dere] er avhengig av her, eller har fast arbeid i kommunen. Det kan også gjøres unntak når det haster å få en trygg og stabil bosituasjon, for eksempel ved fare for å miste boligen eller når barn trenger en stabil bosituasjon raskt. Kommunen har vurdert dette, men søknaden viser ikke slike forhold. [Konkret om dagens bosituasjon.] Ønske om å bo i Lørenskog av økonomiske grunner er ikke i seg selv grunnlag for unntak.
 
 ## 1.5 Bor ikke i Lørenskog
-@ **Startskudd:** «Bor ikke i kommunen» · **Hjemmel:** retningslinjene pkt. 2.3, forskriften § 5-4 annet ledd bokstav c, veilederen kap. 2.5 og 14.4
+@ **Startskudd:** «Bor ikke i kommunen» · **Hjemmel:** [retningslinjene pkt. 2.3](https://www.lorenskog.kommune.no/_f/p71/ief5489e7-ecc9-4019-91ef-370eb1ed8cd3/retningslinjer-for-behandling-av-startlan-og-tilskudd-i-lorenskog-kommune.pdf), forskriften [§ 5-4](https://lovdata.no/forskrift/2019-11-18-1546/%C2%A75-4) annet ledd bokstav c, veilederen kap. [2.5](https://husbanken.no/kommune/startlaan/veileder/hvem-kan-fa-startlan/botid/) og [14.4](https://husbanken.no/kommune/startlaan/veileder/kommunale-retningslinjer/ikke-absolutte/)
 ! At det haster, gir ikke grunnlag for unntak her, fordi kommunen søker bor i, kan behandle søknaden. Det som kan gi unntak, er særlig tilknytning til Lørenskog, for eksempel fast arbeid her. Avslutt alltid med 6.5.
 > [Du/Dere] er ikke bosatt i Lørenskog kommune. Etter kommunens retningslinjer punkt 2.3 må søker være bosatt i Lørenskog og ha bodd her i minst ett år. Kommunen har vurdert om [du/dere] har en særlig tilknytning til Lørenskog, for eksempel fast arbeid her, som gir grunnlag for unntak, men søknaden viser ikke slike forhold.
 
 ## 1.6 Kjernesetningen: målgruppe og betjeningsevne
-@ **Brukes ved:** avslag der både målgruppe og betjeningsevne er tema · **Hjemmel:** forskriften § 5-2 annet og tredje ledd og § 5-4 første ledd
+@ **Brukes ved:** avslag der både målgruppe og betjeningsevne er tema · **Hjemmel:** forskriften [§ 5-2](https://lovdata.no/forskrift/2019-11-18-1546/%C2%A75-2) annet og tredje ledd og [§ 5-4](https://lovdata.no/forskrift/2019-11-18-1546/%C2%A75-4) første ledd
 ! Inntektspotensial vurderes under langvarighet: Kan søker realistisk øke inntekten slik at hun får lån i ordinær bank innen ca. fem år? Bruk bankenes regler som målestokk, men konklusjonen er at problemene ikke er langvarige. Kryss av for «Ikke langvarige problemer», ikke «Kan få lån i vanlig bank». Inntekt søker kunne hatt, teller aldri med i betjeningsevnen.
 > Kommunen skal vurdere om søker er i målgruppen for startlån, om søker har brukt sitt inntekts- og sparepotensial, og om søker kan betjene et startlån over tid. Alle vilkårene må være oppfylt.
 
 ## 1.7 Boligen er ikke nøktern og rimelig
-@ **Startskudd:** «Boligen anses ikke som nøktern og rimelig for husstanden» · **Hjemmel:** forskriften § 5-3 annet ledd, retningslinjene pkt. 2.2, veilederen kap. 3.6
+@ **Startskudd:** «Boligen anses ikke som nøktern og rimelig for husstanden» · **Hjemmel:** forskriften [§ 5-3](https://lovdata.no/forskrift/2019-11-18-1546/%C2%A75-3) annet ledd, [retningslinjene pkt. 2.2](https://www.lorenskog.kommune.no/_f/p71/ief5489e7-ecc9-4019-91ef-370eb1ed8cd3/retningslinjer-for-behandling-av-startlan-og-tilskudd-i-lorenskog-kommune.pdf), veilederen kap. [3.6](https://husbanken.no/kommune/startlaan/veileder/hva-kan-det-gis-startlan-til/noktern-og-rimelig-bolig/)
 ! Vurder finansieringsbevis for en nøktern bolig (7.1 og 7.2) før du avslår. Bruk tallene i bilag B. Ved refinansiering er kravet mindre strengt, og da skal 10.4 brukes.
 > Boligen startlånet skal finansiere, skal være nøktern og rimelig sammenlignet med prisnivået i Lørenskog. Det betyr at boutgiftene skal stå i rimelig forhold til hva tilsvarende eierboliger og leieboliger i området koster. [Du/Dere] har søkt startlån til [boligtype] i [område] med kjøpesum på kr [X][ og felleskostnader på kr X per måned]. For en husstand på [X] personer legger kommunen til grunn en kjøpesum på ca. kr [X]. Boligen ligger kr [X] over dette, og kommunen vurderer derfor at den ikke er nøktern og rimelig for husstanden.
 
 ## 1.8 Boligen er ikke egnet
-@ **Startskudd:** «Boligen anses ikke egnet til husstanden» · **Hjemmel:** forskriften § 5-3 annet ledd og første ledd bokstav b, retningslinjene pkt. 2.2, veilederen kap. 3.1, 3.2, 3.6 og 6.6.8
+@ **Startskudd:** «Boligen anses ikke egnet til husstanden» · **Hjemmel:** forskriften [§ 5-3](https://lovdata.no/forskrift/2019-11-18-1546/%C2%A75-3) annet ledd og første ledd bokstav b, [retningslinjene pkt. 2.2](https://www.lorenskog.kommune.no/_f/p71/ief5489e7-ecc9-4019-91ef-370eb1ed8cd3/retningslinjer-for-behandling-av-startlan-og-tilskudd-i-lorenskog-kommune.pdf), veilederen kap. [3.1](https://husbanken.no/kommune/startlaan/veileder/hva-kan-det-gis-startlan-til/kjope-bolig/), [3.2](https://husbanken.no/kommune/startlaan/veileder/hva-kan-det-gis-startlan-til/utbedre-og-tilpasse/), [3.6](https://husbanken.no/kommune/startlaan/veileder/hva-kan-det-gis-startlan-til/noktern-og-rimelig-bolig/) og [6.6.8](https://husbanken.no/kommune/startlaan/veileder/beregne-betjeningsevnen/vurdere-utgifter/avhendingslova/)
 ! Variant A gjelder en konkret bolig (se også 8.1). Variant B brukes sammen med 1.2 når husstanden bare kan betjene lån til en bolig som ikke er egnet. Variant B venter på avklaring av romantall (bilag B).
 > Boligen skal også være egnet for husstanden. Det betyr at den skal passe for antallet som skal bo der og for husstandens behov. En bolig husstanden ikke har økonomi til å vedlikeholde eller utbedre, er heller ikke egnet.
 > *Variant A:* Boligen [du/dere] har søkt om, [er en X-roms på X kvm, som er for liten for en husstand på X personer] [har ifølge tilstandsrapporten behov for utbedring av …, som husstanden ikke har økonomi til å dekke].
@@ -111,12 +112,12 @@ Tekstene limes inn i feltet «Faktiske forhold».
 Del 3 står rett over budsjettet og forklarer hva kommunen har regnet på. Del 4 står under budsjettet. Ved avslag på betjeningsevne velger du én hovedbegrunnelse fra 4.4–4.7. Ved avslag på målgruppe velger du én fra 4.9–4.12. Tekstene limes inn i feltet «Vurdering». Uten simulering trengs bare hovedbegrunnelsen fra del 4, og tallene skrives i teksten (se 1.2).
 
 ## 3.1 Beregnet lån, rente og løpetid
-@ **Hjemmel:** retningslinjene pkt. 2.5, forskriften § 8-5, veilederen kap. 7.1.1 og 7.3.2
+@ **Hjemmel:** [retningslinjene pkt. 2.5](https://www.lorenskog.kommune.no/_f/p71/ief5489e7-ecc9-4019-91ef-370eb1ed8cd3/retningslinjer-for-behandling-av-startlan-og-tilskudd-i-lorenskog-kommune.pdf), forskriften [§ 8-5](https://lovdata.no/forskrift/2019-11-18-1546/%C2%A78-5), veilederen kap. [7.1.1](https://husbanken.no/kommune/startlaan/veileder/renter-og-avdragsvilkar/nedbetalingsvilkar/nedbetalingstid/) og [7.3.2](https://husbanken.no/kommune/startlaan/veileder/renter-og-avdragsvilkar/husbankens-renter-og-kalkulasjonsrente/kalkulasjonsrente/)
 ! Simuleringsrenten er 6,25 prosent fra 06.10.2026. Saker som var påbegynt før, beholder satsen de ble startet med. Simuleringen bruker 30 års løpetid for å illustrere.
 > Kommunen har beregnet et lånebehov på kr [X], ut fra hva en nøktern og egnet bolig for en husstand på [X] personer koster, inkludert omkostninger[, fratrukket egenkapital på kr X]. Betjeningsevnen er beregnet med en rente på [6,25] prosent og [30] års nedbetalingstid. Renten er satt høyere enn dagens utlånsrente fordi husstanden må tåle en renteøkning uten å miste boligen.
 
 ## 3.2 Hva er nøktern og egnet bolig for husstanden
-@ **Hjemmel:** forskriften § 5-3 annet ledd, veilederen kap. 3.6
+@ **Hjemmel:** forskriften [§ 5-3](https://lovdata.no/forskrift/2019-11-18-1546/%C2%A75-3) annet ledd, veilederen kap. [3.6](https://husbanken.no/kommune/startlaan/veileder/hva-kan-det-gis-startlan-til/noktern-og-rimelig-bolig/)
 ! Bruk tallene i bilag B.
 > En nøktern og egnet bolig for husstanden er, avhengig av boligens alder og standard, en [to/tre/fire]-roms bolig med kjøpesum på ca. kr [X] og felleskostnader på ca. kr [X]–[X] per måned.
 
@@ -175,7 +176,7 @@ Del 3 står rett over budsjettet og forklarer hva kommunen har regnet på. Del 4
 
 # Del 5 Barnets beste
 
-Skal alltid med når det bor barn i husstanden, også samværsbarn og også ved innvilgelse. Står etter vurderingen, som en følge av hovedbegrunnelsen (Grunnloven § 104 annet ledd, veilederen kap. 5 og 12, Sivilombudet SOM-2022-2782). Minst én setning skal handle om denne familien. Tekstene limes inn i feltet «Vurdering».
+Skal alltid med når det bor barn i husstanden, også samværsbarn og også ved innvilgelse. Står etter vurderingen, som en følge av hovedbegrunnelsen (Grunnloven § 104 annet ledd, veilederen kap. [5](https://husbanken.no/kommune/startlaan/veileder/behandle-soknader/) og [12](https://husbanken.no/kommune/startlaan/veileder/avslag/), Sivilombudet SOM-2022-2782). Minst én setning skal handle om denne familien. Tekstene limes inn i feltet «Vurdering».
 
 ## 5.1 Avslag betjeningsevne, barn
 ! Barnets beste kan ikke overstyre kravet til betjeningsevne. Teksten skal vise at hensynet er veid, og hvorfor utfallet likevel er avslag.
@@ -228,7 +229,7 @@ Står sist i vedtaket, før klageadgangen. Skal være ærlig og konkret, uten å
 Det finnes to tilsagn: finansieringsbevis (7.1, 7.2, 5.4, 7.6, ev. 7.5) og endelig tilsagn når boligen er kjøpt (7.7). Startskudd skriver selv beløp, gyldighet, løpetid, rente, budsjett, pant, forsikring, tilskuddsvilkår og «Hva gjør du nå?». Feltet for hver tekst står i modulen. Forklaringssamtalen (9.3) skal være gjennomført og dokumentert i Startskudd før vedtaket opprettes.
 
 ## 7.1 Vilkårene er oppfylt
-@ **Hjemmel:** forskriften § 5-2, § 5-4 og § 7-5, finansavtaleloven § 5-1, veilederen kap. 3.1, 9 og 10
+@ **Hjemmel:** forskriften [§ 5-2](https://lovdata.no/forskrift/2019-11-18-1546/%C2%A75-2), [§ 5-4](https://lovdata.no/forskrift/2019-11-18-1546/%C2%A75-4) og [§ 7-5](https://lovdata.no/forskrift/2019-11-18-1546/%C2%A77-5), finansavtaleloven § 5-1, veilederen kap. [3.1](https://husbanken.no/kommune/startlaan/veileder/hva-kan-det-gis-startlan-til/kjope-bolig/), [9](https://husbanken.no/kommune/startlaan/veileder/sikkerhet/) og [10](https://husbanken.no/kommune/startlaan/veileder/forklaringsplikt/)
 ! Felt: «Tilleggsbegrunnelse for tilsagn». Skal alltid med. Det viser at målgruppe, betjeningsevne, botid og forklaringsplikt er vurdert. Gyldighet, pant og forsikring skriver Startskudd selv.
 > Kommunen vurderer at [du/dere] er i målgruppen for startlån. [Du/Dere] [har ikke egenkapital og] får ikke lån eller tilstrekkelig lån til en nøktern og egnet bolig i ordinær bank, og finansieringsproblemene ventes å være langvarige. Budsjettet viser at [du/dere] kan betjene lånet over tid og fortsatt ha nødvendige midler til livsopphold. [Du/Dere] oppfyller kravet om botid i kommunens retningslinjer. Kommunen har gått gjennom lånets betydning og mulige konsekvenser med [deg/dere], i tråd med forklaringsplikten i finansavtaleloven. Kommunen har innhentet opplysninger fra Gjeldsregisteret og kredittopplysninger [dato], og disse ligger ved saken.
 
@@ -246,7 +247,7 @@ Det finnes to tilsagn: finansieringsbevis (7.1, 7.2, 5.4, 7.6, ev. 7.5) og endel
 Ingen egen tekst. Bruk teksten Startskudd fyller inn.
 
 ## 7.5 Nedbetalingstid over 30 år
-@ **Hjemmel:** forskriften § 8-5, kommunestyret sak 031/25, fagmøte 25.06.2025, veilederen kap. 7.1.1
+@ **Hjemmel:** forskriften [§ 8-5](https://lovdata.no/forskrift/2019-11-18-1546/%C2%A78-5), kommunestyret sak 031/25, fagmøte 25.06.2025, veilederen kap. [7.1.1](https://husbanken.no/kommune/startlaan/veileder/renter-og-avdragsvilkar/nedbetalingsvilkar/nedbetalingstid/)
 ! Felt: «Finansiering», fritt felt. Ordinære saker kan få 30–40 år (± 2 år). Ekstraordinære saker kan få inntil 50 år, og enslige forsørgere med 100 prosent samvær, barnefamilier med særlige behov og uføre prioriteres. Lengre nedbetalingstid skal brukes før tilskudd: 40 år med mindre tilskudd er bedre enn 30 år med høyt tilskudd, fordi tilskuddsrammen er den samme selv om lånerammen er økt. Avveiningen skrives ikke i vedtaket. Gi ikke full nedbetalingstid fra start hvis det kan unngås. Ved lang nedbetalingstid må boligen passe for husstanden i mange år, over ca. 10 år.
 > Startlånet er gitt med [X] års nedbetalingstid. Lengre nedbetalingstid gir lavere månedlige utgifter, men høyere samlede rentekostnader over tid. [Begrunnelse.] Vi anbefaler at [du/dere] oppretter en bufferkonto. Det er en egen sparekonto som bare brukes til uforutsette utgifter, for eksempel reparasjoner i boligen, økte felleskostnader eller en periode med lavere inntekt. Sett av et fast beløp hver måned inntil bufferen tilsvarer [minst én måneds boutgifter] [kr X]. Da kan [du/dere] betale renter og avdrag selv om noe uventet skjer.
 
@@ -342,7 +343,7 @@ Svar i dialogfeltet, på sms eller e-post når søker med finansieringsbevis ber
 > - sparing for å betale ned lånet raskere, for eksempel på en høyrentekonto mens [du/dere] har fastrente
 
 ## 8.13 En rimeligere bolig med oppgraderingsbehov
-! Skjønnsmessig vurdering i den enkelte saken. Startlån dekker nødvendig utbedring, men ikke generell oppussing (veilederen kap. 3.2), og lånet må kunne sikres innenfor boligens verdi etter utbedringen. Kommunens tilskudd kan brukes til utbedringer.
+! Skjønnsmessig vurdering i den enkelte saken. Startlån dekker nødvendig utbedring, men ikke generell oppussing (veilederen kap. [3.2](https://husbanken.no/kommune/startlaan/veileder/hva-kan-det-gis-startlan-til/utbedre-og-tilpasse/)), og lånet må kunne sikres innenfor boligens verdi etter utbedringen. Kommunens tilskudd kan brukes til utbedringer.
 > Det kan lønne seg å snu regnestykket. Finner [du/dere] en funksjonell bolig til ca. kr [X] fordi [badet] er gammelt, kan resten av rammen[ og tilskuddet] gå til å utbedre det. Da blir lånet og terminbeløpet lavere, og overskuddet [ditt/deres] er reelt. Tilskuddet kan brukes til utbedringer. Startlånet kan dekke nødvendig utbedring, men ikke vanlig oppussing, så dette må vi vurdere sammen før [du/dere] gir bud. Kjøper [du/dere] derimot en bolig til full ramme som trenger arbeid [du/dere] ikke har råd til, må utbedringen dekkes av et budsjett som allerede er fullt.
 
 # Del 9 Dialog, forklaringsplikt og klage
