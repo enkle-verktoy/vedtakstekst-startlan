@@ -1,4 +1,5 @@
 # Én endring per linje, nyeste øverst: dato og kort beskrivelse. Øverste linje vises i den gule stripen.
+10.12.2026 Søkefelt i Dialog og sms. IN-ordning forklart i 8.6, og påminnelse om IN-innbetaling i 11.11
 10.12.2026 Dialog og sms på engelsk: velg «English» til venstre, så blir hele meldingen på engelsk
 10.12.2026 9.2 Budsjettet må avklares: kryss av for reduserte poster, overskudd uten sparing eller gjeld, med lenke til budsjettverktøyet
 10.12.2026 Versjon 5: vurdering av en konkret bolig (8.3 til 8.13) og boligkjøp, visning, budrunde og tilslag (11.6 til 11.12) i fanen Dialog og sms

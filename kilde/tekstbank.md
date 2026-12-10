@@ -290,10 +290,10 @@ Svar i dialogfeltet, på sms eller e-post når søker med finansieringsbevis ber
 > *Samlet:* Hver for seg er det bare [badet] som er dramatisk, men samlet er det en oppgradering [du/dere] må ha råd til innen få år. Der har [du/dere] ikke rom i budsjettet.
 
 ## 8.6 Borettslag: fellesgjeld og felleskostnader
-! Velg det som gjelder. Sjekk vedlikeholdsplan, budsjett og forretningsførers opplysninger om likviditet i salgsoppgaven.
+! Velg det som gjelder. Sjekk vedlikeholdsplan, budsjett og forretningsførers opplysninger om likviditet i salgsoppgaven. IN-ordning: innbetalingen finansieres med startlånet. Sjekk innbetalingsdatoer og meldefrist hos forretningsføreren. Frem til innbetalingen betaler søker høye felleskostnader og har lavere lån, etterpå omvendt.
 > *Svak økonomi:* Vedlikeholdsplanen for borettslaget ligger ikke ved[, og det nevnes bare fasadevask]. Forretningsføreren skriver at borettslaget har svak likviditet. Når et borettslag ikke har penger på bok, tas det opp lån når noe må gjøres, og felleskostnadene kan øke mye på kort tid. Derfor må [du/dere] regne med flere økninger fremover.
 > *Flytende rente og avdragsfrihet:* Fellesgjelden har flytende rente[ og kom ut av avdragsfrihet i [år]]. Da skal felleskostnadene opp, ikke ned.
-> *IN-ordning:* Boligen har IN-ordning. Når fellesgjelden innfris, øker lånet [ditt/deres], men felleskostnadene går ned. Til sammen blir det månedlige beløpet omtrent det samme. Vi må vite hva felleskostnadene blir etter innfrielsen før vi kan vurdere boligen.
+> *IN-ordning:* Boligen har IN-ordning (individuell nedbetaling av fellesgjeld). Det betyr at [du/dere] kan betale ned [din/deres] del av fellesgjelden i borettslaget, helt eller delvis. Da går felleskostnadene ned, fordi [du/dere] ikke lenger betaler renter og avdrag på den delen av fellesgjelden gjennom borettslaget. Startlånet blir tilsvarende større, så til sammen blir det månedlige beløpet omtrent det samme. Innbetalingen kan bare skje på faste tidspunkter som borettslaget har bestemt, og [du/dere] må melde fra til forretningsføreren på forhånd. Vi må vite hva felleskostnadene blir etter innbetalingen før vi kan vurdere boligen.
 
 ## 8.7 Selveier i lite sameie
 ! Les vedtektene. Det avgjørende er ikke hvem som formelt eier taket, men hvor mye søker i praksis må bære.
@@ -443,7 +443,7 @@ Sms sendes fra jobbtelefonen og kan registreres i Startskudd ved behov.
 
 ## 11.11 Tilslag
 ! Oppgjørsskjemaet er hvitvaskingskontroll, beløpene trenger ikke være nøyaktige. Søker skal overføre hele egenkapitalen. Kommunen kan ikke kompensere på annen måte.
-> Gratulerer! Når [du/dere] signerer kjøpekontrakten, kryss av for at [du/dere] ønsker boligkjøperforsikring. Oppgjørsskjemaet fra megler trenger bare omtrentlige beløp. Det er for å sjekke at pengene har en lovlig opprinnelse. [Du/Dere] må overføre hele egenkapitalen. Last opp kjøpekontrakten i søknaden, så lager vi endelig tilsagn. Les det nøye og godta det, så sender vi lånepapirene. Etterpå får [du/dere] en sms fra Intrum, som er kommunens låneforvalter, med lenke for å signere. Oversikt over lånet finner [du/dere] på https://minesider.intrum.no.
+> Gratulerer! Når [du/dere] signerer kjøpekontrakten, kryss av for at [du/dere] ønsker boligkjøperforsikring. Oppgjørsskjemaet fra megler trenger bare omtrentlige beløp. Det er for å sjekke at pengene har en lovlig opprinnelse. [Du/Dere] må overføre hele egenkapitalen. [Boligen har IN-ordning. Før [dato] må [du/dere] sende e-post til forretningsføreren og be om å betale inn hele [din/deres] del av fellesgjelden.] Last opp kjøpekontrakten i søknaden, så lager vi endelig tilsagn. Les det nøye og godta det, så sender vi lånepapirene. Etterpå får [du/dere] en sms fra Intrum, som er kommunens låneforvalter, med lenke for å signere. Oversikt over lånet finner [du/dere] på https://minesider.intrum.no.
 
 ## 11.12 Spørsmål om faktura og betaling av lånet
 ! Betalingsproblemer og avdragsfrihet behandles av kommunen.

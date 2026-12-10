@@ -31,6 +31,8 @@ __STIL__
     <label><input type="radio" name="sprak" value="no" checked> Norsk</label>
     <label><input type="radio" name="sprak" value="en"> English</label>
   </div>
+  <input type="search" id="sok" placeholder="Søk, for eksempel IN-ordning, bad, budrunde, frist" autocomplete="off">
+  <p class="hint skjult" id="ingentreff">Ingen treff. Prøv et annet ord.</p>
   <div id="emner"></div>
   <p style="margin:14px 0 0"><button class="lys" id="nullstill" type="button">Nullstill</button></p>
 </section>
@@ -67,12 +69,26 @@ const VARIANT = /^\*([^*]+):\*\s*/;
 const valgte = [];  // modulene i den rekkefølgen de ble krysset av
 
 // Bygg skjemaet
-$('emner').innerHTML = GRUPPER.map(g => '<h3>' + escH(g.navn) + '</h3>' + g.moduler.map(m => {
+$('emner').innerHTML = GRUPPER.map(g => '<div class="gruppe"><h3>' + escH(g.navn) + '</h3>' + g.moduler.map(m => {
   const v = m.tekst.map((t, i) => [t.match(VARIANT), i]).filter(([x]) => x);
-  return `<label><input type="checkbox" data-mod="${m.nr}"> ${escH(m.tittel)}</label>`
+  const sok = [m.nr, m.tittel, g.navn, m.pass, ...m.tekst, ...(m.en ? m.en.tekst : [])].join(' ').toLowerCase();
+  return `<div class="emne" data-sok="${escH(sok).replace(/"/g, '&quot;')}"><label><input type="checkbox" data-mod="${m.nr}"> ${escH(m.tittel)}</label>`
     + (v.length > 1 ? `<div class="under skjult" id="u-${m.nr}">` + v.map(([x, i], j) =>
-        `<label><input type="${m.fler ? 'checkbox' : 'radio'}" name="v-${m.nr}" value="${i}" ${j || m.fler ? '' : 'checked'}> ${escH(x[1])}</label>`).join('') + '</div>' : '');
-}).join('')).join('');
+        `<label><input type="${m.fler ? 'checkbox' : 'radio'}" name="v-${m.nr}" value="${i}" ${j || m.fler ? '' : 'checked'}> ${escH(x[1])}</label>`).join('') + '</div>' : '') + '</div>';
+}).join('') + '</div>').join('');
+
+// Søk: treffer ord i titler, tekster og Pass på, og vanlige bøyningsformer
+const SYN = { 'boliger': 'bolig', 'boligen': 'bolig', 'badet': 'bad', 'bud': 'bud', 'budet': 'bud', 'budene': 'bud', 'meglere': 'megler', 'megleren': 'megler', 'visninger': 'visning', 'visningen': 'visning', 'fellesgjelden': 'fellesgjeld', 'felleskostnadene': 'felleskostnad', 'felleskostnader': 'felleskostnad', 'tilstandsgrad': 'tg', 'tilstandsgrader': 'tg', 'in': 'in-ordning', 'medsøkeren': 'medsøker', 'fristen': 'frist', 'gjelden': 'gjeld', 'sms-en': 'sms', 'lånet': 'lån', 'avslaget': 'avslag', 'klagen': 'klage' };
+function varianter(o) { const v = [o]; if (SYN[o]) v.push(SYN[o]); for (const s of ['ene', 'ane', 'er', 'en', 'et', 'a', 'e']) { if (o.length >= 6 && o.endsWith(s)) { v.push(o.slice(0, -s.length)); break; } } return v; }
+$('sok').addEventListener('input', () => {
+  const q = $('sok').value.trim().toLowerCase();
+  document.querySelectorAll('.emne').forEach(e => {
+    const valgt = e.querySelector('input[data-mod]').checked;
+    e.classList.toggle('skjult', !!q && !valgt && !q.split(/\s+/).every(o => varianter(o).some(x => e.dataset.sok.includes(x))));
+  });
+  document.querySelectorAll('.gruppe').forEach(g => g.classList.toggle('skjult', !g.querySelector('.emne:not(.skjult)')));
+  $('ingentreff').classList.toggle('skjult', !q || !!document.querySelector('.emne:not(.skjult)'));
+});
 const MOD = {}; GRUPPER.forEach(g => g.moduler.forEach(m => { MOD[m.nr] = m; }));
 
 let gjeldende = [];
@@ -121,6 +137,7 @@ $('nullstill').addEventListener('click', () => {
   document.querySelectorAll('#skjema input[type=checkbox]').forEach(i => { i.checked = false; });
   document.querySelectorAll('input[name=tiltale]').forEach(i => { i.checked = false; });
   document.querySelector('input[name=sprak][value=no]').checked = true;
+  $('sok').value = ''; $('sok').dispatchEvent(new Event('input'));
   document.querySelectorAll('#emner input[type=radio]').forEach(i => { i.checked = i.closest('.under').querySelector('input') === i; });
   bygg();
 });
