@@ -27,6 +27,10 @@ __STIL__
     <label><input type="radio" name="tiltale" value="dere"> Dere</label>
   </div>
   <p class="hint" id="tiltalehint">Velg du eller dere, så byttes [du/dere] ut i hele teksten.</p>
+  <div class="typevalg">
+    <label><input type="radio" name="sprak" value="no" checked> Norsk</label>
+    <label><input type="radio" name="sprak" value="en"> English</label>
+  </div>
   <div id="emner"></div>
   <p style="margin:14px 0 0"><button class="lys" id="nullstill" type="button">Nullstill</button></p>
 </section>
@@ -79,16 +83,24 @@ function bygg() {
     if (!b.checked && i >= 0) valgte.splice(i, 1);
     const u = $('u-' + nr); if (u) u.classList.toggle('skjult', !b.checked);
   });
-  $('tiltalehint').classList.toggle('skjult', !!tiltaleValgt());
-  const avsnitt = [], pass = [], adv = [];
+  const en = document.querySelector('input[name=sprak][value=en]').checked;
+  $('tiltalehint').classList.toggle('skjult', !!tiltaleValgt() || en);
+  document.querySelectorAll('input[name=tiltale]').forEach(i => { i.closest('.typevalg').classList.toggle('skjult', en); });
+  const avsnitt = [], pass = [], adv = [], mangler = [];
   valgte.forEach(nr => {
     const m = MOD[nr];
+    let kilde = m.tekst;
+    if (en) {
+      if (m.en) { kilde = m.en.tekst; if (m.en.utdatert) adv.push(`Den engelske teksten for ${nr} kan være utdatert. Sjekk mot den norske.`); }
+      else mangler.push(nr);
+    }
     const varianter = m.tekst.filter(t => VARIANT.test(t));
     const valgt = [...document.querySelectorAll(`input[name="v-${nr}"]:checked`)].map(x => +x.value);
     if (m.fler && varianter.length > 1 && !valgt.length) adv.push(`${nr}: kryss av for det som gjelder.`);
     m.tekst.forEach((t, i) => {
       if (VARIANT.test(t) && varianter.length > 1 && !valgt.includes(i)) return;
-      avsnitt.push(tiltale(t.replace(VARIANT, '')));
+      const x = kilde[i].replace(VARIANT, '');
+      avsnitt.push(en && m.en ? x : tiltale(x));
     });
     if (m.pass) pass.push('<div><b>' + escH(nr + ' ' + m.tittel) + ':</b> ' + inline(m.pass, false) + '</div>');
   });
@@ -96,7 +108,8 @@ function bygg() {
   $('melding').innerHTML = avsnitt.length ? avsnitt.map(avsnittHtml).join('') : '<p class="tom">Kryss av for meldingen du skal sende.</p>';
   const tekst = avsnitt.map(avsnittTekst).join('\n\n');
   $('tegn').textContent = avsnitt.length ? tekst.length + ' tegn' : '';
-  if (!tiltaleValgt() && /\[(du|deg|din|ditt|dine)\/(dere|deres)\]/i.test(tekst)) adv.push('Velg du eller dere øverst til venstre.');
+  if (mangler.length) adv.push('Mangler engelsk tekst, norsk er brukt: ' + mangler.join(', '));
+  if (!en && !tiltaleValgt() && /\[(du|deg|din|ditt|dine)\/(dere|deres)\]/i.test(tekst)) adv.push('Velg du eller dere øverst til venstre.');
   const gule = tekst.replace(/\[(du|deg|din|ditt|dine)\/(dere|deres)\]/gi, '').match(/\[[^\[\]]*\]/g);
   if (gule) adv.push('Fyll ut før du sender: ' + [...new Set(gule)].join(', '));
   $('advarsler').innerHTML = adv.map(a => '<div class="advarsel">' + escH(a) + '</div>').join('');
@@ -107,6 +120,7 @@ $('kopier').addEventListener('click', () => { if (gjeldende.length) kopierTekst(
 $('nullstill').addEventListener('click', () => {
   document.querySelectorAll('#skjema input[type=checkbox]').forEach(i => { i.checked = false; });
   document.querySelectorAll('input[name=tiltale]').forEach(i => { i.checked = false; });
+  document.querySelector('input[name=sprak][value=no]').checked = true;
   document.querySelectorAll('#emner input[type=radio]').forEach(i => { i.checked = i.closest('.under').querySelector('input') === i; });
   bygg();
 });

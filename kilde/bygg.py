@@ -36,8 +36,28 @@ versjonstekst = f'{tittel}, versjon {ver}, {dato}. Appen sist oppdatert {naa.day
 bank = {'tittel': tittel, 'blokker': blokker}
 M = {m['nr']: {'nr': m['nr'], 'tittel': m['tittel'], 'pass': m['pass'], 'tekst': m['tekst']}
      for m in mod if re.fullmatch(r'\d+\.\d+', m['nr'])}
+# Engelsk: kilde/engelsk.md. en_kilde.json husker hvilken norsk tekst hver oversettelse bygger på.
+import hashlib
+_, en_blokker = tb.les(os.path.join(HER, 'engelsk.md'))
+EN = {m['nr']: m['tekst'] for m in tb.moduler(en_blokker)}
+_hp = os.path.join(HER, 'en_kilde.json')
+_h = json.load(open(_hp)) if os.path.exists(_hp) else {}
+_ok = sys.argv[sys.argv.index('--en-ok') + 1:] if '--en-ok' in sys.argv else []
+def engelsk(nr, tekst):
+    e = EN.get(nr)
+    if not e:
+        print('MANGLER ENGELSK:', nr); return None
+    if len(e) != len(tekst):
+        print('ENGELSK HAR FEIL ANTALL AVSNITT:', nr); return None
+    h = hashlib.md5(json.dumps(tekst, ensure_ascii=False).encode()).hexdigest()
+    if nr not in _h or nr in _ok or 'alle' in _ok: _h[nr] = h
+    ut = h != _h[nr]
+    if ut: print('ENGELSK KAN VÆRE UTDATERT:', nr, '(kjør med --en-ok', nr, 'når den er rettet)')
+    return {'tekst': e, 'utdatert': ut}
+
+def dtekst(n): return [t for t in nr2m[n]['tekst'] if not t.startswith('*Vedtak:*')]
 grupper = [{'navn': navn, 'moduler': [{'nr': n, 'tittel': re.sub(r' \((sms|dialogfelt)[^)]*\)$', '', nr2m[n]['tittel']), 'pass': nr2m[n]['pass'],
-            'tekst': [t for t in nr2m[n]['tekst'] if not t.startswith('*Vedtak:*')], 'fler': n in FLERVALG} for n in liste]} for navn, liste in DIALOG]
+            'tekst': dtekst(n), 'fler': n in FLERVALG, 'en': None if n == '9.3' else engelsk(n, dtekst(n))} for n in liste]} for navn, liste in DIALOG]
 stempel = naa.strftime('%Y%m%d%H%M%S')
 oppdater = les('oppdater.html').replace('__STEMPEL__', stempel)
 felles = les('felles.js')
@@ -53,6 +73,7 @@ def side(mal, **ekstra):
     return h.replace('</body>', oppdater + '</body>')
 
 open(os.path.join(UT, 'index.html'), 'w', encoding='utf-8').write(side('vedtak_mal.html', __M__=J(M)))
+json.dump(_h, open(_hp, 'w'), indent=0, sort_keys=True)
 open(os.path.join(UT, 'dialog.html'), 'w', encoding='utf-8').write(side('dialog_mal.html', __GRUPPER__=J(grupper)))
 
 # ---------- Word ----------

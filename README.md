@@ -13,3 +13,7 @@ Verktøy for å sette sammen vedtakstekst og meldinger i startlånsaker, Boligko
 
 `nytt.txt` styrer meldingen i den gule stripen og listen «Nytt siden sist» nederst på sidene.
 Én endring per linje, nyeste øverst, med dato først: `10.12.2026 Kort beskrivelse`. Linjer som begynner med `#`, vises ikke.
+
+## Engelsk
+
+Engelske tekster for fanen Dialog og sms ligger i `kilde/engelsk.md`, med like mange avsnitt som de norske. `kilde/en_kilde.json` husker hvilken norsk tekst hver oversettelse bygger på. Endres en norsk tekst, skriver `bygg.py` ut «ENGELSK KAN VÆRE UTDATERT», og appen viser en advarsel når den engelske brukes. Når den engelske er rettet: `python3 kilde/bygg.py --en-ok <nr>`.
