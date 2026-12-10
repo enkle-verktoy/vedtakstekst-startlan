@@ -13,7 +13,10 @@
 > It is not the number that matters, it is what is written under it. A TG2 (condition grade 2) caused by age, wear or appearance, where the recommended action is "further monitoring", need not be a problem. You will find it in almost every used home, and you should not let it scare you. A TG2 where the text says that renewal must be expected in the near future, or that further investigation is needed, is different. Then the cost is real and the extent is unknown. So you do not need to look for TG1 or a new bathroom. Read the reasoning and the recommended action.
 
 ## 8.5
-> *Bathroom:* The bathroom has [cracks in the tile joints] [hollow tiles] [incorrect fall towards the drain], and more than half of the lifetime of the waterproof membrane and drain is used up. [The surveyor recommends renovating the whole bathroom.] The surveyor estimates the cost at NOK [range].
+> *Bathroom with shower cabinet:* The bathroom is old, but it has a shower cabinet, so it does not need to be renovated. Cracks in the joints mean the cabinet should be replaced at some point. This costs about NOK [X][ and can be covered by the grant].
+> *Bathroom must be renovated, cannot afford:* The bathroom must be renovated. The surveyor estimates the cost at NOK [X]. You cannot afford this on top of the loan, so I cannot approve the home.
+> *Bathroom must be renovated, can be covered:* The bathroom must be renovated. The surveyor estimates the cost at NOK [X]. This can be covered by [the grant] [your savings]. You can then bid up to NOK [X], so that there is money left for the bathroom.
+> *Minor defects:* The report shows minor defects and normal wear and tear. You can deal with this over time within your budget[, or do it before moving in using your savings].
 > *Water pipes:* The water pipes are from [year], and the report says that they will soon need to be replaced.
 > *Electrical:* [The water heater has no documented electrical connection] [The electrical installation is not documented]. This must be fixed and may cost NOK [X].
 > *Ventilation:* The ventilation has TG3. [The kitchen fan blows air into the bathroom.] It is not a large cost, but it must be fixed.
@@ -53,10 +56,10 @@
 > It can pay to turn the calculation around. If you find a functional home at about NOK [X] because [the bathroom] is old, the rest of your limit can go towards repairing it. Then the loan and the monthly payment are lower, and your surplus is real. The start-up loan can cover necessary repairs, but not ordinary renovation, so we need to assess this together before you bid. If you instead buy a home at your full limit that needs work you cannot afford, the repairs must come out of a budget that is already full.
 
 ## 8.1
-> The home you want to buy has not been assessed as modest and suitable for your household. The condition report shows [TG3 on …] [significant deviations in …][, and the surveyor estimates the cost at NOK X], and [as owners you are responsible for maintaining …] [the co-operative has joint debt of NOK X and shared costs of NOK X per month]. The municipality considers that this gives a risk of large, unexpected costs shortly after the purchase, which the household cannot afford.
+> The home you want to buy has not been assessed as modest and suitable for your household. The condition report shows [TG3 on …] [significant deviations in …][, and the surveyor estimates the cost at NOK X], and [as owners you are responsible for maintaining …] [the co-operative has joint debt of NOK X and shared costs of NOK X per month]. I consider that this gives a risk of large, unexpected costs shortly after the purchase, which the household cannot afford.
 
 ## 8.2
-> The municipality calculates the start-up loan based on what is a modest and suitable home for the household, not on the size or location you would like. The wish for [an extra bedroom] [a particular area] is understandable, but it falls outside what the start-up loan scheme can finance.
+> I have to calculate the start-up loan based on what is a modest and suitable home for the household, not on the size or location you would like. The wish for [an extra bedroom] [a particular area] is understandable, but it falls outside what the start-up loan scheme can finance.
 
 ## 11.6
 > BORI and OBOS publish new homes on Tuesdays. On Finn, most new listings appear on Fridays and Tuesdays, and a listing usually appears 14 days before the viewing. If you check every Tuesday, you will see most of them.

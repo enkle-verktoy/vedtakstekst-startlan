@@ -277,11 +277,11 @@ Svar i dialogfeltet, på sms eller e-post når søker med finansieringsbevis ber
 
 ## 8.1 Boligen er ikke nøktern eller egnet
 ! Relevante momenter er tilstandsgrad (TG2/TG3), vedlikeholdsansvar i selveierseksjon, om sameiet eller borettslaget er selvforvaltet, felleskostnader og fellesgjeld.
-> Boligen [du/dere] ønsker å kjøpe, er ikke vurdert som nøktern og egnet for husstanden. Tilstandsrapporten viser [TG3 på …] [vesentlige avvik ved …][, og takstmannen anslår kostnaden til kr X], og [som seksjonseier har [du/dere] selv ansvar for vedlikehold av …] [borettslaget har fellesgjeld på kr X og felleskostnader på kr X per måned]. Kommunen vurderer at dette gir risiko for store, uforutsette utgifter kort tid etter kjøpet, som husstanden ikke har økonomi til å dekke.
+> Boligen [du/dere] ønsker å kjøpe, er ikke vurdert som nøktern og egnet for husstanden. Tilstandsrapporten viser [TG3 på …] [vesentlige avvik ved …][, og takstmannen anslår kostnaden til kr X], og [som seksjonseier har [du/dere] selv ansvar for vedlikehold av …] [borettslaget har fellesgjeld på kr X og felleskostnader på kr X per måned]. Jeg vurderer at dette gir risiko for store, uforutsette utgifter kort tid etter kjøpet, som husstanden ikke har økonomi til å dekke.
 
 ## 8.2 Ønske om større bolig eller bestemt område
 ! Særlige behov, som funksjonsnedsettelse eller samvær, skal vurderes konkret.
-> Kommunen beregner startlån ut fra hva som er en nøktern og egnet bolig for husstanden, ikke ut fra ønsket størrelse eller beliggenhet. Ønsket om [et ekstra soverom] [et bestemt område] er forståelig, men ligger utenfor det startlånsordningen kan finansiere.
+> Jeg må beregne startlånet ut fra hva som er en nøktern og egnet bolig for husstanden, ikke ut fra ønsket størrelse eller beliggenhet. Ønsket om [et ekstra soverom] [et bestemt område] er forståelig, men ligger utenfor det startlånsordningen kan finansiere.
 
 ## 8.3 Boligen er godkjent
 ! Oppgi høyeste bud for denne boligen. Er boligen dyr i forhold til rammen, si det. Ved borettslag må andel fellesgjeld regnes med. Legg gjerne til det viktigste fra tilstandsrapporten (8.4 til 8.7).
@@ -293,8 +293,11 @@ Svar i dialogfeltet, på sms eller e-post når søker med finansieringsbevis ber
 > Det er ikke tallet som avgjør, det er hva som står under det. TG2 som skyldes alder, slitasje eller utseende, der tiltaket er «videre overvåking», trenger ikke være et problem. Det finner [du/dere] i nesten alle brukte boliger, og det skal [du/dere] ikke la [deg/dere] skremme av. TG2 der teksten sier at fornyelse må påregnes i nær fremtid, eller at det trengs videre undersøkelser, er noe annet. Da er kostnaden reell og omfanget ukjent. [Du/Dere] trenger altså ikke lete etter TG1 eller nytt bad. Les begrunnelsen og tiltaket.
 
 ## 8.5 Funn i tilstandsrapporten
-! Velg punktene som gjelder. Bruk kostnadsestimatet i tilstandsrapporten. For TG3 skal takstmannen alltid anslå kostnaden, for TG2 kan han gjøre det. Ikke oppgi egne anslag uten kilde. Hver for seg kan funnene være små, men samlet kan de bli en oppgradering søker ikke har råd til.
-> *Bad:* Badet har [riss i flisfuger] [bom i fliser] [avvik i fall mot sluk], og mer enn halve levetiden er brukt opp på membran og sluk. [Takstmannen anbefaler å pusse opp hele badet.] Takstmannen anslår kostnaden til kr [intervall].
+! Velg punktene som gjelder, og bare ett av valgene for bad. Bruk kostnadsestimatet i tilstandsrapporten. For TG3 skal takstmannen alltid anslå kostnaden, for TG2 kan han gjøre det. Ikke oppgi egne anslag uten kilde. Hver for seg kan funnene være små, men samlet kan de bli en oppgradering søker ikke har råd til.
+> *Bad med dusjkabinett:* Badet er gammelt, men det har dusjkabinett, så det trenger ikke pusses opp. Riss i fugene betyr at kabinettet bør byttes etter hvert. Det koster ca. kr [X][ og kan dekkes av tilskuddet].
+> *Bad må pusses opp, ikke råd:* Badet må pusses opp. Takstmannen anslår kostnaden til kr [X]. Det har [du/dere] ikke økonomi til i tillegg til lånet, og derfor kan jeg ikke godkjenne boligen.
+> *Bad må pusses opp, kan dekkes:* Badet må pusses opp. Takstmannen anslår kostnaden til kr [X]. Det kan dekkes av [tilskuddet] [egenkapitalen din/deres]. Da kan [du/dere] by inntil kr [X], slik at det er penger igjen til badet.
+> *Mindre feil:* Rapporten viser mindre feil og vanlig slitasje. Det kan [du/dere] ta etter hvert innenfor budsjettet[, eller gjøre før innflytting med egenkapitalen].
 > *Vannrør:* Vannrørene er fra [år], og rapporten sier at tidspunktet for utskifting nærmer seg.
 > *Elektrisk:* [Varmtvannstanken mangler dokumentert el-tilkobling] [Det elektriske anlegget er ikke dokumentert]. Det må utbedres, og kan koste kr [X].
 > *Ventilasjon:* Ventilasjonen har TG3. [Kjøkkenventilatoren blåser luft ut i baderommet.] Det er ikke en stor kostnad, men det må utbedres.
