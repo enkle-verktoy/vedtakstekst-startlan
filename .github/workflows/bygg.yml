@@ -1,0 +1,28 @@
+name: Bygg sidene
+# Bygger index.html, dialog.html og Tekstbank_startlan.docx på nytt
+# hver gang noe i mappen kilde endres. Da kan tekstene endres direkte på github.com.
+on:
+  push:
+    branches: [main]
+    paths: ['kilde/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  bygg:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Bygg
+        run: |
+          pip install python-docx
+          python3 kilde/bygg.py
+      - name: Lagre de ferdige sidene
+        run: |
+          git config user.name "Enkle verktøy"
+          git config user.email "enkle-verktoy@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || (git commit -m "Bygget sidene på nytt" && git push)

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dialog og sms, startlån</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1F4E79">
+<meta name="versjon" content="__STEMPEL_ISO__">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="ikon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+__STIL__
+</style>
+</head>
+<body>
+<header>
+  <h1>Dialog og sms, startlån</h1>
+  <p>Kryss av for meldingen. Teksten kopieres inn i dialogfeltet i Startskudd eller i en sms. [Gule felt] fylles ut før du sender.</p>
+</header>
+<nav class="faner"><a href="./">Vedtak</a><a class="aktiv" aria-current="page" href="dialog.html">Dialog og sms</a></nav>
+<main>
+<section class="panel skjema" id="skjema">
+  <div class="typevalg">
+    <label><input type="radio" name="tiltale" value="du"> Du</label>
+    <label><input type="radio" name="tiltale" value="dere"> Dere</label>
+  </div>
+  <p class="hint" id="tiltalehint">Velg du eller dere, så byttes [du/dere] ut i hele teksten.</p>
+  <div id="emner"></div>
+  <p style="margin:14px 0 0"><button class="lys" id="nullstill" type="button">Nullstill</button></p>
+</section>
+
+<section>
+  <div class="panel felt">
+    <div class="felthode"><h2>Melding</h2><span class="moduler" id="tegn"></span><button id="kopier" type="button">Kopier meldingen</button></div>
+    <div class="tekst" id="melding"></div>
+    <div id="advarsler"></div>
+  </div>
+  <div class="panel felt">
+    <div class="felthode"><h2>Pass på (kommer ikke med i meldingen)</h2></div>
+    <div class="passpaa" id="passpaa"></div>
+  </div>
+  <div class="panel felt">
+    <h2>Før du sender</h2>
+    <ul class="huske">
+      <li>Ber du om opplysninger, bruk «Be om svar på meldingen». Startskudd fatter vedtak automatisk når fristen går ut.</li>
+      <li>Ikke lov utfall eller behandlingstid.</li>
+      <li>Fyll ut alle [gule felt], og slett alternativene som ikke passer.</li>
+      <li>Sms sendes fra jobbtelefonen og kan registreres i Startskudd ved behov.</li>
+    </ul>
+  </div>
+</section>
+</main>
+<section class="panel skjult" id="alle"></section>
+<footer><span id="versjon">__VERSJON__</span> <button class="lys" id="visalle" type="button">Vis hele tekstbanken</button> <a href="Tekstbank_startlan.docx" download>Last ned tekstbanken i Word</a></footer>
+
+<script>
+const BANK = __BANK__;
+const GRUPPER = __GRUPPER__;
+__FELLES__
+const VARIANT = /^\*([^*]+):\*\s*/;
+const valgte = [];  // modulene i den rekkefølgen de ble krysset av
+
+// Bygg skjemaet
+$('emner').innerHTML = GRUPPER.map(g => '<h3>' + escH(g.navn) + '</h3>' + g.moduler.map(m => {
+  const v = m.tekst.map((t, i) => [t.match(VARIANT), i]).filter(([x]) => x);
+  return `<label><input type="checkbox" data-mod="${m.nr}"> ${escH(m.tittel)}</label>`
+    + (v.length > 1 ? `<div class="under skjult" id="u-${m.nr}">` + v.map(([x, i], j) =>
+        `<label><input type="radio" name="v-${m.nr}" value="${i}" ${j ? '' : 'checked'}> ${escH(x[1])}</label>`).join('') + '</div>' : '');
+}).join('')).join('');
+const MOD = {}; GRUPPER.forEach(g => g.moduler.forEach(m => { MOD[m.nr] = m; }));
+
+let gjeldende = [];
+function bygg() {
+  document.querySelectorAll('input[data-mod]').forEach(b => {
+    const nr = b.dataset.mod, i = valgte.indexOf(nr);
+    if (b.checked && i < 0) valgte.push(nr);
+    if (!b.checked && i >= 0) valgte.splice(i, 1);
+    const u = $('u-' + nr); if (u) u.classList.toggle('skjult', !b.checked);
+  });
+  $('tiltalehint').classList.toggle('skjult', !!tiltaleValgt());
+  const avsnitt = [], pass = [];
+  valgte.forEach(nr => {
+    const m = MOD[nr];
+    const varianter = m.tekst.filter(t => VARIANT.test(t));
+    const valgt = document.querySelector(`input[name="v-${nr}"]:checked`);
+    m.tekst.forEach((t, i) => {
+      if (VARIANT.test(t) && varianter.length > 1 && (!valgt || +valgt.value !== i)) return;
+      avsnitt.push(tiltale(t.replace(VARIANT, '')));
+    });
+    if (m.pass) pass.push('<div><b>' + escH(nr + ' ' + m.tittel) + ':</b> ' + inline(m.pass, false) + '</div>');
+  });
+  gjeldende = avsnitt;
+  $('melding').innerHTML = avsnitt.length ? avsnitt.map(avsnittHtml).join('') : '<p class="tom">Kryss av for meldingen du skal sende.</p>';
+  const tekst = avsnitt.map(avsnittTekst).join('\n\n');
+  $('tegn').textContent = avsnitt.length ? tekst.length + ' tegn' : '';
+  const adv = [];
+  if (!tiltaleValgt() && /\[(du|deg|din|ditt|dine)\/(dere|deres)\]/i.test(tekst)) adv.push('Velg du eller dere øverst til venstre.');
+  const gule = tekst.replace(/\[(du|deg|din|ditt|dine)\/(dere|deres)\]/gi, '').match(/\[[^\[\]]*\]/g);
+  if (gule) adv.push('Fyll ut før du sender: ' + [...new Set(gule)].join(', '));
+  $('advarsler').innerHTML = adv.map(a => '<div class="advarsel">' + escH(a) + '</div>').join('');
+  $('passpaa').innerHTML = pass.join('') || '<p class="tom">Ingen merknader.</p>';
+}
+$('skjema').addEventListener('change', bygg);
+$('kopier').addEventListener('click', () => { if (gjeldende.length) kopierTekst($('kopier'), gjeldende.map(avsnittTekst).join('\n\n')); });
+$('nullstill').addEventListener('click', () => {
+  document.querySelectorAll('#skjema input[type=checkbox]').forEach(i => { i.checked = false; });
+  document.querySelectorAll('input[name=tiltale]').forEach(i => { i.checked = false; });
+  bygg();
+});
+$('visalle').addEventListener('click', visAlle);
+bygg();
+</script>
+</body>
+</html>

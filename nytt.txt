@@ -1,0 +1,2 @@
+# Én endring per linje, nyeste øverst: dato og kort beskrivelse. Øverste linje vises i den gule stripen.
+10.12.2026 Ny fane «Dialog og sms» med meldinger under saksbehandling (del 9) og om boligkjøp (del 11). Knapp for du eller dere. Tekstbanken er versjon 4
