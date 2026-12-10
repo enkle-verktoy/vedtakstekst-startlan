@@ -11,12 +11,13 @@ import tekstbank as tb
 
 APP = 'https://enkle-verktoy.github.io/vedtakstekst-startlan/'
 DIALOG = [
-    ('Svar om en konkret bolig', ['8.1', '8.2']),
-    ('Under saksbehandling', ['9.1', '9.2', '9.2a', '9.2b', '9.5', '9.6', '9.7', '9.8']),
+    ('Vurdering av en konkret bolig', ['8.3', '8.4', '8.5', '8.6', '8.7', '8.8', '8.9', '8.10', '8.11', '8.12', '8.13', '8.1', '8.2']),
+    ('Boligkjøp og sms', ['11.6', '11.7', '11.8', '11.9', '11.10', '11.11', '11.12', '11.1', '11.2', '11.3', '11.4', '11.5']),
+    ('Under saksbehandling', ['9.1', '9.2', '9.2a', '9.2b', '9.5', '9.6', '9.7']),
     ('Næringsdrivende', ['10.1']),
-    ('Boligkjøp og sms', ['11.1', '11.2', '11.3', '11.4', '11.5']),
     ('Notat og klage', ['9.3', '9.4']),
 ]
+FLERVALG = {'8.5', '8.6'}  # her kan flere varianter krysses av
 VEDTAK_IKKE = {'7.4'}  # moduler uten tekst brukes bare i Pass på
 
 naa = datetime.now(ZoneInfo('Europe/Oslo'))
@@ -36,7 +37,7 @@ bank = {'tittel': tittel, 'blokker': blokker}
 M = {m['nr']: {'nr': m['nr'], 'tittel': m['tittel'], 'pass': m['pass'], 'tekst': m['tekst']}
      for m in mod if re.fullmatch(r'\d+\.\d+', m['nr'])}
 grupper = [{'navn': navn, 'moduler': [{'nr': n, 'tittel': re.sub(r' \((sms|dialogfelt)[^)]*\)$', '', nr2m[n]['tittel']), 'pass': nr2m[n]['pass'],
-            'tekst': [t for t in nr2m[n]['tekst'] if not t.startswith('*Vedtak:*')]} for n in liste]} for navn, liste in DIALOG]
+            'tekst': [t for t in nr2m[n]['tekst'] if not t.startswith('*Vedtak:*')], 'fler': n in FLERVALG} for n in liste]} for navn, liste in DIALOG]
 stempel = naa.strftime('%Y%m%d%H%M%S')
 oppdater = les('oppdater.html').replace('__STEMPEL__', stempel)
 felles = les('felles.js')

@@ -1,4 +1,5 @@
 # Én endring per linje, nyeste øverst: dato og kort beskrivelse. Øverste linje vises i den gule stripen.
+10.12.2026 Versjon 5: vurdering av en konkret bolig (8.3 til 8.13) og boligkjøp, visning, budrunde og tilslag (11.6 til 11.12) i fanen Dialog og sms
 10.12.2026 11.1 og 11.2: hele nettadresser med https, så lenkene blir klikkbare
 10.12.2026 9.6: medsøker omtales uten navn, siden navnet ikke vises før medsøker har logget inn
 10.12.2026 Ny fane «Dialog og sms» med meldinger under saksbehandling (del 9) og om boligkjøp (del 11). Knapp for du eller dere. Tekstbanken er versjon 4

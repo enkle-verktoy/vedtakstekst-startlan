@@ -18,14 +18,14 @@ Finn raden som passer saken, og bruk modulene i rekkefølgen de står. Tall i pa
 | Avslag: boligen er for dyr | Boligen anses ikke som nøktern og rimelig for husstanden | 1.7 · 2.1 |
 | Avslag: boligen passer ikke for husstanden | Boligen anses ikke egnet til husstanden | 1.8 · 2.1 |
 | Tilsagn: finansieringsbevis eller endelig tilsagn | Tilsagn | Finansieringsbevis: 2.1 · 7.1 · 7.2 · 5.4 · 7.6 · (7.5). Endelig tilsagn: 7.2 · 7.7 |
-| Svar om en konkret bolig | – | 8.1 eller 8.2 |
+| Vurdering av en konkret bolig | – | Godkjent: 8.3. Ikke godkjent: 8.1 eller 8.2. Etter behov: 8.4 til 8.13 |
 | Dialog: foreløpig svar | – | 9.1 |
 | Dialog: budsjettet må avklares | – | 9.2 (SIFO-vedlegg) · 9.2a · 9.2b |
-| Dialog: søknaden mangler noe | – | 9.5 · 9.6 · påminnelse 9.8 |
+| Dialog: søknaden mangler noe | – | 9.5 · 9.6 |
 | Dialog: mangler noe, men vilkårene ser ikke ut til å være oppfylt | – | 9.7 |
 | Klage, vedtaket opprettholdes | – | 9.4 |
 | Næringsdrivende, voksne i husstanden, forelder og barn, refinansiering | – | 10.1–10.4 |
-| Boligkjøp: boligbyggelag, forkjøp, godkjenning, finansieringsbevis | – | 11.1 · 11.2 · 11.3 · 11.4 |
+| Boligkjøp: boligbyggelag, forkjøp, visning, budrunde, tilslag, Intrum | – | 11.1 til 11.4 og 11.6 til 11.12 |
 | Sms: varsel om ny melding | – | 11.5 |
 
 # Slik bruker du tekstbanken
@@ -257,11 +257,11 @@ Ingen egen tekst. Bruk teksten Startskudd fyller inn.
 
 ## 7.7 Endelig tilsagn, boligen er kjøpt
 ! Felt: «Vilkår for utbetaling», fritt felt. Brukes når søker har kjøpt bolig og skal godta vedtaket. Vurderingen av boligen står i «Vurdering» (7.2).
-> Les gjennom vedtaket nøye, særlig vilkårene for utbetaling, sikkerhet og nedbetalingsplanen, og godta vedtaket i søknaden. Deretter får [du/dere] en sms fra Intrum, som er kommunens låneforvalter, med lenke til å signere lånedokumentene. På minesider.intrum.no kan [du/dere] se oversikt over lånet og kontakte Intrum.
+> Les gjennom vedtaket nøye, særlig vilkårene for utbetaling, sikkerhet og nedbetalingsplanen, og godta vedtaket i søknaden. Deretter får [du/dere] en sms fra Intrum, som er kommunens låneforvalter, med lenke til å signere lånedokumentene. På https://minesider.intrum.no kan [du/dere] se oversikt over lånet og kontakte Intrum.
 
-# Del 8 Svar om konkret bolig (dialogfelt)
+# Del 8 Vurdering av en konkret bolig (dialogfelt)
 
-Svar i dialogfeltet når søker med finansieringsbevis ber kommunen godkjenne en bestemt bolig. Det lages ikke eget vedtak.
+Svar i dialogfeltet, på sms eller e-post når søker med finansieringsbevis ber kommunen vurdere en bestemt bolig. Det lages ikke eget vedtak. Modulene kan settes sammen til én vurdering. Vurderingene er skjønnsmessige og gjøres for hver bolig.
 
 ## 8.1 Boligen er ikke nøktern eller egnet
 ! Relevante momenter er tilstandsgrad (TG2/TG3), vedlikeholdsansvar i selveierseksjon, om sameiet eller borettslaget er selvforvaltet, felleskostnader og fellesgjeld.
@@ -270,6 +270,64 @@ Svar i dialogfeltet når søker med finansieringsbevis ber kommunen godkjenne en
 ## 8.2 Ønske om større bolig eller bestemt område
 ! Særlige behov, som funksjonsnedsettelse eller samvær, skal vurderes konkret.
 > Kommunen beregner startlån ut fra hva som er en nøktern og egnet bolig for husstanden, ikke ut fra ønsket størrelse eller beliggenhet. Ønsket om [et ekstra soverom] [et bestemt område] er forståelig, men ligger utenfor det startlånsordningen kan finansiere.
+
+## 8.3 Boligen er godkjent
+! Oppgi høyeste bud for denne boligen. Er boligen dyr i forhold til rammen, si det. Ved borettslag må andel fellesgjeld regnes med. Legg gjerne til det viktigste fra tilstandsrapporten (8.4 til 8.7).
+> Jeg har lest salgsoppgaven og tilstandsrapporten for boligen i [adresse], og den er godkjent. [Du/Dere] kan by inntil kr [X][, i tillegg til andel fellesgjeld]. [Kort om det viktigste i tilstandsrapporten.]
+> Vi følger [deg/dere] gjerne i budrunden. Gi beskjed før [du/dere] legger inn bud, og send skjermbilde av budene underveis. [Du/Dere] skal ikke by over det vi har godkjent.
+
+## 8.4 Slik leser du tilstandsrapporten
+! Brukes når søker er usikker på tilstandsgrader, eller vurderer å droppe gode boliger på grunn av TG2.
+> Det er ikke tallet som avgjør, det er hva som står under det. TG2 som skyldes alder, slitasje eller utseende, der tiltaket er «videre overvåking», er helt kurant. Det finner [du/dere] i nesten alle brukte boliger, og det skal [du/dere] ikke la [deg/dere] skremme av. TG2 der teksten sier at fornyelse må påregnes i nær fremtid, eller at det trengs videre undersøkelser, er noe annet. Da er kostnaden reell og omfanget ukjent. [Du/Dere] trenger altså ikke lete etter TG1 eller nytt bad. Les begrunnelsen og tiltaket.
+
+## 8.5 Funn i tilstandsrapporten
+! Velg punktene som gjelder. Anslagene er grove og skal bare vise størrelsesorden. Hver for seg kan funnene være små, men samlet kan de bli en oppgradering søker ikke har råd til.
+> *Bad:* Badet har [riss i flisfuger] [bom i fliser] [avvik i fall mot sluk], og mer enn halve levetiden er brukt opp på membran og sluk. [Takstmannen anbefaler å pusse opp hele badet.] Et nytt bad koster fort kr 400 000 til 500 000.
+> *Vannrør:* Vannrørene er fra [år], og rapporten sier at tidspunktet for utskifting nærmer seg.
+> *Elektrisk:* [Varmtvannstanken mangler dokumentert el-tilkobling] [Det elektriske anlegget er ikke dokumentert]. Det må utbedres, og kan koste kr [X].
+> *Ventilasjon:* Ventilasjonen har TG3. [Kjøkkenventilatoren blåser luft ut i baderommet.] Det er ikke en stor kostnad, men det må utbedres.
+> *Kjøkken og hvitevarer:* Kjøkkenet er fra [år], og hvitevarene er ute av garantien. De kan måtte byttes når som helst, og det må sparingen [din/deres] kunne dekke.
+> *Samlet:* Hver for seg er det bare [badet] som er dramatisk, men samlet er det en oppgradering [du/dere] må ha råd til innen få år. Der har [du/dere] ikke rom i budsjettet.
+
+## 8.6 Borettslag: fellesgjeld og felleskostnader
+! Velg det som gjelder. Sjekk vedlikeholdsplan, budsjett og forretningsførers opplysninger om likviditet i salgsoppgaven.
+> *Svak økonomi:* Vedlikeholdsplanen for borettslaget ligger ikke ved[, og det nevnes bare fasadevask]. Forretningsføreren skriver at borettslaget har svak likviditet. Når et borettslag ikke har penger på bok, tas det opp lån når noe må gjøres, og felleskostnadene kan øke mye på kort tid. Derfor må [du/dere] regne med flere økninger fremover.
+> *Flytende rente og avdragsfrihet:* Fellesgjelden har flytende rente[ og kom ut av avdragsfrihet i [år]]. Da skal felleskostnadene opp, ikke ned.
+> *IN-ordning:* Boligen har IN-ordning. Når fellesgjelden innfris, øker lånet [ditt/deres], men felleskostnadene går ned. Til sammen blir det månedlige beløpet omtrent det samme. Vi må vite hva felleskostnadene blir etter innfrielsen før vi kan vurdere boligen.
+
+## 8.7 Selveier i lite sameie
+! Les vedtektene. Det avgjørende er ikke hvem som formelt eier taket, men hvor mye søker i praksis må bære.
+> Dette er en selveierbolig i et sameie med [X] seksjoner [og uten forretningsfører]. I små sameier er ansvaret ditt som seksjonseier i praksis større enn i en blokk, uansett hva vedtektene sier om det formelle. [Vedtektene legger vedlikehold av … på seksjonseier.] Skal større arbeider gjøres, må det vedtas på årsmøtet, og uten oppsparte midler kan det ta tid. Risikoen er ikke bare at regningen kommer, men at arbeidet blir utsatt og at følgeskadene havner hos [deg/dere].
+
+## 8.8 Nytt sameie uten budsjett
+! Regn med et realistisk nivå, ikke anslaget i salgsoppgaven. Si tydelig at også ditt tall er et anslag.
+> Felleskostnadene på kr [X] i salgsoppgaven er et anslag fra sameiet. Dette er et nytt sameie uten budsjett og uten driftshistorikk, så tallet er ikke fastsatt. Jeg har derfor regnet med kr [X] i måneden: felleskostnader, kommunale avgifter, eiendomsskatt og TV og internett. Strøm kommer i tillegg. Dette er også et anslag fra min side, og den reelle kostnaden kan bli høyere.
+
+## 8.9 Høye felleskostnader
+! Poenget er at felleskostnader binder like mye av økonomien som lånet.
+> Prisen virker rimelig, men jo høyere felleskostnadene er, jo mer av pengene [dine/deres] går til andre enn [deg/dere] selv. En bolig til ca. kr [X] med disse felleskostnadene koster [deg/dere] omtrent det samme hver måned som en nyere bolig til ca. kr [X] med lavere felleskostnader og uten vedlikeholdsbehov.
+
+## 8.10 Rammen er et tak for en bestemt boligstørrelse
+! Brukes når søker vil bruke rammen på en romsligere bolig med færre rom, eller på en større bolig enn husstanden trenger. Skjønnsmessig vurdering i den enkelte saken.
+> Rammen på kr [X] er satt fordi det er det en nøktern og egnet [X]-roms koster i Lørenskog nå[, og tilskuddet er gitt fordi husstanden trenger det romantallet]. Rammen er et tak for en [X]-roms, ikke et budsjett for en romsligere bolig med færre rom. En [X]-roms kan godt bli løsningen, men da skal den kjøpes til det en nøktern [X]-roms koster.
+
+## 8.11 Budsjettet med denne boligen
+! Vis begge rentevalg og begge løpetider når det er tett. 50 år er maksimal løpetid. Da er det ikke rom for avdragsfrihet senere. Nevn ytelser som faller bort, og at strøm kommer i tillegg.
+> Jeg har regnet på budsjettet [ditt/deres] med denne boligen, med felleskostnader på kr [X] i måneden og [X] års nedbetaling:
+> - Med flytende rente ([X] prosent) har [du/dere] ca. kr [X] igjen i måneden.
+> - Med fastrente i [5] år ([X] prosent) har [du/dere] [ca. kr X igjen] [et underskudd på ca. kr X] i måneden.
+> [Strøm kommer i tillegg. For en bolig på [X] kvm med elektrisk oppvarming må [du/dere] regne med ca. kr [X] i måneden.] [Barnetrygden faller bort om [X] år.] [50 års løpetid gir best margin nå, men er det lengste regelverket tillater. Da har [du/dere] ikke noe å gå på hvis [du/dere] senere får behov for avdragsfrihet.]
+
+## 8.12 Spar i tre lag
+! Brukes ved godkjenning når marginen er tynn, eller boligen er i øvre del av rammen.
+> Kjøper [du/dere] denne boligen, må [du/dere] spare på tre måter fra første måned:
+> - en liten buffer i hverdagsbudsjettet, til uforutsette utgifter som hvitevarer som må byttes
+> - sparing til borettslaget eller sameiet, til høyere felleskostnader og vedlikehold fremover
+> - sparing for å betale ned lånet raskere, for eksempel på en høyrentekonto mens [du/dere] har fastrente
+
+## 8.13 En rimeligere bolig med oppgraderingsbehov
+! Skjønnsmessig vurdering i den enkelte saken.
+> Snu regnestykket. Finner [du/dere] en funksjonell bolig til ca. kr [X] fordi badet er gammelt, kan [tilskuddet] gå til å oppgradere det i stedet. Da er lånet lavere, terminbeløpet lavere, badet er tatt, og overskuddet [ditt/deres] er reelt. Kjøper [du/dere] derimot til full ramme en bolig som trenger arbeid [du/dere] ikke har råd til, er de pengene tapt med en gang. Markedet trekker fra oppgraderingsbehovet den dagen boligen skal selges.
 
 # Del 9 Dialog, forklaringsplikt og klage
 
@@ -321,10 +379,6 @@ Vi innhenter opplysninger skriftlig. Telefon tilbys bare som et lavterskel alter
 > - trekke søknaden. Da blir det ikke fattet noe vedtak, og det er ikke noe å klage på. [Du/Dere] kan søke på nytt senere.
 > Får vi ikke svar innen fristen, fattes vedtak ut fra opplysningene vi har.
 
-## 9.8 Påminnelse før fristen går ut
-! Når det er satt svarfrist, fatter Startskudd vedtak automatisk når fristen går ut. Send påminnelsen noen dager før. Er det ikke satt frist i Startskudd, kan teksten brukes etter at fristen har gått ut, med ny frist.
-> Vi minner om at vi trenger [opplysningene] [vedleggene] vi ba om [dato]. Fristen er [frist]. Får vi ikke svar innen fristen, fattes vedtak ut fra opplysningene vi har. Trenger [du/dere] mer tid, eller har [du/dere] spørsmål, kan [du/dere] skrive her i dialogfeltet.
-
 # Del 10 Særlige sakstyper
 
 ## 10.1 Selvstendig næringsdrivende
@@ -364,8 +418,36 @@ Sms sendes fra jobbtelefonen og kan registreres i Startskudd ved behov.
 > Finansieringsbeviset [ditt/deres] gjelder til [dato]. Trenger [du/dere] mer tid til å finne bolig, kan [du/dere] be om forlengelse ved å skrive til oss i dialogfeltet i søknaden.
 
 ## 11.5 Varsel om ny melding (sms)
-! Brukes når søker ikke har sett en melding i dialogfeltet, for eksempel før en frist (9.8).
+! Brukes når søker ikke har sett en melding i dialogfeltet. Startskudd sender selv påminnelse før svarfristen.
 > Du har fått en ny melding fra Lørenskog kommune i Startskudd. Logg inn for å lese den: [lenke]. Hilsen Boligkontoret
+
+## 11.6 Når kommer nye boliger ut
+! Dagene kan endre seg.
+> BORI og OBOS legger ut nye boliger på tirsdager. På Finn kommer de fleste nye annonser fredag og tirsdag, og annonsen kommer som regel 14 dager før visning. Har [du/dere] tirsdag som fast dag å sjekke, får [du/dere] med det meste.
+
+## 11.7 Konsentrer deg om noen få boliger
+! Brukes når søker sender mange lenker, eller vurderer boliger de selv er skeptiske til.
+> [Du/Dere] sender mange boliger nå. Jeg anbefaler å konsentrere [deg/dere] om et par som [du/dere] faktisk liker. Har [du/dere] en dårlig følelse for noe ved en bolig, skal [du/dere] ikke by på den. Det finnes andre boliger. Send gjerne lenkene samlet her, så slipper jeg å lete.
+
+## 11.8 Visning
+! Privatvisning: megler antar at søker har finansiering.
+> Bruk tiden på visning, og tør å se [deg/dere] rundt. Se på sluk på badet, under vasken i kjøkkenet, og sjekk at balkongdør og vinduer kan åpnes. Ta gjerne med noen. Ved privatvisning er det ofte selger som viser, og det kan føles invaderende, men det er [du/dere] som skal gjøre et stort valg og ha lån i mange år.
+
+## 11.9 Megler: hold kortene tett
+! Søker har ikke plikt til å fortelle megler om finansiering eller tidsplan.
+> Megler har ikke krav på å vite noe om finansieringen [din/deres] eller hvor den kommer fra, og [du/dere] trenger ikke si noe om tidsplanen. Hold kortene tett til brystet, så megler ikke kan spekulere i taktikk. Ikke la [deg/dere] stresse. [Du/Dere] har ikke plikt til å svare når megler ringer etter visning. Det holder å si at [du/dere] vil tenke litt. Svarer ikke megler på en henvendelse om visning, er det ofte fordi de vil samle flere til samme visning. Gi det litt tid.
+
+## 11.10 Budrunden
+! Beløpet er veiledende og bygger på erfaring. Ved forkjøpsrett: søker kan ikke by på andre boliger før forkjøpsretten er avklart.
+> Som en pekepinn er ca. kr 100 000 under prisantydning ofte realistisk, men sjelden særlig mer. Det avhenger mest av hvor mange som er interessert, og om [du/dere] er alene i budrunden. Vi følger [deg/dere] gjerne i budrunden. Gi beskjed før [du/dere] legger inn bud, send skjermbilde av budene underveis, og si fra hvis det kommer andre bud. [Du/Dere] skal ikke by over det vi har godkjent. [Har [du/dere] meldt forkjøp, kan [du/dere] ikke by på andre boliger før forkjøpsretten er avklart [dato].]
+
+## 11.11 Tilslag
+! Oppgjørsskjemaet er hvitvaskingskontroll, beløpene trenger ikke være nøyaktige. Søker skal overføre hele egenkapitalen. Kommunen kan ikke kompensere på annen måte.
+> Gratulerer! Når [du/dere] signerer kjøpekontrakten, kryss av for at [du/dere] ønsker boligkjøperforsikring. Oppgjørsskjemaet fra megler trenger bare omtrentlige beløp. Det er for å sjekke at pengene har en lovlig opprinnelse. [Du/Dere] må overføre hele egenkapitalen. Last opp kjøpekontrakten i søknaden, så lager vi endelig tilsagn. Les det nøye og godta det, så sender vi lånepapirene. Etterpå får [du/dere] en sms fra Intrum, som er kommunens låneforvalter, med lenke for å signere. Oversikt over lånet finner [du/dere] på https://minesider.intrum.no.
+
+## 11.12 Spørsmål om faktura og betaling av lånet
+! Betalingsproblemer og avdragsfrihet behandles av kommunen.
+> Spørsmål om faktura og nedbetaling av startlånet går til Intrum, som er kommunens låneforvalter. Logg inn på https://minesider.intrum.no for å se lånet og kontakte dem. Får [du/dere] problemer med å betale, eller trenger [du/dere] avdragsfrihet, ta kontakt med oss.
 
 # Bilag B Nøktern og egnet bolig
 
@@ -411,7 +493,8 @@ B3 angir et minimum, ikke det ideelle. En mindre bolig kan likevel være bedre f
 
 | Versjon | Dato | Endring | Ansvarlig |
 |---|---|---|---|
-| 4 | 10.12.2026 | Nye meldinger i dialogfeltet: 9.2a, 9.2b, 9.5, 9.6, 9.7 og 9.8. Ny del 11 om boligkjøp og korte meldinger (11.1 til 11.5). Tekstbanken ligger nå som kilde på GitHub, og appen og Word-fila lages fra den. Appen har fått egen fane for dialog og sms, og knapp for du eller dere. 4.10 og 10.2 oppdatert. | BH |
+| 5 | 10.12.2026 | Del 8 utvidet med vurdering av en konkret bolig (8.3 til 8.13). Nye moduler om boligkjøp, visning, budrunde, tilslag og Intrum (11.6 til 11.12). 9.8 fjernet, Startskudd sender selv påminnelser. Lenke til Intrum i 7.7. | BH |
+| 4 | 10.12.2026 | Nye meldinger i dialogfeltet: 9.2a, 9.2b, 9.5, 9.6 og 9.7. Ny del 11 om boligkjøp og korte meldinger (11.1 til 11.5). Tekstbanken ligger nå som kilde på GitHub, og appen og Word-fila lages fra den. Appen har fått egen fane for dialog og sms, og knapp for du eller dere. 4.10 og 10.2 oppdatert. | BH |
 | 3 | 26.11.2026 | Ny tekstbank med hurtigoversikt, felt i Startskudd og eget avkrysningsverktøy (HTML). Tidligere versjon er arkivert. To typer tilsagn (7.6, 7.7), 7.4 rettet: tilskudd tilbakebetales i sin helhet. Ny 5.5. 1.1 fjernet. Ny formulering om målgruppe i 1.2 og 1.6. Bilag A, C og E flyttet ut. Målgruppe og forklaringsplikt lagt inn i 1.2 og 7.1. Ny 7.5 etter kommunestyresak 031/25. 7.4 og 4.4 oppdatert. | BH |
 | 2 | 23.11.2026 | Ny 1.4 og 1.5. Nye 1.7 og 1.8. Avkrysning i Startskudd lagt inn i del 1. | BH |
 | 1 | 08.10.2026 | Første utkast. | BH |

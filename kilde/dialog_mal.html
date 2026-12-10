@@ -67,7 +67,7 @@ $('emner').innerHTML = GRUPPER.map(g => '<h3>' + escH(g.navn) + '</h3>' + g.modu
   const v = m.tekst.map((t, i) => [t.match(VARIANT), i]).filter(([x]) => x);
   return `<label><input type="checkbox" data-mod="${m.nr}"> ${escH(m.tittel)}</label>`
     + (v.length > 1 ? `<div class="under skjult" id="u-${m.nr}">` + v.map(([x, i], j) =>
-        `<label><input type="radio" name="v-${m.nr}" value="${i}" ${j ? '' : 'checked'}> ${escH(x[1])}</label>`).join('') + '</div>' : '');
+        `<label><input type="${m.fler ? 'checkbox' : 'radio'}" name="v-${m.nr}" value="${i}" ${j || m.fler ? '' : 'checked'}> ${escH(x[1])}</label>`).join('') + '</div>' : '');
 }).join('')).join('');
 const MOD = {}; GRUPPER.forEach(g => g.moduler.forEach(m => { MOD[m.nr] = m; }));
 
@@ -80,13 +80,14 @@ function bygg() {
     const u = $('u-' + nr); if (u) u.classList.toggle('skjult', !b.checked);
   });
   $('tiltalehint').classList.toggle('skjult', !!tiltaleValgt());
-  const avsnitt = [], pass = [];
+  const avsnitt = [], pass = [], adv = [];
   valgte.forEach(nr => {
     const m = MOD[nr];
     const varianter = m.tekst.filter(t => VARIANT.test(t));
-    const valgt = document.querySelector(`input[name="v-${nr}"]:checked`);
+    const valgt = [...document.querySelectorAll(`input[name="v-${nr}"]:checked`)].map(x => +x.value);
+    if (m.fler && varianter.length > 1 && !valgt.length) adv.push(`${nr}: kryss av for det som gjelder.`);
     m.tekst.forEach((t, i) => {
-      if (VARIANT.test(t) && varianter.length > 1 && (!valgt || +valgt.value !== i)) return;
+      if (VARIANT.test(t) && varianter.length > 1 && !valgt.includes(i)) return;
       avsnitt.push(tiltale(t.replace(VARIANT, '')));
     });
     if (m.pass) pass.push('<div><b>' + escH(nr + ' ' + m.tittel) + ':</b> ' + inline(m.pass, false) + '</div>');
@@ -95,7 +96,6 @@ function bygg() {
   $('melding').innerHTML = avsnitt.length ? avsnitt.map(avsnittHtml).join('') : '<p class="tom">Kryss av for meldingen du skal sende.</p>';
   const tekst = avsnitt.map(avsnittTekst).join('\n\n');
   $('tegn').textContent = avsnitt.length ? tekst.length + ' tegn' : '';
-  const adv = [];
   if (!tiltaleValgt() && /\[(du|deg|din|ditt|dine)\/(dere|deres)\]/i.test(tekst)) adv.push('Velg du eller dere øverst til venstre.');
   const gule = tekst.replace(/\[(du|deg|din|ditt|dine)\/(dere|deres)\]/gi, '').match(/\[[^\[\]]*\]/g);
   if (gule) adv.push('Fyll ut før du sender: ' + [...new Set(gule)].join(', '));
@@ -107,6 +107,7 @@ $('kopier').addEventListener('click', () => { if (gjeldende.length) kopierTekst(
 $('nullstill').addEventListener('click', () => {
   document.querySelectorAll('#skjema input[type=checkbox]').forEach(i => { i.checked = false; });
   document.querySelectorAll('input[name=tiltale]').forEach(i => { i.checked = false; });
+  document.querySelectorAll('#emner input[type=radio]').forEach(i => { i.checked = i.closest('.under').querySelector('input') === i; });
   bygg();
 });
 $('visalle').addEventListener('click', visAlle);
