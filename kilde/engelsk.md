@@ -7,7 +7,7 @@
 
 ## 8.3
 > I have read the sales prospectus and the condition report for the home at [address], and it is approved. You can bid up to NOK [X][, plus the share of joint debt]. [Short note on the most important points in the condition report.]
-> We are happy to follow you through the bidding. Let us know before you place a bid, and send us screenshots of the bids as they come in. You must not bid more than we have approved.
+> I am happy to follow you through the bidding. Let me know before you place a bid, and send me screenshots of the bids as they come in. You must not bid more than I have approved.
 
 ## 8.4
 > It is not the number that matters, it is what is written under it. A TG2 (condition grade 2) caused by age, wear or appearance, where the recommended action is "further monitoring", need not be a problem. You will find it in almost every used home, and you should not let it scare you. A TG2 where the text says that renewal must be expected in the near future, or that further investigation is needed, is different. Then the cost is real and the extent is unknown. So you do not need to look for TG1 or a new bathroom. Read the reasoning and the recommended action.
@@ -26,7 +26,7 @@
 ## 8.6
 > *Weak finances:* The maintenance plan for the housing co-operative (borettslag) is not included[, and only cleaning of the facade is mentioned]. The managing agent states that the co-operative has weak liquidity. When a co-operative has no money in the bank, it takes out loans when work is needed, and the shared costs (felleskostnader) can rise a lot in a short time. You should therefore expect further increases.
 > *Floating rate and no instalments:* The joint debt has a floating interest rate[ and the instalment-free period ended in [year]]. The shared costs will go up, not down.
-> *IN scheme:* The home has an IN scheme (IN-ordning, individual repayment of joint debt). This means you can pay off your share of the co-operative's joint debt, fully or partly. The shared costs then go down, because you no longer pay interest and instalments on that part of the joint debt through the co-operative. Your start-up loan becomes correspondingly larger, so in total the monthly amount stays about the same. The payment can only be made on fixed dates set by the co-operative, and you must notify the managing agent in advance. We need to know what the shared costs will be after the payment before we can assess the home.
+> *IN scheme:* The home has an IN scheme (IN-ordning, individual repayment of joint debt). This means you can pay off your share of the co-operative's joint debt, fully or partly. The shared costs then go down, because you no longer pay interest and instalments on that part of the joint debt through the co-operative. Your start-up loan becomes correspondingly larger, so in total the monthly amount stays about the same. The payment can only be made on fixed dates set by the co-operative, and you must notify the managing agent in advance. I need to know what the shared costs will be after the payment before I can assess the home.
 
 ## 8.7
 > This is a freehold flat in an owner association (sameie) with [X] units [and no managing agent]. In small owner associations, your responsibility as an owner is in practice greater than in a block of flats, whatever the statutes say formally. [The statutes make the owner responsible for maintaining …] Larger work must be approved at the annual meeting, and without savings this can take time. The risk is not only that the bill comes, but that the work is postponed and that the resulting damage ends up with you.
@@ -74,32 +74,32 @@
 > The estate agent has no right to know anything about your financing or where it comes from, and you do not need to say anything about your timeline. Keep your cards close to your chest, so the agent cannot speculate about tactics. Do not let yourself be rushed. You do not have to answer when the agent calls after a viewing. It is enough to say that you want to think about it. If the agent does not answer a request for a viewing, it is often because they want to gather more people for the same viewing. Give it some time.
 
 ## 11.10
-> As a rough guide, about NOK 100,000 below the asking price is often realistic, but rarely much more. It depends mostly on how many people are interested, and whether you are the only bidder. We are happy to follow you through the bidding. Let us know before you place a bid, send us screenshots of the bids as they come in, and tell us if other bids come in. You must not bid more than we have approved. [If you have registered a pre-emption claim (forkjøpsrett), you cannot bid on other homes until the pre-emption has been settled on [date].]
+> As a rough guide, about NOK 100,000 below the asking price is often realistic, but rarely much more. It depends mostly on how many people are interested, and whether you are the only bidder. I am happy to follow you through the bidding. Let me know before you place a bid, send me screenshots of the bids as they come in, and tell me if other bids come in. You must not bid more than I have approved. [If you have registered a pre-emption claim (forkjøpsrett), you cannot bid on other homes until the pre-emption has been settled on [date].]
 
 ## 11.11
-> Congratulations! When you sign the purchase contract, tick the box for home buyer's insurance (boligkjøperforsikring). The settlement form from the estate agent only needs approximate amounts. It is used to check that the money comes from a legal source. You must transfer all of your own capital. [The home has an IN scheme. We will tell you how the joint debt is to be paid off.] Upload the purchase contract in your application, and we will prepare the final approval. Read it carefully and accept it, and we will send the loan documents. Afterwards you will get a text message from Intrum, the municipality's loan administrator, with a link to sign. You can see an overview of your loan at https://minelaan.intrum.no.
+> Congratulations! When you sign the purchase contract, tick the box for home buyer's insurance (boligkjøperforsikring). The settlement form from the estate agent only needs approximate amounts. It is used to check that the money comes from a legal source. You must transfer all of your own capital. [The home has an IN scheme. I will tell you how the joint debt is to be paid off.] Upload the purchase contract in your application, and I will prepare the final approval. Read it carefully and accept it, and I will send the loan documents. Afterwards you will get a text message from Intrum, the municipality's loan administrator, with a link to sign. You can see an overview of your loan at https://minelaan.intrum.no.
 
 ## 11.13
 > Your decision requires your whole share of the joint debt to be paid off on [date]. Contact the managing agent of the co-operative ([BORI] [OBOS]) in [month]. Say that you want to pay off the joint debt in full, and ask for an agreement on individual repayment (IN). The managing agent will explain the procedure, the deadlines and any fees.
-> Send us the agreement when it has been signed. When the managing agent sends payment information, send it to us. We forward it to Intrum, who pays the amount. The money is set aside in your loan and has not been paid out yet.
+> Send me the agreement when it has been signed. When the managing agent sends payment information, send it to me. I forward it to Intrum, who pays the amount. The money is set aside in your loan and has not been paid out yet.
 
 ## 11.14
 > Intrum, the municipality's loan administrator, pays out the loan a few days before you take over the home, and sends the documents to the estate agent. You chose the payment date when you signed the loan documents. You can change it in your online account with Intrum, https://minelaan.intrum.no, or send them a message there. Until the loan has been paid out, the online account does not show the correct interest rate and monthly amount. Remember to change your tax card when you have taken over the home.
 
 ## 11.12
-> Questions about invoices and repayment of the start-up loan go to Intrum, the municipality's loan administrator. Log in at https://minelaan.intrum.no to see your loan and contact them. If you have problems paying, or need a period without instalments, please contact us.
+> Questions about invoices and repayment of the start-up loan go to Intrum, the municipality's loan administrator. Log in at https://minelaan.intrum.no to see your loan and contact them. If you have problems paying, or need a period without instalments, please contact me.
 
 ## 11.1
 > Many co-operative homes are sold with pre-emption rights (forkjøpsrett) for members of a housing co-operative, such as BORI and OBOS. Anyone can become a member, and the earlier you join, the better your place in the queue. Read more at https://www.bori.no and https://www.obos.no. Regards, Boligkontoret, Lørenskog kommune
 
 ## 11.2
-> If you want to use your pre-emption right on a home, you must register with the housing co-operative before the deadline shown for the home. The deadline is often short. You must show that your financing is in place when you register, so send us the link to the home as soon as you see it, so we can approve it before the deadline. Read more at https://www.bori.no/medlem/fordeler/forkjopsrett/ and https://www.obos.no/forkjopsrett.
+> If you want to use your pre-emption right on a home, you must register with the housing co-operative before the deadline shown for the home. The deadline is often short. You must show that your financing is in place when you register, so send me the link to the home as soon as you see it, so I can approve it before the deadline. Read more at https://www.bori.no/medlem/fordeler/forkjopsrett/ and https://www.obos.no/forkjopsrett.
 
 ## 11.3
-> Remember that the home must be approved by the municipality before you place a bid or register a pre-emption claim. Send us the link to the home well before the viewing. You must not bid more than your financing certificate, and bids that the municipality has not approved may cause you to lose the financing.
+> Remember that the home must be approved by me before you place a bid or register a pre-emption claim. Send me the link to the home well before the viewing. You must not bid more than your financing certificate, and bids that I have not approved may cause you to lose the financing.
 
 ## 11.4
-> Your financing certificate is valid until [date]. If you need more time to find a home, you can ask for an extension by writing to us in the message field of your application.
+> Your financing certificate is valid until [date]. If you need more time to find a home, you can ask for an extension by writing to me in the message field of your application.
 
 ## 11.5
 > You have a new message from Lørenskog kommune in Startskudd. Log in to read it: [link]. Regards, Boligkontoret
@@ -111,11 +111,11 @@
 > We have gone through the budget in your application, and we need you to look at it again.
 > *Reduced items:* In the application, [several of the items] [the items for …] in the living expenses budget are set lower by a total of about NOK [X] per month compared with SIFO's reference budget. SIFO is a budget for the whole year and must also cover expenses that come rarely. If your spending really is lower, it should show as savings.
 > *Surplus without savings:* The budget in the application shows a surplus of about NOK [X] per month. The application shows that you save NOK [X] per month and have NOK [X] in savings for a down payment[, but we do not see matching savings in your accounts]. We need to know what the rest of the surplus is spent on.
-> *Debt:* The application shows [consumer debt] [credit card debt] of about NOK [X], with repayments of NOK [X] per month. The municipality looks at what the debt has been used for, because it can say something about how your spending has actually been compared with the budget.
+> *Debt:* The application shows [consumer debt] [credit card debt] of about NOK [X], with repayments of NOK [X] per month. We look at what the debt has been used for, because it can say something about how your spending has actually been compared with the budget.
 > Please set up your budget again in our budget tool: https://enkle-verktoy.github.io/boligskolen/budsjett/ It explains what each item should cover, and you can choose English at the top. Fill in what you actually spend, add a comment where an item is lower than SIFO, and save the budget as a PDF. Upload the PDF in your application by [deadline]. [You can also upload bank statements for [period] that show your spending and savings.]
 
 ## 9.2b
-> Information from the Norwegian Debt Register (Gjeldsregisteret) shows [a consumer loan] [credit cards] [other unsecured debt] totalling about NOK [X][, which is not stated in the application]. The municipality must include all debt when we assess whether you can repay a start-up loan. We therefore ask for [an overview of the debt with monthly repayments] [documentation that the debt has been repaid] [a short explanation of what the debt has been used for]. Please reply here in the message field, or upload documentation in your application, by [deadline].
+> Information from the Norwegian Debt Register (Gjeldsregisteret) shows [a consumer loan] [credit cards] [other unsecured debt] totalling about NOK [X][, which is not stated in the application]. We must include all debt when we assess whether you can repay a start-up loan. We therefore ask for [an overview of the debt with monthly repayments] [documentation that the debt has been repaid] [a short explanation of what the debt has been used for]. Please reply here in the message field, or upload documentation in your application, by [deadline].
 
 ## 9.5
 > We have gone through your application for a start-up loan. To process it, we need:
@@ -124,12 +124,12 @@
 > Please upload the documents in your application, or reply here in the message field, by [deadline]. If you have questions about what we need, you can write here or call us on [phone]. If we do not hear from you by the deadline, a decision will be made based on the information we have.
 
 ## 9.6
-> *Co-applicant is missing:* The application shows that [relation] will live in the home, but is not included as an applicant. All adults who will live in the home must be included in the application, so the municipality can assess the finances of the whole household. Please add [relation] as a co-applicant and have them confirm the application by [deadline].
+> *Co-applicant is missing:* The application shows that [relation] will live in the home, but is not included as an applicant. All adults who will live in the home must be included in the application, so we can assess the finances of the whole household. Please add [relation] as a co-applicant and have them confirm the application by [deadline].
 > *Co-applicant has not confirmed:* The application has a co-applicant who has not logged in and confirmed it. We cannot process the application until all applicants have done so. The co-applicant must log in to Startskudd with their own login and confirm the application by [deadline].
 
 ## 9.7
 > We have gone through your application for a start-up loan. The application has not been fully processed, but we want to tell you what we see so far.
-> A start-up loan is a long-term loan, and the municipality must assess whether you can repay it over time. We therefore give weight to income that is permanent and predictable. The application shows that your income today is [work assessment allowance (AAP)] [a temporary position] [on-call shifts]. As things stand, the condition on [ability to repay] does not appear to be met.
+> A start-up loan is a long-term loan, and we must assess whether you can repay it over time. We therefore give weight to income that is permanent and predictable. The application shows that your income today is [work assessment allowance (AAP)] [a temporary position] [on-call shifts]. As things stand, the condition on [ability to repay] does not appear to be met.
 > What could make a difference to the assessment is [a permanent employment contract] [confirmation from your employer that the position will be extended] [a decision from NAV on a permanent benefit]. If you have this, or other information you think we should see, please send it by [deadline]. The application is also missing [ … ]. We are not asking for this now, because it does not change the assessment of your income. If we receive information that changes the assessment, we will ask for the rest.
 > You can choose how you want to proceed:
 > - send information by the deadline, and we will assess the application based on it
@@ -138,7 +138,7 @@
 > If we do not hear from you by the deadline, a decision will be made based on the information we have.
 
 ## 10.1
-> *Message field:* Income from self-employment varies, and the municipality must assess what income it is responsible to use as the basis for a long-term loan. We therefore ask for a written assessment from your accountant of how much you can responsibly take out of the business per month going forward, based on the accounts for [the last two years] and expected operations.
+> *Message field:* Income from self-employment varies, and we must assess what income it is responsible to use as the basis for a long-term loan. We therefore ask for a written assessment from your accountant of how much you can responsibly take out of the business per month going forward, based on the accounts for [the last two years] and expected operations.
 
 ## 9.4
 > We refer to your appeal of [date] against the decision of [date] refusing a start-up loan. The municipality has assessed the case again, including the information you sent with the appeal. [Short note on what is new in the appeal.] The information does not change the municipality's assessment of [your ability to repay] [whether the household is in the target group], because [reason]. [A calculation made during the processing of the appeal is attached. It was prepared after the decision and was not part of the basis for the decision.] The decision is therefore upheld, and the case is sent to the municipality's appeals board for a final decision. You will receive the answer directly from the appeals board. You cannot send a new application for a start-up loan while the appeal is being processed.

@@ -286,7 +286,7 @@ Svar i dialogfeltet, på sms eller e-post når søker med finansieringsbevis ber
 ## 8.3 Boligen er godkjent
 ! Oppgi høyeste bud for denne boligen. Er boligen dyr i forhold til rammen, si det. Ved borettslag må andel fellesgjeld regnes med. Legg gjerne til det viktigste fra tilstandsrapporten (8.4 til 8.7).
 > Jeg har lest salgsoppgaven og tilstandsrapporten for boligen i [adresse], og den er godkjent. [Du/Dere] kan by inntil kr [X][, i tillegg til andel fellesgjeld]. [Kort om det viktigste i tilstandsrapporten.]
-> Vi følger [deg/dere] gjerne i budrunden. Gi beskjed før [du/dere] legger inn bud, og send skjermbilde av budene underveis. [Du/Dere] skal ikke by over det vi har godkjent.
+> Jeg følger [deg/dere] gjerne i budrunden. Gi beskjed før [du/dere] legger inn bud, og send skjermbilde av budene underveis. [Du/Dere] skal ikke by over det jeg har godkjent.
 
 ## 8.4 Slik leser du tilstandsrapporten
 ! Brukes når søker er usikker på tilstandsgrader, eller vurderer å droppe gode boliger på grunn av TG2.
@@ -308,7 +308,7 @@ Svar i dialogfeltet, på sms eller e-post når søker med finansieringsbevis ber
 ! Velg det som gjelder. Sjekk vedlikeholdsplan, budsjett og forretningsførers opplysninger om likviditet i salgsoppgaven. IN-ordning: innbetalingen finansieres med startlånet. Sjekk innbetalingsdatoer og meldefrist hos forretningsføreren. Frem til innbetalingen betaler søker høye felleskostnader og har lavere lån, etterpå omvendt.
 > *Svak økonomi:* Vedlikeholdsplanen for borettslaget ligger ikke ved[, og det nevnes bare fasadevask]. Forretningsføreren skriver at borettslaget har svak likviditet. Når et borettslag ikke har penger på bok, tas det opp lån når noe må gjøres, og felleskostnadene kan øke mye på kort tid. Derfor må [du/dere] regne med flere økninger fremover.
 > *Flytende rente og avdragsfrihet:* Fellesgjelden har flytende rente[ og kom ut av avdragsfrihet i [år]]. Da skal felleskostnadene opp, ikke ned.
-> *IN-ordning:* Boligen har IN-ordning (individuell nedbetaling av fellesgjeld). Det betyr at [du/dere] kan betale ned [din/deres] del av fellesgjelden i borettslaget, helt eller delvis. Da går felleskostnadene ned, fordi [du/dere] ikke lenger betaler renter og avdrag på den delen av fellesgjelden gjennom borettslaget. Startlånet blir tilsvarende større, så til sammen blir det månedlige beløpet omtrent det samme. Innbetalingen kan bare skje på faste tidspunkter som borettslaget har bestemt, og [du/dere] må melde fra til forretningsføreren på forhånd. Vi må vite hva felleskostnadene blir etter innbetalingen før vi kan vurdere boligen.
+> *IN-ordning:* Boligen har IN-ordning (individuell nedbetaling av fellesgjeld). Det betyr at [du/dere] kan betale ned [din/deres] del av fellesgjelden i borettslaget, helt eller delvis. Da går felleskostnadene ned, fordi [du/dere] ikke lenger betaler renter og avdrag på den delen av fellesgjelden gjennom borettslaget. Startlånet blir tilsvarende større, så til sammen blir det månedlige beløpet omtrent det samme. Innbetalingen kan bare skje på faste tidspunkter som borettslaget har bestemt, og [du/dere] må melde fra til forretningsføreren på forhånd. Jeg må vite hva felleskostnadene blir etter innbetalingen før jeg kan vurdere boligen.
 
 ## 8.7 Selveier i lite sameie
 ! Les vedtektene. Det avgjørende er ikke hvem som formelt eier taket, men hvor mye søker i praksis må bære.
@@ -356,12 +356,12 @@ Vi innhenter opplysninger skriftlig. Telefon tilbys bare som et lavterskel alter
 > Vi har gått gjennom budsjettet i søknaden [din/deres], og vi trenger at [du/dere] ser på det på nytt.
 > *Reduserte poster:* I søknaden er [flere av postene] [postene for …] i forbruksbudsjettet satt ned med til sammen ca. kr [X] i måneden sammenlignet med SIFOs referansebudsjett. SIFO er et budsjett for hele året og skal også dekke utgifter som kommer sjelden. Er forbruket [ditt/deres] faktisk lavere, bør det vises som sparing.
 > *Overskudd uten sparing:* Budsjettet i søknaden viser et overskudd på ca. kr [X] i måneden. Søknaden viser at [du/dere] sparer kr [X] i måneden og har kr [X] i oppspart egenkapital[, men vi ser ikke tilsvarende sparing på konto]. Vi trenger å vite hva resten av overskuddet går til.
-> *Gjeld:* Søknaden viser [forbruksgjeld] [kredittkortgjeld] på ca. kr [X], med nedbetaling på kr [X] i måneden. Kommunen legger vekt på hva gjelden er brukt til, fordi den kan si noe om hvordan forbruket faktisk har vært sammenlignet med budsjettet.
+> *Gjeld:* Søknaden viser [forbruksgjeld] [kredittkortgjeld] på ca. kr [X], med nedbetaling på kr [X] i måneden. Vi legger vekt på hva gjelden er brukt til, fordi den kan si noe om hvordan forbruket faktisk har vært sammenlignet med budsjettet.
 > Vi ber [deg/dere] sette opp budsjettet på nytt i budsjettverktøyet vårt: https://enkle-verktoy.github.io/boligskolen/budsjett/ Der står det hva hver post skal dekke. Fyll inn det [du/dere] faktisk bruker, skriv gjerne en kommentar der en post er lavere enn SIFO, og lagre budsjettet som PDF. Last opp PDF-en i søknaden innen [frist]. [Kontoutskrifter for [periode] som viser forbruk og sparing, kan også lastes opp.]
 
 ## 9.2b Gjeld som ikke er oppgitt, eller som må forklares
 ! Brukes når Gjeldsregisteret viser forbrukslån, kredittkort eller annen usikret gjeld som ikke står i søknaden, eller når gjelden må forklares. Spør bare om hva gjelden er brukt til når det har betydning for vurderingen. Høy forbruksgjeld sammen med lavt SIFO-budsjett kan tyde på at forbruket er høyere enn budsjettet viser (4.3). Ved betalingsanmerkninger: be om nedbetalingsplan eller dokumentasjon på at kravet er betalt.
-> Opplysninger fra Gjeldsregisteret viser [forbrukslån] [kredittkort] [annen usikret gjeld] på til sammen ca. kr [X][, som ikke er oppgitt i søknaden]. Kommunen må ta med all gjeld når vi vurderer om [du/dere] kan betjene et startlån. Vi ber derfor om [en oversikt over gjelden med månedlig nedbetaling] [dokumentasjon på at gjelden er nedbetalt] [en kort forklaring på hva gjelden er brukt til]. Svar her i dialogfeltet, eller last opp dokumentasjon i søknaden, innen [frist].
+> Opplysninger fra Gjeldsregisteret viser [forbrukslån] [kredittkort] [annen usikret gjeld] på til sammen ca. kr [X][, som ikke er oppgitt i søknaden]. Vi må ta med all gjeld når vi vurderer om [du/dere] kan betjene et startlån. Vi ber derfor om [en oversikt over gjelden med månedlig nedbetaling] [dokumentasjon på at gjelden er nedbetalt] [en kort forklaring på hva gjelden er brukt til]. Svar her i dialogfeltet, eller last opp dokumentasjon i søknaden, innen [frist].
 
 ## 9.3 Forklaringsplikt, intern vurdering i Startskudd
 ! Gjennomføres og dokumenteres før vedtaket opprettes. Vedtaket sier bare at den er gjennomført (7.1).
@@ -380,13 +380,13 @@ Vi innhenter opplysninger skriftlig. Telefon tilbys bare som et lavterskel alter
 
 ## 9.6 Medsøker mangler eller har ikke bekreftet søknaden
 ! Velg variant. Bygger på 10.2. Gjelder ektefelle, samboer og andre voksne som skal være med på økonomien i boligen. For voksne barn som bor hjemme, gjøres en konkret vurdering, blant annet av om foreldrene har økonomi til en bolig som er stor nok til at barna kan bo hjemme en stund til. Rettes det ikke, brukes 10.2 i vedtaket.
-> *Medsøker er ikke med:* Søknaden viser at [relasjon] skal bo i boligen, men er ikke med som søker. Alle voksne som skal bo i boligen, må være med i søknaden, slik at kommunen kan vurdere økonomien til hele husstanden. Vi ber om at [relasjon] legges til som medsøker og bekrefter søknaden innen [frist].
+> *Medsøker er ikke med:* Søknaden viser at [relasjon] skal bo i boligen, men er ikke med som søker. Alle voksne som skal bo i boligen, må være med i søknaden, slik at vi kan vurdere økonomien til hele husstanden. Vi ber om at [relasjon] legges til som medsøker og bekrefter søknaden innen [frist].
 > *Medsøker har ikke bekreftet:* Søknaden har en medsøker som ikke har logget inn og bekreftet søknaden. Vi kan ikke behandle søknaden før alle søkerne har gjort det. Medsøkeren må logge inn i Startskudd med egen innlogging og bekrefte søknaden innen [frist].
 
 ## 9.7 Søknaden mangler noe, og vilkårene ser ikke ut til å være oppfylt
 ! Søker har krav på å få vite hvilket vilkår som ser ut til ikke å være oppfylt (fvl. § 11), og kommunen kan ikke konkludere før saken er opplyst (fvl. § 17). Teksten skal derfor ikke konkludere. Be bare om det som kan endre vurderingen, ikke om vedlegg som ikke endrer utfallet. Midlertidig inntekt er en hovedregel, ikke et absolutt vilkår (4.6), så søker skal få mulighet til å vise at lån likevel er forsvarlig. Anbefal aldri søker å trekke søknaden, heller ikke muntlig. Spør søker hva som er lurest, forklar valgene uten å velge for dem. Trekkes søknaden, er det ikke noe vedtak å klage på. Brukes oftest ved midlertidig eller usikker inntekt. Ved andre vilkår: skriv om andre avsnitt.
 > Vi har gått gjennom søknaden [din/deres] om startlån. Søknaden er ikke ferdig behandlet, men vi vil gi [deg/dere] beskjed om det vi ser så langt.
-> Startlån er et langsiktig lån, og kommunen må vurdere om [du/dere] kan betjene det over tid. Da legger vi vekt på inntekt som er fast og forutsigbar. Søknaden viser at inntekten [din/deres] i dag er [arbeidsavklaringspenger] [en midlertidig stilling] [tilkallingsvakter]. Slik saken står nå, ser vilkåret om [betjeningsevne] ikke ut til å være oppfylt.
+> Startlån er et langsiktig lån, og vi må vurdere om [du/dere] kan betjene det over tid. Da legger vi vekt på inntekt som er fast og forutsigbar. Søknaden viser at inntekten [din/deres] i dag er [arbeidsavklaringspenger] [en midlertidig stilling] [tilkallingsvakter]. Slik saken står nå, ser vilkåret om [betjeningsevne] ikke ut til å være oppfylt.
 > Det som kan ha betydning for vurderingen, er [en fast arbeidsavtale] [en bekreftelse fra arbeidsgiver på at stillingen blir forlenget] [et vedtak fra NAV om varig ytelse]. Har [du/dere] dette, eller andre opplysninger [du/dere] mener vi bør se, ber vi om at [du/dere] sender det innen [frist]. Søknaden mangler også [ … ]. Vi ber ikke om dette nå, fordi det ikke endrer vurderingen av inntekten. Får vi opplysninger som gjør at vurderingen endres, ber vi om resten.
 > [Du/Dere] kan velge hvordan [du/dere] vil gå videre:
 > - sende opplysninger innen fristen, så vurderer vi søknaden ut fra dem
@@ -397,7 +397,7 @@ Vi innhenter opplysninger skriftlig. Telefon tilbys bare som et lavterskel alter
 # Del 10 Særlige sakstyper
 
 ## 10.1 Selvstendig næringsdrivende
-> *Dialogfelt:* Inntekten fra næringsvirksomhet varierer, og kommunen må vurdere hvilken inntekt det er forsvarlig å legge til grunn for et langsiktig lån. Vi ber derfor om en skriftlig vurdering fra regnskapsfører av hva du forsvarlig kan ta ut av virksomheten per måned fremover, basert på regnskapet for [de to siste årene] og forventet drift.
+> *Dialogfelt:* Inntekten fra næringsvirksomhet varierer, og vi må vurdere hvilken inntekt det er forsvarlig å legge til grunn for et langsiktig lån. Vi ber derfor om en skriftlig vurdering fra regnskapsfører av hva du forsvarlig kan ta ut av virksomheten per måned fremover, basert på regnskapet for [de to siste årene] og forventet drift.
 > *Vedtak:* Kommunen har lagt til grunn et månedlig uttak på kr [X], i tråd med regnskapsførers vurdering av [dato].
 
 ## 10.2 Alle voksne i husstanden må være med
@@ -420,15 +420,15 @@ Vi innhenter opplysninger skriftlig. Telefon tilbys bare som et lavterskel alter
 
 ## 11.2 Slik bruker du forkjøpsretten (sms eller dialogfelt)
 ! Når søker melder forkjøp, må finansieringen dokumenteres innen fristen, med finansieringsbevis eller kontakt til rådgiver. Boligen må derfor være godkjent av kommunen før forkjøp meldes. Fristen er ofte kort. Hos BORI er den vanligvis fem hverdager etter at boligen er lagt ut. Melding om forkjøp er bindende ved nye boliger, men ikke ved brukte.
-> Vil [du/dere] bruke forkjøpsretten på en bolig, må [du/dere] melde det til boligbyggelaget innen fristen som står ved boligen. Fristen er ofte kort. [Du/Dere] må vise at finansieringen er i orden når [du/dere] melder, så send lenke til boligen til oss med en gang [du/dere] ser den, slik at vi kan godkjenne den før fristen. Les mer på https://www.bori.no/medlem/fordeler/forkjopsrett/ og https://www.obos.no/forkjopsrett.
+> Vil [du/dere] bruke forkjøpsretten på en bolig, må [du/dere] melde det til boligbyggelaget innen fristen som står ved boligen. Fristen er ofte kort. [Du/Dere] må vise at finansieringen er i orden når [du/dere] melder, så send lenke til boligen til meg med en gang [du/dere] ser den, slik at jeg kan godkjenne den før fristen. Les mer på https://www.bori.no/medlem/fordeler/forkjopsrett/ og https://www.obos.no/forkjopsrett.
 
 ## 11.3 Boligen må godkjennes før bud (sms eller dialogfelt)
 ! Påminnelse til søkere med finansieringsbevis som er aktive i markedet. 7.6 og «Hva gjør du nå?» sier det samme ved tilsagn, så bruk denne bare når det trengs en påminnelse.
-> Husk at boligen må godkjennes av kommunen før [du/dere] legger inn bud eller melder forkjøp. Send lenke til boligen til oss i god tid før visning. [Du/Dere] skal ikke by over finansieringsbeviset, og bud som ikke er godkjent av kommunen, kan føre til at [du/dere] mister finansieringen.
+> Husk at boligen må godkjennes av meg før [du/dere] legger inn bud eller melder forkjøp. Send lenke til boligen til meg i god tid før visning. [Du/Dere] skal ikke by over finansieringsbeviset, og bud som ikke er godkjent av meg, kan føre til at [du/dere] mister finansieringen.
 
 ## 11.4 Finansieringsbeviset går snart ut (sms eller dialogfelt)
 ! Forlengelse gjøres i Startskudd når søker ber om det.
-> Finansieringsbeviset [ditt/deres] gjelder til [dato]. Trenger [du/dere] mer tid til å finne bolig, kan [du/dere] be om forlengelse ved å skrive til oss i dialogfeltet i søknaden.
+> Finansieringsbeviset [ditt/deres] gjelder til [dato]. Trenger [du/dere] mer tid til å finne bolig, kan [du/dere] be om forlengelse ved å skrive til meg i dialogfeltet i søknaden.
 
 ## 11.5 Varsel om ny melding (sms)
 ! Brukes når søker ikke har sett en melding i dialogfeltet. Startskudd sender selv påminnelse før svarfristen.
@@ -452,16 +452,16 @@ Vi innhenter opplysninger skriftlig. Telefon tilbys bare som et lavterskel alter
 
 ## 11.10 Budrunden
 ! Beløpet er veiledende og bygger på erfaring. Ved forkjøpsrett: søker kan ikke by på andre boliger før forkjøpsretten er avklart.
-> Som en pekepinn er ca. kr 100 000 under prisantydning ofte realistisk, men sjelden særlig mer. Det avhenger mest av hvor mange som er interessert, og om [du/dere] er alene i budrunden. Vi følger [deg/dere] gjerne i budrunden. Gi beskjed før [du/dere] legger inn bud, send skjermbilde av budene underveis, og si fra hvis det kommer andre bud. [Du/Dere] skal ikke by over det vi har godkjent. [Har [du/dere] meldt forkjøp, kan [du/dere] ikke by på andre boliger før forkjøpsretten er avklart [dato].]
+> Som en pekepinn er ca. kr 100 000 under prisantydning ofte realistisk, men sjelden særlig mer. Det avhenger mest av hvor mange som er interessert, og om [du/dere] er alene i budrunden. Jeg følger [deg/dere] gjerne i budrunden. Gi beskjed før [du/dere] legger inn bud, send skjermbilde av budene underveis, og si fra hvis det kommer andre bud. [Du/Dere] skal ikke by over det jeg har godkjent. [Har [du/dere] meldt forkjøp, kan [du/dere] ikke by på andre boliger før forkjøpsretten er avklart [dato].]
 
 ## 11.11 Tilslag
 ! Oppgjørsskjemaet er hvitvaskingskontroll, beløpene trenger ikke være nøyaktige. Søker skal overføre hele egenkapitalen. Kommunen kan ikke kompensere på annen måte, men overskuddet frem til overtakelse kan brukes til flytting. IN-ordning: 7.8 i vedtaket og 11.13 i dialogfeltet.
-> Gratulerer! Når [du/dere] signerer kjøpekontrakten, kryss av for at [du/dere] ønsker boligkjøperforsikring. Oppgjørsskjemaet fra megler trenger bare omtrentlige beløp. Det er for å sjekke at pengene har en lovlig opprinnelse. [Du/Dere] må overføre hele egenkapitalen. [Boligen har IN-ordning. Vi gir [deg/dere] beskjed om hvordan fellesgjelden skal betales inn.] Last opp kjøpekontrakten i søknaden, så lager vi endelig tilsagn. Les det nøye og godta det, så sender vi lånepapirene. Etterpå får [du/dere] en sms fra Intrum, som er kommunens låneforvalter, med lenke for å signere. Oversikt over lånet finner [du/dere] på https://minelaan.intrum.no.
+> Gratulerer! Når [du/dere] signerer kjøpekontrakten, kryss av for at [du/dere] ønsker boligkjøperforsikring. Oppgjørsskjemaet fra megler trenger bare omtrentlige beløp. Det er for å sjekke at pengene har en lovlig opprinnelse. [Du/Dere] må overføre hele egenkapitalen. [Boligen har IN-ordning. Jeg gir [deg/dere] beskjed om hvordan fellesgjelden skal betales inn.] Last opp kjøpekontrakten i søknaden, så lager jeg endelig tilsagn. Les det nøye og godta det, så sender jeg lånepapirene. Etterpå får [du/dere] en sms fra Intrum, som er kommunens låneforvalter, med lenke for å signere. Oversikt over lånet finner [du/dere] på https://minelaan.intrum.no.
 
 ## 11.13 IN-ordning: slik betaler du inn fellesgjelden
 ! Sendes når endelig tilsagn har vilkår om innbetaling av fellesgjeld (7.8). Framgangsmåte, frister og gebyr varierer mellom forretningsførerne, så henvis til dem. Gebyret for IN kan gi fradrag på skattemeldingen.
 > Vedtaket [ditt/deres] forutsetter at hele [din/deres] del av fellesgjelden betales inn [dato]. Ta kontakt med forretningsføreren for borettslaget ([BORI] [OBOS]) i [måned]. Si at [du/dere] ønsker å innfri fellesgjelden i sin helhet, og be om avtale om individuell nedbetaling. Forretningsføreren forklarer framgangsmåten, fristene og eventuelle gebyrer.
-> Send oss avtalen når den er signert. Når forretningsføreren sender betalingsinformasjon, sender [du/dere] den til oss. Vi sender den videre til Intrum, som betaler inn beløpet. Pengene er satt av i lånet [ditt/deres] og er ikke utbetalt ennå.
+> Send meg avtalen når den er signert. Når forretningsføreren sender betalingsinformasjon, sender [du/dere] den til meg. Jeg sender den videre til Intrum, som betaler inn beløpet. Pengene er satt av i lånet [ditt/deres] og er ikke utbetalt ennå.
 
 ## 11.14 Utbetaling av lånet og trekkdato
 ! Brukes når søker spør når lånet utbetales, eller vil endre trekkdato.
@@ -469,7 +469,7 @@ Vi innhenter opplysninger skriftlig. Telefon tilbys bare som et lavterskel alter
 
 ## 11.12 Spørsmål om faktura og betaling av lånet
 ! Betalingsproblemer og avdragsfrihet behandles av kommunen.
-> Spørsmål om faktura og nedbetaling av startlånet går til Intrum, som er kommunens låneforvalter. Logg inn på https://minelaan.intrum.no for å se lånet og kontakte dem. Får [du/dere] problemer med å betale, eller trenger [du/dere] avdragsfrihet, ta kontakt med oss.
+> Spørsmål om faktura og nedbetaling av startlånet går til Intrum, som er kommunens låneforvalter. Logg inn på https://minelaan.intrum.no for å se lånet og kontakte dem. Får [du/dere] problemer med å betale, eller trenger [du/dere] avdragsfrihet, ta kontakt med meg.
 
 # Bilag B Nøktern og egnet bolig
 
