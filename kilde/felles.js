@@ -28,6 +28,7 @@ function inline(t, merk = true) {
     const rest = t.slice(i);
     let m;
     if ((m = rest.match(lenke))) { ut += `<a href="${escH(m[2])}" target="_blank" rel="noopener">${escH(m[1])}</a>`; i += m[0].length; continue; }
+    if ((m = rest.match(/^https?:\/\/[^\s<>\]]+/))) { const u = m[0].replace(/[.,;:)]+$/, ''); ut += `<a href="${escH(u)}" target="_blank" rel="noopener">${escH(u)}</a>`; i += u.length; continue; }
     if (rest.startsWith('**')) { const s = rest.indexOf('**', 2); if (s > 1) { ut += '<b>' + inline(rest.slice(2, s), merk) + '</b>'; i += s + 2; continue; } }
     if (rest[0] === '*' && rest[1] !== ' ') { const s = rest.indexOf('*', 1); if (s > 1) { ut += '<i>' + inline(rest.slice(1, s), merk) + '</i>'; i += s + 1; continue; } }
     const c = t[i];

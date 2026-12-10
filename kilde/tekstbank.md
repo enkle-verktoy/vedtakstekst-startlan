@@ -349,11 +349,11 @@ Sms sendes fra jobbtelefonen og kan registreres i Startskudd ved behov.
 
 ## 11.1 Medlemskap i boligbyggelag (sms eller dialogfelt)
 ! BORI og OBOS nevnes alltid sammen og på samme måte, slik at kommunen ikke anbefaler det ene. Oppgi ikke pris, kontingent eller ansiennitetsregler, de endres. Ansiennitet i BORI kan ikke brukes i OBOS, og omvendt. Kan sendes tidlig i saken, også før finansieringsbevis.
-> Hei! Mange borettslagsboliger selges med forkjøpsrett for medlemmer i boligbyggelag, for eksempel BORI og OBOS. Medlemskap er åpent for alle, og jo tidligere du melder deg inn, jo bedre plass får du i køen. Les mer på bori.no og obos.no. Hilsen Boligkontoret, Lørenskog kommune
+> Mange borettslagsboliger selges med forkjøpsrett for medlemmer i boligbyggelag, for eksempel BORI og OBOS. Medlemskap er åpent for alle, og jo tidligere du melder deg inn, jo bedre plass får du i køen. Les mer på https://www.bori.no og https://www.obos.no. Hilsen Boligkontoret, Lørenskog kommune
 
 ## 11.2 Slik bruker du forkjøpsretten (sms eller dialogfelt)
 ! Når søker melder forkjøp, må finansieringen dokumenteres innen fristen, med finansieringsbevis eller kontakt til rådgiver. Boligen må derfor være godkjent av kommunen før forkjøp meldes. Fristen er ofte kort. Hos BORI er den vanligvis fem hverdager etter at boligen er lagt ut. Melding om forkjøp er bindende ved nye boliger, men ikke ved brukte.
-> Vil [du/dere] bruke forkjøpsretten på en bolig, må [du/dere] melde det til boligbyggelaget innen fristen som står ved boligen. Fristen er ofte kort. [Du/Dere] må vise at finansieringen er i orden når [du/dere] melder, så send lenke til boligen til oss med en gang [du/dere] ser den, slik at vi kan godkjenne den før fristen. Les mer på bori.no/medlem/fordeler/forkjopsrett og obos.no/forkjopsrett.
+> Vil [du/dere] bruke forkjøpsretten på en bolig, må [du/dere] melde det til boligbyggelaget innen fristen som står ved boligen. Fristen er ofte kort. [Du/Dere] må vise at finansieringen er i orden når [du/dere] melder, så send lenke til boligen til oss med en gang [du/dere] ser den, slik at vi kan godkjenne den før fristen. Les mer på https://www.bori.no/medlem/fordeler/forkjopsrett/ og https://www.obos.no/forkjopsrett.
 
 ## 11.3 Boligen må godkjennes før bud (sms eller dialogfelt)
 ! Påminnelse til søkere med finansieringsbevis som er aktive i markedet. 7.6 og «Hva gjør du nå?» sier det samme ved tilsagn, så bruk denne bare når det trengs en påminnelse.

@@ -87,15 +87,16 @@ def lenke(p, tekst, url, stor=11):
     r.append(rp); t = OxmlElement('w:t'); t.text = tekst; t.set(qn('xml:space'), 'preserve'); r.append(t)
     h.append(r); p._p.append(h)
 
-TOKEN = re.compile(r'\[([^\]]+)\]\((https?://[^)\s]+)\)|\*\*(.+?)\*\*|(?<![\w*])\*([^*\s][^*]*?)\*(?![\w*])')
+TOKEN = re.compile(r'\[([^\]]+)\]\((https?://[^)\s]+)\)|(?P<url>https?://[^\s\]]+?)(?=[.,;:)]?(?:\s|$))|\*\*(.+?)\*\*|(?<![\w*])\*([^*\s][^*]*?)\*(?![\w*])')
 def rik(p, tekst, stor=11, farge=None, merk=True, fet=False, kursiv=False):
     """Skriv tekst med **fet**, *kursiv*, lenker og [gule felt]."""
     pos = 0
     for m in TOKEN.finditer(tekst):
         enkel(p, tekst[pos:m.start()], stor, farge, merk, fet, kursiv)
-        if m.group(2): lenke(p, m.group(1), m.group(2), stor)
-        elif m.group(3) is not None: rik(p, m.group(3), stor, BLA if farge == GRA else farge, merk, True, kursiv)
-        else: rik(p, m.group(4), stor, farge, merk, fet, True)
+        if m.group('url'): lenke(p, m.group('url'), m.group('url'), stor)
+        elif m.group(2): lenke(p, m.group(1), m.group(2), stor)
+        elif m.group(4) is not None: rik(p, m.group(4), stor, BLA if farge == GRA else farge, merk, True, kursiv)
+        else: rik(p, m.group(5), stor, farge, merk, fet, True)
         pos = m.end()
     enkel(p, tekst[pos:], stor, farge, merk, fet, kursiv)
 
