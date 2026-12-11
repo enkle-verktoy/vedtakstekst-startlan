@@ -1,4 +1,5 @@
 # Én endring per linje, nyeste øverst: dato og kort beskrivelse. Øverste linje vises i den gule stripen.
+11.12.2026 4.1: løpende vedlikehold dekkes av forbruksbudsjettet. Bokostnaden settes opp ved kjente økninger eller behov for buffer
 11.12.2026 6.1 anbefaler å bruke budsjettverktøyet over tid fram mot en ny søknad
 11.12.2026 Budsjettlenken i 6.1 og 9.2 er nå kommunens adresse: lorenskog.kommune.no/forbruksbudsjett
 11.12.2026 11.2 forkjøpsrett har fire valg: forhåndsvarsling, fastpris, budvinner venter og meldt forkjøp venter. 11.1 lenker til boligene med forkjøpsrett

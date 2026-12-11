@@ -124,7 +124,7 @@ Del 3 står rett over budsjettet og forklarer hva kommunen har regnet på. Del 4
 > En nøktern og egnet bolig for husstanden er, avhengig av boligens alder og standard, en [to/tre/fire]-roms bolig med kjøpesum på ca. kr [X] og felleskostnader på ca. kr [X]–[X] per måned.
 
 ## 4.1 Bokostnad
-! Eiendomsskatten øker til 1,9 promille fra 01.01.2027. Oppgi den som estimat, med satsen per romantall i bilag B2 (1-roms 500, 2-roms 600, 3-roms 700, 4-roms 800 kr per måned). Bokostnaden i bilag B1 har ingen post for vedlikehold, og SIFO dekker ikke bolig. Veilederen kap. 6 krever at antatte utgifter til nødvendig vedlikehold på kort og lang sikt tas med i betjeningsevnen. Fagmøtet må avklare en sats, særlig for selveier. Til det er avklart, skal vedtaket ikke si at bokostnaden dekker vedlikehold.
+! Eiendomsskatten øker til 1,9 promille fra 01.01.2027. Oppgi den som estimat, med satsen per romantall i bilag B2 (1-roms 500, 2-roms 600, 3-roms 700, 4-roms 800 kr per måned). Bokostnaden i bilag B1 har ingen post for vedlikehold, og SIFO dekker ikke bolig. Veilederen kap. 6 krever at antatte utgifter til nødvendig vedlikehold på kort og lang sikt tas med i betjeningsevnen. Løpende vedlikehold dekkes derfor av forbruksbudsjettet. Bokostnaden settes opp med et tillegg når vi vet om økninger, for eksempel i felleskostnadene, eller ser behov for buffer, og vedtaket sier da hvorfor. Vedtaket skal ikke si at bokostnaden dekker vedlikehold.
 > Kommunens beregnede bokostnad for en husstand på [X] personer er lagt inn i budsjettet. Bokostnaden tar høyde for felleskostnader eller kommunale avgifter, strøm og forsikring. [Eiendomsskatt er estimert til kr X per måned.]
 
 ## 4.2 SIFO-budsjettet
@@ -518,15 +518,13 @@ Det er få 1-roms til salgs i Lørenskog, og egnede 1-roms ligger nesten i samme
 
 B3 angir et minimum, ikke det ideelle. En mindre bolig kan likevel være bedre for familien enn fortsatt leie eller nye flyttinger.
 
-*Åpent spørsmål:* B1 har ingen post for vedlikehold (se 4.1). Fagmøtet må avklare en sats, særlig for selveier.
-
 *Åpent spørsmål:* B1 og B3 gir ulikt romantall for små barnefamilier. Fagmøtet må avklare hvilken tabell som legges til grunn i vedtak.
 
 # Endringslogg
 
 | Versjon | Dato | Endring | Ansvarlig |
 |---|---|---|---|
-| 7 | 11.12.2026 | 11.2 har fire valg for forkjøpsrett (forhåndsvarsling, fastpris, budvinner venter, meldt og venter), og 11.1 lenker til boligene med forkjøpsrett. 11.10 sier tydeligere at budvinner er bundet til forkjøpsretten er avklart. Ved forhåndsvarsling før Finn-annonsen er ute kan søker melde forkjøp hvis boligen ser aktuell ut. 11.3 sier godkjenning før bud eller bruk av forkjøpsretten. Lenken til budsjettverktøyet er byttet til kommunens adresse https://www.lorenskog.kommune.no/forbruksbudsjett i 6.1 og 9.2. 6.1 har eget avsnitt om å bruke budsjettverktøyet over tid fram mot en ny søknad. | BH |
+| 7 | 11.12.2026 | 11.2 har fire valg for forkjøpsrett (forhåndsvarsling, fastpris, budvinner venter, meldt og venter), og 11.1 lenker til boligene med forkjøpsrett. 11.10 sier tydeligere at budvinner er bundet til forkjøpsretten er avklart. Ved forhåndsvarsling før Finn-annonsen er ute kan søker melde forkjøp hvis boligen ser aktuell ut. 11.3 sier godkjenning før bud eller bruk av forkjøpsretten. Lenken til budsjettverktøyet er byttet til kommunens adresse https://www.lorenskog.kommune.no/forbruksbudsjett i 6.1 og 9.2. 6.1 har eget avsnitt om å bruke budsjettverktøyet over tid fram mot en ny søknad. Vedlikehold avklart: løpende vedlikehold dekkes av forbruksbudsjettet, og bokostnaden settes opp ved kjente økninger eller behov for buffer (4.1). | BH |
 | 6 | 10.12.2026 | Vedlikehold: 4.1 sier ikke lenger at bokostnaden dekker vedlikehold, fordi bilag B ikke har en slik post. Sats må avklares i fagmøtet. Hjemmel i 1.8 rettet til veilederen kap. 6.6.8. 3.2, 8.1, 8.4, 8.5, 8.7, 8.9, 8.12 og 8.13 justert: kostnadsestimat fra tilstandsrapporten, hvitevarer i SIFO, du/dere rettet. Hjemmelslinjene lenker til retningslinjene, forskriften og veilederen. Lenker til rutinene BOL 2.5.1 til 2.5.4 i Compilo. 6.1 har fått valgfri lenke til budsjettverktøyet. Henvisninger til retningslinjene og forskriften i vedtakstekstene er lenker. Modulnumre i «Pass på» kan klikkes for å se teksten. | BH |
 | 5 | 10.12.2026 | Del 8 utvidet med vurdering av en konkret bolig (8.3 til 8.13). Nye moduler om boligkjøp, visning, budrunde, tilslag og Intrum (11.6 til 11.12). 9.8 fjernet, Startskudd sender selv påminnelser. 9.2 og 9.2a slått sammen, med lenke til budsjettverktøyet i stedet for informasjonsskrivet om SIFO. Ny 7.8, 11.13 og 11.14 om IN-ordning, utbetaling og trekkdato. Ny 7.9 om forbruk justert etter forklaringssamtalen. Lenken til Intrum rettet til https://minelaan.intrum.no (minesider.intrum.no er Intrums sider for saker, ikke for lån). | BH |
 | 4 | 10.12.2026 | Nye meldinger i dialogfeltet: 9.2a, 9.2b, 9.5, 9.6 og 9.7. Ny del 11 om boligkjøp og korte meldinger (11.1 til 11.5). Tekstbanken ligger nå som kilde på GitHub, og appen og Word-fila lages fra den. Appen har fått egen fane for dialog og sms, og knapp for du eller dere. 4.10 og 10.2 oppdatert. | BH |
