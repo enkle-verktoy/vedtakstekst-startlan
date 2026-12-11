@@ -1,4 +1,5 @@
 # Én endring per linje, nyeste øverst: dato og kort beskrivelse. Øverste linje vises i den gule stripen.
+11.12.2026 Budsjettlenken i 6.1 og 9.2 er nå kommunens adresse: lorenskog.kommune.no/forbruksbudsjett
 11.12.2026 11.2 forkjøpsrett har fire valg: forhåndsvarsling, fastpris, budvinner venter og meldt forkjøp venter. 11.1 lenker til boligene med forkjøpsrett
 10.12.2026 Klikk på et modulnummer i «Pass på» for å se teksten. Retningslinjene og forskriften er lenket i vedtakstekstene
 10.12.2026 6.1: valgfri lenke til budsjettverktøyet når søker kan søke på nytt
