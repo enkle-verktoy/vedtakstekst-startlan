@@ -152,5 +152,15 @@ $('nullstill').addEventListener('click', () => {
 $('visalle').addEventListener('click', visAlle);
 bygg();
 </script>
+<script data-goatcounter="https://enkle-verktoy.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>
+document.addEventListener('click', function (e) {
+  var b = e.target.closest('button'); if (!b) return;
+  var t = (b.textContent || '').trim();
+  if ((b.id === 'kopier' || /^(Kopier|Copy)/.test(t)) && window.goatcounter && window.goatcounter.count) {
+    window.goatcounter.count({ path: location.pathname.replace(/\.html$/, '').replace(/\/$/, '/index') + '-kopier', title: 'Kopiert', event: true });
+  }
+});
+</script>
 </body>
 </html>
