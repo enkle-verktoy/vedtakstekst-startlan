@@ -79,6 +79,7 @@ __STIL__
     <label><input type="checkbox" id="tilskudd"> Tilskudd til etablering</label>
     <label><input type="checkbox" id="inord"> Boligen har IN-ordning</label>
     <label><input type="checkbox" id="forbruk"> Forbruket er justert etter forklaringssamtalen</label>
+    <label><input type="checkbox" id="innbo"> Søker har lite innbo, innkjøp ved innflytting er tatt hensyn til</label>
   </div>
 
   <h2>Husstanden</h2>
@@ -161,6 +162,7 @@ function bygg() {
     if (på('samvaer')) legg('vurdering', '5.3', alle('5.3'));
     if (på('tilskudd')) ekstraPass.push('7.4');
     if (på('forbruk')) legg('vurdering', '7.9', alle('7.9'));
+    if (på('innbo')) legg('vurdering', '7.10', alle('7.10'));
     if (på('inord')) legg('vurdering', '7.8', alle('7.8'));
   } else {
     $('fordititel').textContent = 'Kryss av i Startskudd';

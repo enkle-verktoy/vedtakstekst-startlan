@@ -89,7 +89,7 @@ function visAlle() {
 // Modulnumre i Pass på får tittel bak seg, så man ser hva de viser til uten å åpne hele tekstbanken.
 // Står modulen i lista på siden, krysser et klikk den av. Ellers viser klikket teksten i modulen.
 const TITLER = __TITLER__;
-const MODREF = /(?<![\w.§\/-]|kap\. |pkt\. |punkt |kr |fvl\. )(\d{1,2}\.\d{1,2}b?)(?![\d%]|\.\d)/g;
+const MODREF = /(?<![\w.§\/-]|kap\. |pkt\. |punkt |kr |fvl\. )(\d{1,2}\.\d{1,2}[bc]?)(?![\d%]|\.\d)/g;
 function modRef(html, egen, klikkbar = () => false) {
   const sett = new Set([egen]);
   return html.split(/(<a\b[\s\S]*?<\/a>|<[^>]+>)/).map((del, i) => i % 2 ? del : del.replace(MODREF, (hel, nr) => {

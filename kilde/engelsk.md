@@ -121,6 +121,9 @@
 ## 9.2b
 > Information from the Norwegian Debt Register (Gjeldsregisteret) shows [a consumer loan] [credit cards] [other unsecured debt] totalling about NOK [X][, which is not stated in the application]. We must include all debt when we assess whether you can repay a start-up loan. We therefore ask for [an overview of the debt with monthly repayments] [documentation that the debt has been repaid] [a short explanation of what the debt has been used for]. Please reply here in the message field, or upload documentation in your application, by [deadline].
 
+## 9.2c
+> You are moving from [a furnished bedsit] [a furnished municipal home] [a home where you have lived with others]. The SIFO reference budget sets money aside to replace things a household already has, not to buy everything at once. We therefore need to know what furniture, white goods and equipment you have today, and what you will need to buy when you move in. Please also tell us how you plan to cover these purchases, for example with savings. Please reply by [deadline].
+
 ## 9.5
 > We have gone through your application for a start-up loan. To process it, we need:
 > - […]
