@@ -216,5 +216,39 @@ for typ, x in blokker:
         p = d.add_paragraph(); ppr(p, 120); rik(p, x, merk=False)
 d.core_properties.title = tittel
 d.core_properties.revision = int(ver)
+# Norsk som språk i hele dokumentet, så Word ikke stavekontrollerer mot engelsk
+from docx.oxml.ns import qn
+from docx.oxml import OxmlElement
+def _sett_lang(rpr):
+    lang = rpr.find(qn('w:lang'))
+    if lang is None:
+        lang = OxmlElement('w:lang'); rpr.append(lang)
+    lang.set(qn('w:val'), 'nb-NO'); lang.set(qn('w:eastAsia'), 'nb-NO'); lang.set(qn('w:bidi'), 'ar-SA')
+st = d.styles.element
+dd = st.find(qn('w:docDefaults'))
+if dd is None:
+    dd = OxmlElement('w:docDefaults'); st.insert(0, dd)
+rprd = dd.find(qn('w:rPrDefault'))
+if rprd is None:
+    rprd = OxmlElement('w:rPrDefault'); dd.insert(0, rprd)
+rpr = rprd.find(qn('w:rPr'))
+if rpr is None:
+    rpr = OxmlElement('w:rPr'); rprd.append(rpr)
+_sett_lang(rpr)
+for s in st.findall(qn('w:style')):
+    r = s.find(qn('w:rPr'))
+    if r is not None and r.find(qn('w:lang')) is not None:
+        _sett_lang(r)
+for r in d.element.body.iter(qn('w:rPr')):
+    if r.find(qn('w:lang')) is not None:
+        _sett_lang(r)
+sett = d.settings.element
+tfl = sett.find(qn('w:themeFontLang'))
+if tfl is None:
+    tfl = OxmlElement('w:themeFontLang'); sett.append(tfl)
+tfl.set(qn('w:val'), 'nb-NO')
+# Spor endringer er slått på i malen; slå det av, så egne endringer ikke blir røde
+for e in sett.findall(qn('w:trackRevisions')):
+    sett.remove(e)
 d.save(os.path.join(UT, 'Tekstbank_startlan.docx'))
 print('ok', versjonstekst, len(M), 'vedtaksmoduler,', sum(len(l) for _, l in DIALOG), 'i dialog')
