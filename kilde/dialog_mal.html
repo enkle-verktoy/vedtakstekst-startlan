@@ -157,10 +157,28 @@ bygg();
 document.addEventListener('click', function (e) {
   var b = e.target.closest('button'); if (!b) return;
   var t = (b.textContent || '').trim();
-  if ((b.id === 'kopier' || /^(Kopier|Copy)/.test(t)) && window.goatcounter && window.goatcounter.count) {
+  var av = false; try { av = localStorage.getItem('skipgc') === 't'; } catch (x) {}
+  if (!av && (b.id === 'kopier' || /^(Kopier|Copy)/.test(t)) && window.goatcounter && window.goatcounter.count) {
     window.goatcounter.count({ path: location.pathname.replace(/\.html$/, '').replace(/\/$/, '/index') + '-kopier', title: 'Kopiert', event: true });
   }
 });
+</script>
+<script>
+(function () {
+  var n = 0, sist = 0;
+  document.addEventListener('click', function (e) {
+    if (!e.target.closest('#versjon, #sistoppdatert')) return;
+    var na = Date.now(); n = (na - sist < 700) ? n + 1 : 1; sist = na;
+    if (n < 3) return;
+    n = 0; var av;
+    try { av = localStorage.getItem('skipgc') === 't'; if (av) localStorage.removeItem('skipgc'); else localStorage.setItem('skipgc', 't'); } catch (x) { return; }
+    var d = document.createElement('div');
+    d.textContent = av ? 'Besøkene dine telles igjen på denne enheten.' : 'Besøkene dine telles ikke lenger på denne enheten.';
+    d.style.cssText = 'position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#1C2430;color:#fff;padding:10px 16px;border-radius:8px;font:14px/1.4 system-ui,sans-serif;z-index:2000;max-width:90vw;text-align:center';
+    document.body.appendChild(d); setTimeout(function () { d.remove(); }, 3000);
+    if (window.getSelection) window.getSelection().removeAllRanges();
+  });
+})();
 </script>
 </body>
 </html>
