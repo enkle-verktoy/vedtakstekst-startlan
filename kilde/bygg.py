@@ -110,7 +110,7 @@ def lenke(p, tekst, url, stor=11):
     r.append(rp); t = OxmlElement('w:t'); t.text = tekst; t.set(qn('xml:space'), 'preserve'); r.append(t)
     h.append(r); p._p.append(h)
 
-TOKEN = re.compile(r'\[([^\]]+)\]\((https?://[^)\s]+)\)|(?P<url>https?://[^\s\]]+?)(?=[.,;:)]?(?:\s|$))|\*\*(.+?)\*\*|(?<![\w*])\*([^*\s][^*]*?)\*(?![\w*])')
+TOKEN = re.compile(r'\[([^\]]+)\]\((https?://[^)\s]+)\)|(?P<url>https?://[^\s\]]+?)(?=[.,;:)]?(?:\s|$|\]))|\*\*(.+?)\*\*|(?<![\w*])\*([^*\s][^*]*?)\*(?![\w*])')
 def rik(p, tekst, stor=11, farge=None, merk=True, fet=False, kursiv=False):
     """Skriv tekst med **fet**, *kursiv*, lenker og [gule felt]."""
     pos = 0
