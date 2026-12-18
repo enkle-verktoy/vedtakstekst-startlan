@@ -1,5 +1,5 @@
 # Én endring per linje, nyeste øverst: dato og kort beskrivelse. Øverste linje vises i den gule stripen.
-18.12.2026 6.1 og 9.2: valgfri lenke til kommunens nettside «Veien til en bolig som passer deg»
+18.12.2026 6.1 og 9.2: valgfri lenke til kommunens nettside, lorenskog.kommune.no/veien-til-bolig
 15.12.2026 Etableringsfasen: «Pass på» i 4.2, ny 7.10 i vedtak og ny 9.2c i Dialog om innbo og innkjøp ved innflytting
 11.12.2026 4.1: løpende vedlikehold dekkes av forbruksbudsjettet. Bokostnaden settes opp ved kjente økninger eller behov for buffer
 11.12.2026 6.1 anbefaler å bruke budsjettverktøyet over tid fram mot en ny søknad
